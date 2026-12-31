@@ -10,8 +10,8 @@
     /* ── Tool-specific styles ──────────── */
     .tool-page { max-width: 750px; margin: 0 auto; padding: 6rem 1.5rem 4rem; position: relative; z-index: 1; }
 
-    .tool-back { display: inline-flex; align-items: center; gap: 0.4rem; color: var(--muted); font-size: 0.85rem; text-decoration: none; margin-bottom: 2rem; transition: all var(--duration) var(--ease-out); }
-    .tool-back:hover { color: var(--accent); }
+    .tool-back { display: inline-flex; align-items: center; gap: 0.4rem; color: var(--muted); font-size: 0.85rem; text-decoration: none; margin-bottom: 2rem; transition: background-color var(--duration) var(--ease-out), border-color var(--duration) var(--ease-out), color var(--duration) var(--ease-out), opacity var(--duration) var(--ease-out), transform var(--duration) var(--ease-out), visibility var(--duration) var(--ease-out); }
+    @media (hover:hover) and (pointer:fine) { .tool-back:hover { color: var(--accent); } }
 
     .tool-header { text-align: center; margin-bottom: 3rem; }
     .tool-header .tool-icon { font-size: 3rem; margin-bottom: 1rem; }
@@ -81,7 +81,7 @@
       color: var(--text);
       font-family: var(--font-body);
       font-size: 0.9rem;
-      transition: all var(--duration) var(--ease-out);
+      transition: background-color var(--duration) var(--ease-out), border-color var(--duration) var(--ease-out), color var(--duration) var(--ease-out), opacity var(--duration) var(--ease-out), transform var(--duration) var(--ease-out), visibility var(--duration) var(--ease-out);
     }
     .form-input:focus {
       outline: none;
@@ -150,9 +150,9 @@
       cursor: pointer;
       transition: transform 0.2s var(--ease-spring);
     }
-    input[type="range"]::-webkit-slider-thumb:hover {
+    @media (hover:hover) and (pointer:fine) { input[type="range"]::-webkit-slider-thumb:hover {
       transform: scale(1.2);
-    }
+    } }
     input[type="range"]::-moz-range-thumb {
       width: 24px;
       height: 24px;
@@ -189,14 +189,14 @@
       font-size: 0.82rem;
       font-weight: 600;
       cursor: pointer;
-      transition: all var(--duration) var(--ease-out);
+      transition: background-color var(--duration) var(--ease-out), border-color var(--duration) var(--ease-out), color var(--duration) var(--ease-out), opacity var(--duration) var(--ease-out), transform var(--duration) var(--ease-out), visibility var(--duration) var(--ease-out);
       user-select: none;
     }
-    .chip:hover {
+    @media (hover:hover) and (pointer:fine) { .chip:hover {
       border-color: var(--accent);
       background: var(--accent-dim);
       color: var(--text);
-    }
+    } }
     .chip.selected {
       background: var(--accent);
       color: var(--bg);
@@ -234,7 +234,7 @@
       background: var(--surface);
       border: 1px solid var(--glass-border);
       border-radius: 0;
-      transition: all 0.3s var(--ease-out);
+      transition: background-color 0.3s var(--ease-out), border-color 0.3s var(--ease-out), color 0.3s var(--ease-out), opacity 0.3s var(--ease-out), transform 0.3s var(--ease-out), visibility 0.3s var(--ease-out);
     }
     .toggle-track::after {
       content: '';
@@ -245,7 +245,7 @@
       top: 2px;
       background: var(--muted);
       border-radius: 50%;
-      transition: all 0.3s var(--ease-spring);
+      transition: background-color 0.3s var(--ease-spring), border-color 0.3s var(--ease-spring), color 0.3s var(--ease-spring), opacity 0.3s var(--ease-spring), transform 0.3s var(--ease-spring), visibility 0.3s var(--ease-spring);
     }
     .toggle-switch input:checked + .toggle-track {
       background: var(--accent-dim);
@@ -281,13 +281,13 @@
       font-size: 0.82rem;
       font-weight: 600;
       cursor: pointer;
-      transition: all var(--duration) var(--ease-out);
+      transition: background-color var(--duration) var(--ease-out), border-color var(--duration) var(--ease-out), color var(--duration) var(--ease-out), opacity var(--duration) var(--ease-out), transform var(--duration) var(--ease-out), visibility var(--duration) var(--ease-out);
       user-select: none;
     }
-    .radio-option:hover {
+    @media (hover:hover) and (pointer:fine) { .radio-option:hover {
       border-color: var(--accent);
       color: var(--text);
-    }
+    } }
     .radio-option.selected {
       background: var(--accent);
       color: var(--bg);
@@ -306,19 +306,23 @@
       font-size: 1.8rem;
       cursor: pointer;
       color: var(--surface-2);
-      transition: all 0.2s var(--ease-spring);
+      transition: background-color 0.2s var(--ease-spring), border-color 0.2s var(--ease-spring), color 0.2s var(--ease-spring), opacity 0.2s var(--ease-spring), transform 0.2s var(--ease-spring), visibility 0.2s var(--ease-spring);
       user-select: none;
     }
-    .star-rating .star:hover,
+    .star-rating .star.active,
+    .star-rating .star.active ~ .star {
+      color: var(--gold);
+      text-shadow: 0 0 12px rgba(223,182,100, 0.5);
+    } @media (hover:hover) and (pointer:fine) { .star-rating .star:hover,
     .star-rating .star:hover ~ .star,
     .star-rating .star.active,
     .star-rating .star.active ~ .star {
       color: var(--gold);
       text-shadow: 0 0 12px rgba(223,182,100, 0.5);
-    }
-    .star-rating .star:hover {
+    } }
+    @media (hover:hover) and (pointer:fine) { .star-rating .star:hover {
       transform: scale(1.2);
-    }
+    } }
 
     /* ── Submit Button ──────────────────── */
     .submit-area {
@@ -424,11 +428,11 @@
       font-size: 0.85rem;
       font-weight: 600;
       cursor: pointer;
-      transition: all var(--duration) var(--ease-out);
+      transition: background-color var(--duration) var(--ease-out), border-color var(--duration) var(--ease-out), color var(--duration) var(--ease-out), opacity var(--duration) var(--ease-out), transform var(--duration) var(--ease-out), visibility var(--duration) var(--ease-out);
       text-decoration: none;
       font-family: var(--font-body);
     }
-    .btn-action:hover { border-color: var(--accent); color: var(--accent); }
+    @media (hover:hover) and (pointer:fine) { .btn-action:hover { border-color: var(--accent); color: var(--accent); } }
 
     /* ── Timeline ───────────────────────── */
     .timeline-section {
@@ -461,12 +465,12 @@
       border-radius: var(--radius-sm);
       padding: 0.65rem 1rem;
       cursor: pointer;
-      transition: all var(--duration) var(--ease-out);
+      transition: background-color var(--duration) var(--ease-out), border-color var(--duration) var(--ease-out), color var(--duration) var(--ease-out), opacity var(--duration) var(--ease-out), transform var(--duration) var(--ease-out), visibility var(--duration) var(--ease-out);
     }
-    .timeline-entry:hover {
+    @media (hover:hover) and (pointer:fine) { .timeline-entry:hover {
       border-color: var(--accent);
       background: var(--accent-dim);
-    }
+    } }
     .timeline-date {
       font-family: var(--font-mono);
       font-size: 0.75rem;
@@ -509,7 +513,7 @@
       transition: color 0.2s;
       font-family: var(--font-body);
     }
-    .timeline-clear:hover { color: var(--rose); }
+    @media (hover:hover) and (pointer:fine) { .timeline-clear:hover { color: var(--rose); } }
 
     @keyframes fadeInUp {
       from { opacity: 0; transform: translateY(20px); }
@@ -541,7 +545,7 @@
 <!-- Topbar -->
 <nav class="topbar">
   <a href="../../index.html#return-tools" class="brand">
-    <img src="../../img/leon.webp" alt="P'Traders" class="brand-logo" />
+    <img src="../../img/leon.webp" alt="" class="brand-logo" />
     <span class="brand-text">P'Traders</span>
   </a>
   <div class="topbar-actions">
