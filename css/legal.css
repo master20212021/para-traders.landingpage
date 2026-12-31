@@ -2,9 +2,13 @@
 @font-face{font-family:Montserrat;src:url(../fonts/Montserrat-Medium.woff2) format("woff2");font-weight:400 600;font-display:swap}
 @font-face{font-family:Montserrat;src:url(../fonts/Montserrat-Bold.woff2) format("woff2");font-weight:700;font-display:swap}
 @font-face{font-family:Montserrat;src:url(../fonts/Montserrat-ExtraBold.woff2) format("woff2");font-weight:800;font-display:swap}
+/* letra de espera: Arial o Roboto con las medidas de Montserrat, para que nada se mueva cuando llega la de verdad (medidas con letra real) */
+@font-face{font-family:Espera;src:local("Arial"),local("Roboto");font-weight:400 600;size-adjust:111.46%;ascent-override:87.03%;descent-override:22.43%;line-gap-override:0%}
+@font-face{font-family:Espera;src:local("Arial Bold"),local("Arial-BoldMT"),local("Roboto Bold"),local("Roboto-Bold");font-weight:700;size-adjust:108.39%;ascent-override:89.49%;descent-override:23.06%;line-gap-override:0%}
+@font-face{font-family:Espera;src:local("Arial Bold"),local("Arial-BoldMT"),local("Roboto Bold"),local("Roboto-Bold");font-weight:800;size-adjust:110.46%;ascent-override:87.81%;descent-override:22.63%;line-gap-override:0%}
 *{box-sizing:border-box;margin:0;padding:0}
 html{background:#000;color-scheme:dark;scrollbar-color:#6B5731 #000;-webkit-text-size-adjust:100%}
-body{background:#000;color:#D9D0BF;font:500 1.0625rem/1.6 Montserrat,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+body{background:#000;color:#D9D0BF;font:500 1.0625rem/1.6 Montserrat,Espera,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 ::selection{background:#DFB664;color:#14100A}
 :focus-visible{outline:3px solid #F0D190;outline-offset:3px}
 a{color:#DFB664;text-underline-offset:.2em}
