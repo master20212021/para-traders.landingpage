@@ -5,10 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Tracker de Progreso — P'Traders</title>
   <meta name="description" content="Visualiza tu evolución con métricas de disciplina, control emocional y consistencia. Herramienta del Módulo 5.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
   <link rel="stylesheet" href="../../css/style.css">
   <style>
     /* ── Tool-specific styles ──────────── */
@@ -20,7 +16,7 @@
     .tool-header { text-align: center; margin-bottom: 3rem; }
     .tool-header .tool-icon { font-size: 3rem; margin-bottom: 1rem; }
     .tool-header h1 { font-size: clamp(1.6rem, 4vw, 2.2rem); font-weight: 800; margin-bottom: 0.5rem; }
-    .tool-header .module-badge { display: inline-block; background: var(--accent-dim); color: var(--accent); font-family: var(--font-mono); font-size: 0.75rem; font-weight: 700; padding: 0.3rem 0.8rem; border-radius: 20px; letter-spacing: 0.08em; }
+    .tool-header .module-badge { display: inline-block; background: var(--accent-dim); color: var(--accent); font-family: var(--font-mono); font-size: 0.75rem; font-weight: 700; padding: 0.3rem 0.8rem; border-radius: 0; letter-spacing: 0.08em; }
     .tool-header p { color: var(--muted); margin-top: 1rem; line-height: 1.7; }
 
     .instructions { background: var(--glass); border: 1px solid var(--glass-border); border-radius: var(--radius); padding: 1.5rem; margin-bottom: 2.5rem; }
@@ -76,23 +72,23 @@
     /* ── Custom Range Input ─────────────── */
     input[type="range"] {
       -webkit-appearance: none; appearance: none;
-      width: 100%; height: 6px; border-radius: 3px;
+      width: 100%; height: 6px; border-radius: 0;
       background: var(--surface-2); outline: none; cursor: pointer;
     }
     input[type="range"]::-webkit-slider-thumb {
       -webkit-appearance: none; appearance: none;
       width: 20px; height: 20px; border-radius: 50%;
       background: var(--accent); border: 3px solid var(--bg);
-      box-shadow: 0 0 10px rgba(var(--accent-rgb), 0.5);
+      box-shadow: none;
       cursor: pointer; transition: box-shadow 0.2s;
     }
     input[type="range"]::-webkit-slider-thumb:hover {
-      box-shadow: 0 0 18px rgba(var(--accent-rgb), 0.8);
+      box-shadow: none;
     }
     input[type="range"]::-moz-range-thumb {
       width: 20px; height: 20px; border-radius: 50%;
       background: var(--accent); border: 3px solid var(--bg);
-      box-shadow: 0 0 10px rgba(var(--accent-rgb), 0.5);
+      box-shadow: none;
       cursor: pointer;
     }
 
@@ -125,8 +121,8 @@
     .btn-submit-entry {
       display: flex; align-items: center; justify-content: center; gap: 0.5rem;
       width: 100%; margin-top: 1.5rem;
-      background: linear-gradient(135deg, var(--accent), #2668ff);
-      color: #fff; border: none; border-radius: var(--radius-sm);
+      background: var(--accent);
+      color: #14100A; border: none; border-radius: var(--radius-sm);
       padding: 1rem 2rem; font-size: 1rem; font-weight: 700;
       font-family: var(--font-body); cursor: pointer;
       transition: all var(--duration) var(--ease-out);
@@ -144,7 +140,7 @@
       position: relative; display: inline-flex; align-items: center; justify-content: center;
       width: 140px; height: 140px; border-radius: 50%;
       background: var(--glass); border: 3px solid var(--glass-border);
-      box-shadow: 0 0 40px rgba(var(--accent-rgb), 0.15);
+      box-shadow: none;
     }
     .score-circle-value {
       font-family: var(--font-mono); font-size: 2.8rem; font-weight: 800;
@@ -188,7 +184,7 @@
     .metric-card {
       background: var(--glass); border: 1px solid var(--glass-border);
       border-radius: var(--radius-sm); padding: 1.2rem;
-      border-top: 3px solid var(--accent);
+      
       text-align: center; transition: transform 0.3s, border-color 0.3s;
     }
     .metric-card:hover { transform: translateY(-2px); }
@@ -278,8 +274,8 @@
     .btn-action:hover { border-color: var(--accent); color: var(--accent); }
     .btn-action.danger:hover { border-color: var(--rose); color: var(--rose); }
     .btn-action.cta {
-      background: linear-gradient(135deg, var(--accent), #2668ff);
-      color: #fff; border: none; font-weight: 700;
+      background: var(--accent);
+      color: #14100A; border: none; font-weight: 700;
       box-shadow: 0 4px 16px var(--accent-glow);
     }
     .btn-action.cta:hover { transform: translateY(-1px); box-shadow: 0 6px 24px var(--accent-glow); }
@@ -324,6 +320,10 @@
       .metric-cards { grid-template-columns: 1fr; }
     }
   </style>
+  <link rel="icon" href="../../icono.png" type="image/png">
+  <meta name="theme-color" content="#000000">
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="../../css/marca.css">
 </head>
 <body>
 
@@ -333,9 +333,9 @@
 
 <!-- Topbar -->
 <nav class="topbar">
-  <a href="/#return-tools" class="brand">
-    <img src="../../logo.svg" alt="P'Traders" class="brand-logo" />
-    <span class="brand-text">P'TRADERS</span>
+  <a href="../../index.html#return-tools" class="brand">
+    <img src="../../img/leon.webp" alt="P'Traders" class="brand-logo" />
+    <span class="brand-text">P'Traders</span>
   </a>
   <div class="topbar-actions">
     <div class="lang-toggle">
@@ -346,24 +346,24 @@
 </nav>
 
 <main class="tool-page">
-  <a href="/#return-tools" class="tool-back"><i class="fas fa-arrow-left"></i> <span data-i18n="tpBack">Volver al inicio</span></a>
+  <a href="../../index.html#return-tools" class="tool-back"><i class="fas fa-arrow-left"></i> <span data-i18n="tpBack">Volver al inicio</span></a>
 
   <div class="tool-header">
-    <div class="tool-icon">📊</div>
+    <div class="tool-icon"></div>
     <span class="module-badge" data-i18n="tpModule">MÓDULO 5</span>
     <h1 data-i18n="tpTitle">Tracker de Progreso</h1>
     <p data-i18n="tpSubtitle">Visualiza tu evolución semana a semana. Mide disciplina, control emocional y consistencia en tu camino del demo al trading real.</p>
   </div>
 
   <div class="instructions">
-    <h3 data-i18n="tpInstrTitle">📊 Cómo usar esta herramienta</h3>
+    <h3 data-i18n="tpInstrTitle">Cómo usar esta herramienta</h3>
     <p data-i18n="tpInstrDesc">Cada semana, evalúa honestamente tus 5 métricas clave del 1 al 10. Con el tiempo, verás tu evolución en gráficos y podrás identificar patrones. La consistencia en el seguimiento es tan importante como la mejora misma.</p>
   </div>
 
   <!-- ── Entry Form ────────────────────── -->
   <div class="entry-form" id="entry-form">
     <div class="form-header" id="form-toggle">
-      <h2><span data-i18n="tpFormTitle">📝 Nueva Entrada Semanal</span></h2>
+      <h2><span data-i18n="tpFormTitle">Nueva Entrada Semanal</span></h2>
       <i class="fas fa-chevron-up form-toggle-icon" id="form-toggle-icon"></i>
     </div>
     <div class="form-body" id="form-body">
@@ -371,7 +371,7 @@
       <!-- Metric 1: Discipline -->
       <div class="metric-slider-group">
         <div class="metric-slider-header">
-          <span class="metric-slider-label">🛡️ <span data-i18n="tpM1Name">Disciplina</span></span>
+          <span class="metric-slider-label"><span data-i18n="tpM1Name">Disciplina</span></span>
           <span class="metric-slider-value" id="val-discipline">5</span>
         </div>
         <div class="metric-slider-desc" data-i18n="tpM1Desc">¿Seguí mi plan de trading consistentemente?</div>
@@ -381,7 +381,7 @@
       <!-- Metric 2: Emotional Control -->
       <div class="metric-slider-group">
         <div class="metric-slider-header">
-          <span class="metric-slider-label">🧘 <span data-i18n="tpM2Name">Control Emocional</span></span>
+          <span class="metric-slider-label"><span data-i18n="tpM2Name">Control Emocional</span></span>
           <span class="metric-slider-value" id="val-emotional">5</span>
         </div>
         <div class="metric-slider-desc" data-i18n="tpM2Desc">¿Manejé mis emociones durante las sesiones?</div>
@@ -391,7 +391,7 @@
       <!-- Metric 3: Patience -->
       <div class="metric-slider-group">
         <div class="metric-slider-header">
-          <span class="metric-slider-label">⏳ <span data-i18n="tpM3Name">Paciencia</span></span>
+          <span class="metric-slider-label"><span data-i18n="tpM3Name">Paciencia</span></span>
           <span class="metric-slider-value" id="val-patience">5</span>
         </div>
         <div class="metric-slider-desc" data-i18n="tpM3Desc">¿Esperé por mis setups o forcé operaciones?</div>
@@ -401,7 +401,7 @@
       <!-- Metric 4: Risk Management -->
       <div class="metric-slider-group">
         <div class="metric-slider-header">
-          <span class="metric-slider-label">📐 <span data-i18n="tpM4Name">Gestión de Riesgo</span></span>
+          <span class="metric-slider-label"><span data-i18n="tpM4Name">Gestión de Riesgo</span></span>
           <span class="metric-slider-value" id="val-risk">5</span>
         </div>
         <div class="metric-slider-desc" data-i18n="tpM4Desc">¿Respeté mi stop loss y tamaño de posición?</div>
@@ -411,7 +411,7 @@
       <!-- Metric 5: Consistency -->
       <div class="metric-slider-group">
         <div class="metric-slider-header">
-          <span class="metric-slider-label">🎯 <span data-i18n="tpM5Name">Consistencia</span></span>
+          <span class="metric-slider-label"><span data-i18n="tpM5Name">Consistencia</span></span>
           <span class="metric-slider-value" id="val-consistency">5</span>
         </div>
         <div class="metric-slider-desc" data-i18n="tpM5Desc">¿Fueron mis acciones consistentes día a día?</div>
@@ -454,17 +454,17 @@
       </div>
       <div class="score-circle-label" data-i18n="tpOverallLabel">Puntaje General</div>
       <div class="score-subtitle" id="best-worst-label"></div>
-      <div class="streak-badge" id="streak-badge">🔥 <span id="streak-value">0</span> <span data-i18n="tpStreakWeeks">semanas consecutivas</span></div>
+      <div class="streak-badge" id="streak-badge"> <span id="streak-value">0</span> <span data-i18n="tpStreakWeeks">semanas consecutivas</span></div>
     </div>
 
     <!-- Charts -->
     <div class="charts-grid">
       <div class="chart-card">
-        <h3>🕸️ <span data-i18n="tpRadarTitle">Radar de Métricas</span></h3>
+        <h3> <span data-i18n="tpRadarTitle">Radar de Métricas</span></h3>
         <canvas id="radar-chart" width="320" height="320"></canvas>
       </div>
       <div class="chart-card">
-        <h3>📈 <span data-i18n="tpTrendTitle">Tendencia Semanal</span></h3>
+        <h3> <span data-i18n="tpTrendTitle">Tendencia Semanal</span></h3>
         <canvas id="trend-chart" width="320" height="220"></canvas>
       </div>
     </div>
@@ -474,7 +474,7 @@
 
     <!-- Week Summary -->
     <div class="week-summary" id="week-summary">
-      <h3>📋 <span data-i18n="tpWeekSummary">Resumen de la Semana</span></h3>
+      <h3> <span data-i18n="tpWeekSummary">Resumen de la Semana</span></h3>
       <div class="week-summary-grid" id="week-summary-grid"></div>
       <div class="ws-reflection" id="ws-reflection"></div>
     </div>
@@ -482,7 +482,7 @@
     <!-- History -->
     <div class="history-section" id="history-section">
       <div class="history-header" id="history-toggle">
-        <h3>🗂️ <span data-i18n="tpHistory">Historial</span> (<span id="history-count">0</span>)</h3>
+        <h3> <span data-i18n="tpHistory">Historial</span> (<span id="history-count">0</span>)</h3>
         <i class="fas fa-chevron-down history-toggle"></i>
       </div>
       <div class="history-body" id="history-body"></div>
@@ -493,8 +493,8 @@
       <button class="btn-action" id="btn-add-week"><i class="fas fa-plus"></i> <span data-i18n="tpAddWeek">Agregar Semana</span></button>
       <button class="btn-action" id="btn-export"><i class="fas fa-download"></i> <span data-i18n="tpExport">Exportar .txt</span></button>
       <button class="btn-action danger" id="btn-clear"><i class="fas fa-trash"></i> <span data-i18n="tpClear">Borrar Todo</span></button>
-      <a href="https://go.hotmart.com/K101236595F?dp=1" target="_blank" class="btn-action cta">
-        <i class="fas fa-rocket"></i> <span data-i18n="tpCta">Accede al Curso Completo</span>
+      <a href="../../index.html#tools" class="btn-action cta">
+        <i class="fas fa-rocket"></i> <span data-i18n="tpCta">Volver a mis herramientas</span>
       </a>
     </div>
   </div>
@@ -504,7 +504,7 @@
 <!-- Confirm Modal -->
 <div class="confirm-overlay" id="confirm-overlay">
   <div class="confirm-box">
-    <h3 data-i18n="tpConfirmTitle">⚠️ ¿Borrar todos los datos?</h3>
+    <h3 data-i18n="tpConfirmTitle">¿Borrar todos los datos?</h3>
     <p data-i18n="tpConfirmDesc">Esta acción eliminará todo tu historial de progreso. No se puede deshacer.</p>
     <div class="confirm-actions">
       <button class="btn-confirm-cancel" id="btn-cancel-clear" data-i18n="tpConfirmCancel">Cancelar</button>
@@ -513,6 +513,7 @@
   </div>
 </div>
 
+<script src="../../js/marca.js"></script>
 <script src="../../js/i18n.js"></script>
 <script src="../../js/auth.js"></script>
 <script src="../shared/auth-guard.js"></script>
@@ -533,9 +534,9 @@
       tpModule: "MÓDULO 5",
       tpTitle: "Tracker de Progreso",
       tpSubtitle: "Visualiza tu evolución semana a semana. Mide disciplina, control emocional y consistencia en tu camino del demo al trading real.",
-      tpInstrTitle: "📊 Cómo usar esta herramienta",
+      tpInstrTitle: "Cómo usar esta herramienta",
       tpInstrDesc: "Cada semana, evalúa honestamente tus 5 métricas clave del 1 al 10. Con el tiempo, verás tu evolución en gráficos y podrás identificar patrones. La consistencia en el seguimiento es tan importante como la mejora misma.",
-      tpFormTitle: "📝 Nueva Entrada Semanal",
+      tpFormTitle: "Nueva Entrada Semanal",
       tpM1Name: "Disciplina",
       tpM1Desc: "¿Seguí mi plan de trading consistentemente?",
       tpM2Name: "Control Emocional",
@@ -561,8 +562,8 @@
       tpAddWeek: "Agregar Semana",
       tpExport: "Exportar .txt",
       tpClear: "Borrar Todo",
-      tpCta: "Accede al Curso Completo",
-      tpConfirmTitle: "⚠️ ¿Borrar todos los datos?",
+      tpCta: "Volver a mis herramientas",
+      tpConfirmTitle: "¿Borrar todos los datos?",
       tpConfirmDesc: "Esta acción eliminará todo tu historial de progreso. No se puede deshacer.",
       tpConfirmCancel: "Cancelar",
       tpConfirmDelete: "Sí, borrar todo",
@@ -587,9 +588,9 @@
       tpModule: "MODULE 5",
       tpTitle: "Progress Tracker",
       tpSubtitle: "Visualize your weekly evolution. Measure discipline, emotional control, and consistency on your path from demo to live trading.",
-      tpInstrTitle: "📊 How to use this tool",
+      tpInstrTitle: "How to use this tool",
       tpInstrDesc: "Every week, honestly assess your 5 key metrics from 1 to 10. Over time, you'll see your evolution in charts and identify patterns. Consistency in tracking is as important as the improvement itself.",
-      tpFormTitle: "📝 New Weekly Entry",
+      tpFormTitle: "New Weekly Entry",
       tpM1Name: "Discipline",
       tpM1Desc: "Did I follow my trading plan consistently?",
       tpM2Name: "Emotional Control",
@@ -615,8 +616,8 @@
       tpAddWeek: "Add This Week",
       tpExport: "Export .txt",
       tpClear: "Clear All",
-      tpCta: "Access the Full Course",
-      tpConfirmTitle: "⚠️ Delete all data?",
+      tpCta: "Back to my tools",
+      tpConfirmTitle: "Delete all data?",
       tpConfirmDesc: "This will permanently delete all your progress history. It cannot be undone.",
       tpConfirmCancel: "Cancel",
       tpConfirmDelete: "Yes, delete all",
@@ -671,11 +672,11 @@
 
   /* ── Metric definitions ──────────────── */
   const METRICS = [
-    { key: "discipline",  icon: "🛡️", nameKey: "tpM1Name", sliderId: "slider-discipline",  valId: "val-discipline" },
-    { key: "emotional",   icon: "🧘", nameKey: "tpM2Name", sliderId: "slider-emotional",   valId: "val-emotional" },
-    { key: "patience",    icon: "⏳", nameKey: "tpM3Name", sliderId: "slider-patience",    valId: "val-patience" },
-    { key: "risk",        icon: "📐", nameKey: "tpM4Name", sliderId: "slider-risk",        valId: "val-risk" },
-    { key: "consistency", icon: "🎯", nameKey: "tpM5Name", sliderId: "slider-consistency", valId: "val-consistency" },
+    { key: "discipline",  icon: "", nameKey: "tpM1Name", sliderId: "slider-discipline",  valId: "val-discipline" },
+    { key: "emotional",   icon: "", nameKey: "tpM2Name", sliderId: "slider-emotional",   valId: "val-emotional" },
+    { key: "patience",    icon: "", nameKey: "tpM3Name", sliderId: "slider-patience",    valId: "val-patience" },
+    { key: "risk",        icon: "", nameKey: "tpM4Name", sliderId: "slider-risk",        valId: "val-risk" },
+    { key: "consistency", icon: "", nameKey: "tpM5Name", sliderId: "slider-consistency", valId: "val-consistency" },
   ];
 
   /* ── DOM refs ────────────────────────── */
@@ -838,7 +839,7 @@
     animateValue(overallScoreEl, 0, currentAvg, 800);
 
     // Streak
-    streakValue.textContent = entries.length;
+    streakValue.textContent = entries.length; streakValue.nextElementSibling.textContent = entries.length === 1 ? t("tpStreakWeeks").replace("semanas consecutivas", "semana consecutiva").replace("weeks", "week") : t("tpStreakWeeks");
 
     // Best / Worst metric
     let bestIdx = 0, worstIdx = 0;
@@ -846,7 +847,7 @@
       if (current.metrics[m.key] > current.metrics[METRICS[bestIdx].key]) bestIdx = i;
       if (current.metrics[m.key] < current.metrics[METRICS[worstIdx].key]) worstIdx = i;
     });
-    bestWorstLabel.innerHTML = `✅ ${t("tpBest")}: <strong>${t(METRICS[bestIdx].nameKey)}</strong> &nbsp;|&nbsp; 🔻 ${t("tpWorst")}: <strong>${t(METRICS[worstIdx].nameKey)}</strong>`;
+    bestWorstLabel.innerHTML = ` ${t("tpBest")}: <strong>${t(METRICS[bestIdx].nameKey)}</strong> &nbsp;|&nbsp;  ${t("tpWorst")}: <strong>${t(METRICS[worstIdx].nameKey)}</strong>`;
 
     // Metric cards
     metricCardsContainer.innerHTML = "";
@@ -951,7 +952,7 @@
     const H = W;
     const cx = W / 2;
     const cy = H / 2;
-    const maxR = Math.min(cx, cy) * 0.72;
+    const maxR = Math.min(cx, cy) * 0.54;
     const sides = 5;
     const angleStep = (Math.PI * 2) / sides;
     const startAngle = -Math.PI / 2;
@@ -969,7 +970,7 @@
         if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
       }
       ctx.closePath();
-      ctx.strokeStyle = "rgba(148, 163, 200, 0.1)";
+      ctx.strokeStyle = "rgba(207,197,179, 0.1)";
       ctx.lineWidth = 1;
       ctx.stroke();
     }
@@ -980,14 +981,14 @@
       ctx.beginPath();
       ctx.moveTo(cx, cy);
       ctx.lineTo(cx + maxR * Math.cos(a), cy + maxR * Math.sin(a));
-      ctx.strokeStyle = "rgba(148, 163, 200, 0.08)";
+      ctx.strokeStyle = "rgba(207,197,179, 0.08)";
       ctx.lineWidth = 1;
       ctx.stroke();
     }
 
     // Axis labels
     const labels = METRICS.map(m => ({ icon: m.icon, name: t(m.nameKey) }));
-    ctx.font = `600 ${Math.max(10, W * 0.033)}px Inter, sans-serif`;
+    ctx.font = `600 ${Math.max(12, W * 0.033)}px Montserrat, sans-serif`;
     ctx.textAlign = "center";
     ctx.textBaseline = "middle";
     labels.forEach((l, i) => {
@@ -995,13 +996,13 @@
       const labelR = maxR + Math.max(18, W * 0.08);
       const x = cx + labelR * Math.cos(a);
       const y = cy + labelR * Math.sin(a);
-      ctx.fillStyle = "rgba(148, 163, 200, 0.7)";
-      ctx.fillText(`${l.icon} ${l.name}`, x, y);
+      ctx.fillStyle = "rgba(207,197,179, 0.7)";
+      l.name.replace(" ", "\n").split("\n").forEach((w, k, p) => { const m = ctx.measureText(w).width / 2 + 2; ctx.fillText(w, Math.max(m, Math.min(W - m, x)), y - (Math.abs(Math.cos(a)) > 0.9 ? 14 : 0) + (k - (p.length - 1) / 2) * 14); });
     });
 
     // Scale numbers
-    ctx.font = `500 ${Math.max(8, W * 0.025)}px JetBrains Mono, monospace`;
-    ctx.fillStyle = "rgba(148, 163, 200, 0.35)";
+    ctx.font = `500 ${Math.max(8, W * 0.025)}px Montserrat, sans-serif`;
+    ctx.fillStyle = "rgba(207,197,179, 0.35)";
     for (let ring = 1; ring <= 5; ring++) {
       const r = (maxR / 5) * ring;
       const val = ring * 2;
@@ -1037,12 +1038,12 @@
       // Previous week (dimmed)
       if (prev) {
         drawDataShape(ctx, prev, cx, cy, maxR, startAngle, angleStep, eased,
-          "rgba(100, 116, 139, 0.15)", "rgba(100, 116, 139, 0.4)", 1.5);
+          "rgba(169,158,139, 0.15)", "rgba(169,158,139, 0.4)", 1.5);
       }
 
       // Current week (accent)
       drawDataShape(ctx, current, cx, cy, maxR, startAngle, angleStep, eased,
-        "rgba(0, 212, 255, 0.12)", "rgba(0, 212, 255, 0.9)", 2.5);
+        "rgba(223,182,100, 0.12)", "rgba(223,182,100, 0.9)", 2.5);
 
       // Data points (current)
       METRICS.forEach((m, i) => {
@@ -1053,14 +1054,14 @@
         const y = cy + r * Math.sin(a);
         ctx.beginPath();
         ctx.arc(x, y, 4, 0, Math.PI * 2);
-        ctx.fillStyle = "#00d4ff";
+        ctx.fillStyle = "#DFB664";
         ctx.fill();
         // Glow
         ctx.beginPath();
         ctx.arc(x, y, 8, 0, Math.PI * 2);
         const glow = ctx.createRadialGradient(x, y, 0, x, y, 8);
-        glow.addColorStop(0, "rgba(0, 212, 255, 0.5)");
-        glow.addColorStop(1, "rgba(0, 212, 255, 0)");
+        glow.addColorStop(0, "rgba(223,182,100, 0.5)");
+        glow.addColorStop(1, "rgba(223,182,100, 0)");
         ctx.fillStyle = glow;
         ctx.fill();
       });
@@ -1076,13 +1077,13 @@
     // Legend
     if (prev) {
       const legendY = H - 15;
-      ctx.font = `600 ${Math.max(9, W * 0.028)}px Inter, sans-serif`;
-      ctx.fillStyle = "rgba(0, 212, 255, 0.9)";
+      ctx.font = `600 ${Math.max(12, W * 0.028)}px Montserrat, sans-serif`; ctx.textAlign = "left";
+      ctx.fillStyle = "rgba(223,182,100, 0.9)";
       ctx.fillRect(cx - 70, legendY - 4, 8, 8);
-      ctx.fillText(t("tpCurrent"), cx - 50, legendY);
-      ctx.fillStyle = "rgba(100, 116, 139, 0.6)";
-      ctx.fillRect(cx + 20, legendY - 4, 8, 8);
-      ctx.fillText(t("tpPrevious"), cx + 40, legendY);
+      ctx.fillText(t("tpCurrent"), cx - 56, legendY);
+      ctx.fillStyle = "rgba(169,158,139, 0.9)";
+      ctx.fillRect(cx + 8, legendY - 4, 8, 8);
+      ctx.fillText(t("tpPrevious"), cx + 22, legendY);
     }
   }
 
@@ -1126,7 +1127,7 @@
     const chartH = H - padT - padB;
 
     // Y axis gridlines (0-10)
-    ctx.font = `500 ${Math.max(9, W * 0.03)}px JetBrains Mono, monospace`;
+    ctx.font = `500 ${Math.max(9, W * 0.03)}px Montserrat, sans-serif`;
     ctx.textAlign = "right";
     ctx.textBaseline = "middle";
     for (let v = 0; v <= 10; v += 2) {
@@ -1134,10 +1135,10 @@
       ctx.beginPath();
       ctx.moveTo(padL, y);
       ctx.lineTo(padL + chartW, y);
-      ctx.strokeStyle = "rgba(148, 163, 200, 0.08)";
+      ctx.strokeStyle = "rgba(207,197,179, 0.08)";
       ctx.lineWidth = 1;
       ctx.stroke();
-      ctx.fillStyle = "rgba(148, 163, 200, 0.4)";
+      ctx.fillStyle = "rgba(207,197,179, 0.4)";
       ctx.fillText(v.toString(), padL - 6, y);
     }
 
@@ -1188,7 +1189,7 @@
         ctx.beginPath();
         ctx.moveTo(padL, y);
         ctx.lineTo(padL + chartW, y);
-        ctx.strokeStyle = "rgba(148, 163, 200, 0.08)";
+        ctx.strokeStyle = "rgba(207,197,179, 0.08)";
         ctx.lineWidth = 1;
         ctx.stroke();
       }
@@ -1209,8 +1210,8 @@
         ctx.lineTo(points[0].x, padT + chartH);
         ctx.closePath();
         const grad = ctx.createLinearGradient(0, padT, 0, padT + chartH);
-        grad.addColorStop(0, "rgba(0, 212, 255, 0.2)");
-        grad.addColorStop(1, "rgba(0, 212, 255, 0.0)");
+        grad.addColorStop(0, "rgba(223,182,100, 0.2)");
+        grad.addColorStop(1, "rgba(223,182,100, 0.0)");
         ctx.fillStyle = grad;
         ctx.fill();
       }
@@ -1218,7 +1219,7 @@
       // Line
       ctx.beginPath();
       drawSmoothLine(points);
-      ctx.strokeStyle = "#00d4ff";
+      ctx.strokeStyle = "#DFB664";
       ctx.lineWidth = 2.5;
       ctx.lineCap = "round";
       ctx.lineJoin = "round";
@@ -1227,7 +1228,7 @@
       // Glow line
       ctx.beginPath();
       drawSmoothLine(points);
-      ctx.strokeStyle = "rgba(0, 212, 255, 0.3)";
+      ctx.strokeStyle = "rgba(223,182,100, 0.3)";
       ctx.lineWidth = 8;
       ctx.stroke();
 
@@ -1235,7 +1236,7 @@
       points.forEach((p, i) => {
         ctx.beginPath();
         ctx.arc(p.x, p.y, 4, 0, Math.PI * 2);
-        ctx.fillStyle = "#00d4ff";
+        ctx.fillStyle = "#DFB664";
         ctx.fill();
         ctx.beginPath();
         ctx.arc(p.x, p.y, 2, 0, Math.PI * 2);
@@ -1244,10 +1245,10 @@
       });
 
       // X labels
-      ctx.font = `500 ${Math.max(8, W * 0.025)}px JetBrains Mono, monospace`;
+      ctx.font = `500 ${Math.max(8, W * 0.025)}px Montserrat, sans-serif`;
       ctx.textAlign = "center";
       ctx.textBaseline = "top";
-      ctx.fillStyle = "rgba(148, 163, 200, 0.5)";
+      ctx.fillStyle = "rgba(207,197,179, 0.5)";
       for (let i = 0; i < drawCount; i++) {
         const pt = points[i];
         ctx.fillText(`S${i + 1}`, pt.x, padT + chartH + 8);
