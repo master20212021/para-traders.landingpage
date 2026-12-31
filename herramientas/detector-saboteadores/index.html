@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Detector de Saboteadores — P'Traders</title>
+  <title>Detector de Saboteadores — Para Traders</title>
   <meta name="description" content="Descubre los saboteadores mentales que destruyen tus resultados en trading. Herramienta interactiva del Módulo 2.">
   <link rel="stylesheet" href="../../css/style.css">
   <style>
@@ -369,7 +369,7 @@
 <nav class="topbar">
   <a href="../../index.html#return-tools" class="brand">
     <img src="../../img/leon.webp" alt="" class="brand-logo" />
-    <span class="brand-text">P'Traders</span>
+    <span class="brand-text">Para Traders</span>
   </a>
   <div class="topbar-actions">
     <div class="lang-toggle">
@@ -1094,7 +1094,7 @@
     };
 
     let text = `═══════════════════════════════════════\n`;
-    text += `  P'TRADERS — ${t.dsTitle}\n`;
+    text += `  PARA TRADERS — ${t.dsTitle}\n`;
     text += `  ${new Date().toLocaleDateString()}\n`;
     text += `═══════════════════════════════════════\n\n`;
 
@@ -1138,13 +1138,13 @@
       text += `  ${q}. [${answers[q]}] ${toolI18n[currentLang][aKey] || ''}\n`;
     }
 
-    text += `\n— P'Traders | www.paratrades.com\n`;
+    text += `\n— Para Traders | www.paratrades.com\n`;
 
     const blob = new Blob([text], { type: "text/plain;charset=utf-8" });
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url;
-    a.download = `detector-saboteadores-ptraders-${new Date().toISOString().slice(0, 10)}.txt`;
+    a.download = `detector-saboteadores-para-traders-${new Date().toISOString().slice(0, 10)}.txt`;
     a.click();
     URL.revokeObjectURL(url);
   }
