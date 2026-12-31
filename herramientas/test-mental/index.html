@@ -10,8 +10,8 @@
     /* ── Tool-specific styles ──────────── */
     .tool-page { max-width: 750px; margin: 0 auto; padding: 6rem 1.5rem 4rem; position: relative; z-index: 1; }
 
-    .tool-back { display: inline-flex; align-items: center; gap: 0.4rem; color: var(--muted); font-size: 0.85rem; text-decoration: none; margin-bottom: 2rem; transition: all var(--duration) var(--ease-out); }
-    .tool-back:hover { color: var(--accent); }
+    .tool-back { display: inline-flex; align-items: center; gap: 0.4rem; color: var(--muted); font-size: 0.85rem; text-decoration: none; margin-bottom: 2rem; transition: background-color var(--duration) var(--ease-out), border-color var(--duration) var(--ease-out), color var(--duration) var(--ease-out), opacity var(--duration) var(--ease-out), transform var(--duration) var(--ease-out), visibility var(--duration) var(--ease-out); }
+    @media (hover:hover) and (pointer:fine) { .tool-back:hover { color: var(--accent); } }
 
     .tool-header { text-align: center; margin-bottom: 3rem; }
     .tool-header .tool-icon { font-size: 3rem; margin-bottom: 1rem; }
@@ -29,9 +29,9 @@
       border-radius: var(--radius);
       padding: 1.8rem;
       margin-bottom: 1.2rem;
-      transition: all var(--duration) var(--ease-out);
+      transition: background-color var(--duration) var(--ease-out), border-color var(--duration) var(--ease-out), color var(--duration) var(--ease-out), opacity var(--duration) var(--ease-out), transform var(--duration) var(--ease-out), visibility var(--duration) var(--ease-out);
     }
-    .question-card:hover { border-color: var(--accent-glow); }
+    @media (hover:hover) and (pointer:fine) { .question-card:hover { border-color: var(--accent-glow); } }
     .question-card.answered { border-color: rgba(223,182,100, 0.25); }
 
     .question-number {
@@ -89,13 +89,13 @@
       font-size: 1rem;
       font-weight: 700;
       cursor: pointer;
-      transition: all var(--duration) var(--ease-out);
+      transition: background-color var(--duration) var(--ease-out), border-color var(--duration) var(--ease-out), color var(--duration) var(--ease-out), opacity var(--duration) var(--ease-out), transform var(--duration) var(--ease-out), visibility var(--duration) var(--ease-out);
     }
-    .scale-btn:hover {
+    @media (hover:hover) and (pointer:fine) { .scale-btn:hover {
       border-color: var(--accent);
       background: var(--accent-dim);
       transform: scale(1.08);
-    }
+    } }
     .scale-btn.selected {
       background: var(--accent);
       color: var(--bg);
@@ -220,10 +220,10 @@
       font-size: 0.85rem;
       font-weight: 600;
       cursor: pointer;
-      transition: all var(--duration) var(--ease-out);
+      transition: background-color var(--duration) var(--ease-out), border-color var(--duration) var(--ease-out), color var(--duration) var(--ease-out), opacity var(--duration) var(--ease-out), transform var(--duration) var(--ease-out), visibility var(--duration) var(--ease-out);
       text-decoration: none;
     }
-    .btn-download:hover { border-color: var(--accent); color: var(--accent); }
+    @media (hover:hover) and (pointer:fine) { .btn-download:hover { border-color: var(--accent); color: var(--accent); } }
 
     @keyframes fadeInUp {
       from { opacity: 0; transform: translateY(20px); }
@@ -249,7 +249,7 @@
 <!-- Topbar -->
 <nav class="topbar">
   <a href="../../index.html#return-tools" class="brand">
-    <img src="../../img/leon.webp" alt="P'Traders" class="brand-logo" />
+    <img src="../../img/leon.webp" alt="" class="brand-logo" />
     <span class="brand-text">P'Traders</span>
   </a>
   <div class="topbar-actions">
