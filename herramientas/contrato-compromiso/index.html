@@ -5,10 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Contrato de Compromiso — P'Traders</title>
   <meta name="description" content="Formaliza tu compromiso como trader disciplinado. Herramienta del Módulo 6.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
   <link rel="stylesheet" href="../../css/style.css">
   <style>
     /* ── Tool-specific styles ──────────── */
@@ -20,7 +16,7 @@
     .tool-header { text-align: center; margin-bottom: 3rem; }
     .tool-header .tool-icon { font-size: 3rem; margin-bottom: 1rem; }
     .tool-header h1 { font-size: clamp(1.6rem, 4vw, 2.2rem); font-weight: 800; margin-bottom: 0.5rem; }
-    .tool-header .module-badge { display: inline-block; background: var(--accent-dim); color: var(--accent); font-family: var(--font-mono); font-size: 0.75rem; font-weight: 700; padding: 0.3rem 0.8rem; border-radius: 20px; letter-spacing: 0.08em; }
+    .tool-header .module-badge { display: inline-block; background: var(--accent-dim); color: var(--accent); font-family: var(--font-mono); font-size: 0.75rem; font-weight: 700; padding: 0.3rem 0.8rem; border-radius: 0; letter-spacing: 0.08em; }
     .tool-header p { color: var(--muted); margin-top: 1rem; line-height: 1.7; }
 
     .instructions { background: var(--glass); border: 1px solid var(--glass-border); border-radius: var(--radius); padding: 1.5rem; margin-bottom: 2.5rem; }
@@ -81,11 +77,11 @@
       user-select: none;
     }
     .commitment-item:hover { border-color: rgba(var(--accent-rgb), 0.3); }
-    .commitment-item.checked { border-color: var(--emerald); background: rgba(16, 185, 129, 0.06); }
+    .commitment-item.checked { border-color: var(--emerald); background: rgba(240,209,144, 0.06); }
 
     .commitment-check {
       flex-shrink: 0; width: 28px; height: 28px;
-      border: 2px solid var(--glass-border); border-radius: 6px;
+      border: 2px solid var(--glass-border); border-radius: 0;
       display: flex; align-items: center; justify-content: center;
       transition: all 0.3s var(--ease-spring);
       margin-top: 2px;
@@ -136,7 +132,7 @@
     .signature-canvas-wrap.has-signature .signature-label { opacity: 0; }
     .signature-line {
       position: absolute; bottom: 30px; left: 10%; right: 10%;
-      border-bottom: 1px solid rgba(148, 163, 200, 0.2);
+      border-bottom: 1px solid rgba(207,197,179, 0.2);
       pointer-events: none;
     }
     .btn-clear-sig {
@@ -157,8 +153,8 @@
     .btn-generate {
       display: flex; align-items: center; justify-content: center; gap: 0.6rem;
       width: 100%; margin: 2rem 0;
-      background: linear-gradient(135deg, var(--accent), #2668ff);
-      color: #fff; border: none; border-radius: var(--radius-sm);
+      background: var(--accent);
+      color: #14100A; border: none; border-radius: var(--radius-sm);
       padding: 1.1rem 2rem; font-size: 1.05rem; font-weight: 800;
       font-family: var(--font-body); cursor: pointer;
       transition: all var(--duration) var(--ease-out);
@@ -177,12 +173,12 @@
 
     .certificate {
       position: relative;
-      background: linear-gradient(180deg, #0d1526 0%, #0a1020 100%);
+      background: linear-gradient(180deg, #14100A 0%, #000000 100%);
       border: 2px solid var(--gold);
       border-radius: var(--radius);
       padding: 3rem 2.5rem;
       max-width: 700px; margin: 0 auto;
-      box-shadow: 0 0 60px rgba(251, 191, 36, 0.08), inset 0 0 80px rgba(251, 191, 36, 0.03);
+      box-shadow: none;
       overflow: hidden;
     }
 
@@ -268,7 +264,7 @@
     }
     .cert-seal {
       display: flex; align-items: center; justify-content: center; gap: 0.5rem;
-      background: rgba(251, 191, 36, 0.08); border: 1px solid rgba(251, 191, 36, 0.25);
+      background: rgba(223,182,100, 0.08); border: 1px solid rgba(223,182,100, 0.25);
       border-radius: var(--radius-full); padding: 0.45rem 1.2rem;
       font-family: var(--font-mono); font-size: 0.7rem; font-weight: 700;
       color: var(--gold); letter-spacing: 0.08em; text-transform: uppercase;
@@ -291,8 +287,8 @@
     }
     .btn-action:hover { border-color: var(--accent); color: var(--accent); }
     .btn-action.cta {
-      background: linear-gradient(135deg, var(--accent), #2668ff);
-      color: #fff; border: none; font-weight: 700;
+      background: var(--accent);
+      color: #14100A; border: none; font-weight: 700;
       box-shadow: 0 4px 16px var(--accent-glow);
     }
     .btn-action.cta:hover { transform: translateY(-1px); box-shadow: 0 6px 24px var(--accent-glow); }
@@ -319,25 +315,29 @@
       .tool-header { display: none; }
       .certificate-wrap { display: block !important; margin: 0; }
       .certificate {
-        background: #fff !important; border-color: #c9a227 !important;
+        background: #fff !important; border-color: #8A6418 !important;
         box-shadow: none !important; color: #111 !important;
         padding: 2.5rem 2rem; max-width: 100%;
       }
       .certificate::before, .certificate::after,
-      .cert-corner-bl, .cert-corner-br { border-color: #c9a227 !important; opacity: 0.5; }
-      .cert-title { color: #c9a227 !important; -webkit-text-fill-color: #c9a227 !important; }
-      .cert-name { -webkit-text-fill-color: #1a365d !important; color: #1a365d !important; }
+      .cert-corner-bl, .cert-corner-br { border-color: #8A6418 !important; opacity: 0.5; }
+      .cert-title { color: #8A6418 !important; -webkit-text-fill-color: #8A6418 !important; }
+      .cert-name { -webkit-text-fill-color: #14100A !important; color: #14100A !important; }
       .cert-number, .cert-alias, .cert-experience,
       .cert-timestamp, .cert-sig-name { color: #555 !important; }
       .cert-commitment-list li { color: #333 !important; }
-      .cert-commitment-list li .check-icon { color: #059669 !important; }
+      .cert-commitment-list li .check-icon { color: #7A5410 !important; }
       .cert-promise { color: #333 !important; }
-      .cert-divider { background: linear-gradient(to right, transparent, #c9a227, transparent) !important; }
-      .cert-commitments-title, .cert-promise-title { color: #c9a227 !important; }
-      .cert-seal { background: rgba(201, 162, 39, 0.1) !important; border-color: #c9a227 !important; color: #c9a227 !important; }
-      .cert-sig-line { border-color: #c9a227 !important; }
+      .cert-divider { background: linear-gradient(to right, transparent, #8A6418, transparent) !important; }
+      .cert-commitments-title, .cert-promise-title { color: #8A6418 !important; }
+      .cert-seal { background: rgba(138,100,24, 0.1) !important; border-color: #8A6418 !important; color: #8A6418 !important; }
+      .cert-sig-line { border-color: #8A6418 !important; }
     }
   </style>
+  <link rel="icon" href="../../icono.png" type="image/png">
+  <meta name="theme-color" content="#000000">
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="../../css/marca.css">
 </head>
 <body>
 
@@ -347,9 +347,9 @@
 
 <!-- Topbar -->
 <nav class="topbar">
-  <a href="/#return-tools" class="brand">
-    <img src="../../logo.svg" alt="P'Traders" class="brand-logo" />
-    <span class="brand-text">P'TRADERS</span>
+  <a href="../../index.html#return-tools" class="brand">
+    <img src="../../img/leon.webp" alt="P'Traders" class="brand-logo" />
+    <span class="brand-text">P'Traders</span>
   </a>
   <div class="topbar-actions">
     <div class="lang-toggle">
@@ -360,7 +360,7 @@
 </nav>
 
 <main class="tool-page">
-  <a href="/#return-tools" class="tool-back"><i class="fas fa-arrow-left"></i> <span data-i18n="ccBack">Volver al inicio</span></a>
+  <a href="../../index.html#return-tools" class="tool-back"><i class="fas fa-arrow-left"></i> <span data-i18n="ccBack">Volver al inicio</span></a>
 
   <div class="tool-header">
     <div class="tool-icon">📜</div>
@@ -370,13 +370,13 @@
   </div>
 
   <div class="instructions">
-    <h3 data-i18n="ccInstrTitle">📜 Antes de firmar</h3>
+    <h3 data-i18n="ccInstrTitle">Antes de firmar</h3>
     <p data-i18n="ccInstrDesc">Este no es un documento cualquiera. Es tu declaración personal como trader. Léelo con seriedad, complétalo con honestidad, y fírmalo con la convicción de que estás comprometido con tu transformación. Guárdalo y revísalo cada vez que necesites recordar por qué empezaste.</p>
   </div>
 
   <!-- ── SECTION 1: Identity ────────── -->
   <div class="form-section" id="section-identity">
-    <h2>👤 <span data-i18n="ccSec1Title">Mi Identidad como Trader</span></h2>
+    <h2><span data-i18n="ccSec1Title">Mi Identidad como Trader</span></h2>
     <div class="field-row">
       <div class="field-group">
         <label data-i18n="ccFullName">Nombre Completo</label>
@@ -406,7 +406,7 @@
 
   <!-- ── SECTION 2: Commitments ─────── -->
   <div class="form-section" id="section-commitments">
-    <h2>✊ <span data-i18n="ccSec2Title">Mis Compromisos</span></h2>
+    <h2><span data-i18n="ccSec2Title">Mis Compromisos</span></h2>
 
     <div class="commitment-item" data-commit="1">
       <div class="commitment-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
@@ -455,7 +455,7 @@
 
   <!-- ── SECTION 3: Personal Promise ── -->
   <div class="form-section" id="section-promise">
-    <h2>💎 <span data-i18n="ccSec3Title">Mi Promesa Personal</span></h2>
+    <h2><span data-i18n="ccSec3Title">Mi Promesa Personal</span></h2>
     <div class="field-group">
       <label data-i18n="ccPromiseLabel">Escribe tu promesa personal como trader</label>
       <textarea id="input-promise" maxlength="300" data-i18n-placeholder="ccPromisePH" placeholder="¿A qué te comprometes? ¿Por qué este camino? Escribe con el corazón..."></textarea>
@@ -465,7 +465,7 @@
 
   <!-- ── SECTION 4: Signature ─────── -->
   <div class="form-section" id="section-signature">
-    <h2>✍️ <span data-i18n="ccSec4Title">Firma</span></h2>
+    <h2><span data-i18n="ccSec4Title">Firma</span></h2>
     <div class="signature-area">
       <div class="signature-canvas-wrap" id="sig-wrap">
         <canvas id="signature-canvas"></canvas>
@@ -488,7 +488,7 @@
     <div class="certificate" id="certificate">
       <div class="cert-corner-bl"></div>
       <div class="cert-corner-br"></div>
-      <div class="cert-logo"><img src="../../logo.svg" alt="P'Traders"></div>
+      <div class="cert-logo"><img src="../../img/leon.webp" alt="P'Traders"></div>
       <div class="cert-title" id="cert-title">CONTRATO DE COMPROMISO DEL TRADER</div>
       <div class="cert-number" id="cert-number"></div>
       <div class="cert-divider"></div>
@@ -512,7 +512,7 @@
       <div class="cert-timestamp" id="cert-timestamp"></div>
       <div class="cert-seal">
         <span class="cert-seal-icon">🏅</span>
-        <span data-i18n="ccSealText">P'Traders Certified Commitment</span>
+        <span data-i18n="ccSealText">Mi compromiso</span>
       </div>
     </div>
 
@@ -523,14 +523,15 @@
       <button class="btn-action" id="btn-download-img"><i class="fas fa-image"></i> <span data-i18n="ccDownloadImg">Descargar Imagen</span></button>
       <button class="btn-action" id="btn-print"><i class="fas fa-print"></i> <span data-i18n="ccPrint">Imprimir</span></button>
       <button class="btn-action" id="btn-new"><i class="fas fa-plus"></i> <span data-i18n="ccNew">Nuevo Contrato</span></button>
-      <a href="https://go.hotmart.com/K101236595F?dp=1" target="_blank" class="btn-action cta">
-        <i class="fas fa-rocket"></i> <span data-i18n="ccCta">Accede al Curso Completo</span>
+      <a href="../../index.html#tools" class="btn-action cta">
+        <i class="fas fa-rocket"></i> <span data-i18n="ccCta">Volver a mis herramientas</span>
       </a>
     </div>
   </div>
 
 </main>
 
+<script src="../../js/marca.js"></script>
 <script src="../../js/i18n.js"></script>
 <script src="../../js/auth.js"></script>
 <script src="../shared/auth-guard.js"></script>
@@ -549,7 +550,7 @@
       ccModule: "MÓDULO 6",
       ccTitle: "Contrato de Compromiso",
       ccSubtitle: "Formaliza tu compromiso contigo mismo. Este contrato es un pacto personal que refleja tu decisión de operar con disciplina, control y respeto por tu proceso.",
-      ccInstrTitle: "📜 Antes de firmar",
+      ccInstrTitle: "Antes de firmar",
       ccInstrDesc: "Este no es un documento cualquiera. Es tu declaración personal como trader. Léelo con seriedad, complétalo con honestidad, y fírmalo con la convicción de que estás comprometido con tu transformación. Guárdalo y revísalo cada vez que necesites recordar por qué empezaste.",
       ccSec1Title: "Mi Identidad como Trader",
       ccFullName: "Nombre Completo",
@@ -583,18 +584,18 @@
       ccCertTitle: "CONTRATO DE COMPROMISO DEL TRADER",
       ccCertCommitmentsTitle: "Compromisos Asumidos",
       ccCertPromiseTitle: "Promesa Personal",
-      ccSealText: "P'Traders Certified Commitment",
+      ccSealText: "Mi compromiso",
       ccSave: "Guardar",
       ccDownload: "Descargar .txt",
       ccDownloadImg: "Descargar Imagen",
       ccPrint: "Imprimir",
       ccNew: "Nuevo Contrato",
-      ccCta: "Accede al Curso Completo",
+      ccCta: "Volver a mis herramientas",
       ccExpLabel_lt6m: "Menos de 6 meses de experiencia",
       ccExpLabel_6to12m: "6-12 meses de experiencia",
       ccExpLabel_1to2y: "1-2 años de experiencia",
       ccExpLabel_2plus: "Más de 2 años de experiencia",
-      ccSavedMsg: "✅ Contrato guardado correctamente",
+      ccSavedMsg: "Contrato guardado correctamente",
       ccFullNameRequired: "Ingresa tu nombre completo",
       ccSignRequired: "Dibuja tu firma para continuar",
       ccCommitRequired: "Acepta al menos un compromiso",
@@ -610,7 +611,7 @@
       ccModule: "MODULE 6",
       ccTitle: "Commitment Contract",
       ccSubtitle: "Formalize your commitment to yourself. This contract is a personal pact that reflects your decision to trade with discipline, control, and respect for your process.",
-      ccInstrTitle: "📜 Before you sign",
+      ccInstrTitle: "Before you sign",
       ccInstrDesc: "This is not just any document. It's your personal declaration as a trader. Read it seriously, complete it honestly, and sign it with the conviction that you are committed to your transformation. Save it and review it whenever you need to remember why you started.",
       ccSec1Title: "My Identity as Trader",
       ccFullName: "Full Name",
@@ -644,18 +645,18 @@
       ccCertTitle: "TRADER'S COMMITMENT CONTRACT",
       ccCertCommitmentsTitle: "Commitments Assumed",
       ccCertPromiseTitle: "Personal Promise",
-      ccSealText: "P'Traders Certified Commitment",
+      ccSealText: "My commitment",
       ccSave: "Save",
       ccDownload: "Download .txt",
       ccDownloadImg: "Download Image",
       ccPrint: "Print",
       ccNew: "New Contract",
-      ccCta: "Access the Full Course",
+      ccCta: "Back to my tools",
       ccExpLabel_lt6m: "Less than 6 months of experience",
       ccExpLabel_6to12m: "6-12 months of experience",
       ccExpLabel_1to2y: "1-2 years of experience",
       ccExpLabel_2plus: "More than 2 years of experience",
-      ccSavedMsg: "✅ Contract saved successfully",
+      ccSavedMsg: "Contract saved successfully",
       ccFullNameRequired: "Enter your full name",
       ccSignRequired: "Draw your signature to continue",
       ccCommitRequired: "Accept at least one commitment",
@@ -771,7 +772,7 @@
     ctx.lineCap = "round";
     ctx.lineJoin = "round";
     ctx.lineWidth = 2.5;
-    ctx.strokeStyle = "#00d4ff";
+    ctx.strokeStyle = "#DFB664";
   }
   resizeCanvas();
 
@@ -1009,19 +1010,19 @@
 
       // Background
       const bgGrad = cx.createLinearGradient(0, 0, 0, H);
-      bgGrad.addColorStop(0, "#0d1526");
-      bgGrad.addColorStop(1, "#0a1020");
+      bgGrad.addColorStop(0, "#14100A");
+      bgGrad.addColorStop(1, "#000000");
       cx.fillStyle = bgGrad;
       cx.fillRect(0, 0, W, H);
 
       // Gold border
-      cx.strokeStyle = "#fbbf24";
+      cx.strokeStyle = "#DFB664";
       cx.lineWidth = 3;
       cx.strokeRect(20, 20, W - 40, H - 40);
 
       // Corner decorations
       const cLen = 50;
-      cx.strokeStyle = "rgba(251, 191, 36, 0.5)";
+      cx.strokeStyle = "rgba(223,182,100, 0.5)";
       cx.lineWidth = 2;
       // Top-left
       cx.beginPath(); cx.moveTo(35, 35 + cLen); cx.lineTo(35, 35); cx.lineTo(35 + cLen, 35); cx.stroke();
@@ -1035,26 +1036,26 @@
       let y = 70;
 
       // Title
-      cx.font = "bold 14px 'JetBrains Mono', monospace";
-      cx.fillStyle = "#fbbf24";
+      cx.font = "bold 14px Montserrat, sans-serif";
+      cx.fillStyle = "#DFB664";
       cx.textAlign = "center";
       cx.fillText("P'TRADERS", W / 2, y);
       y += 40;
 
-      cx.font = "bold 22px 'JetBrains Mono', monospace";
-      cx.fillStyle = "#fbbf24";
+      cx.font = "bold 22px Montserrat, sans-serif";
+      cx.fillStyle = "#DFB664";
       cx.fillText(t("ccCertTitle"), W / 2, y);
       y += 28;
 
-      cx.font = "500 11px 'JetBrains Mono', monospace";
-      cx.fillStyle = "#64748b";
+      cx.font = "500 11px Montserrat, sans-serif";
+      cx.fillStyle = "#A99E8B";
       cx.fillText(d.number, W / 2, y);
       y += 35;
 
       // Divider
       const divGrad = cx.createLinearGradient(W * 0.15, 0, W * 0.85, 0);
       divGrad.addColorStop(0, "transparent");
-      divGrad.addColorStop(0.5, "rgba(251, 191, 36, 0.4)");
+      divGrad.addColorStop(0.5, "rgba(223,182,100, 0.4)");
       divGrad.addColorStop(1, "transparent");
       cx.strokeStyle = divGrad;
       cx.lineWidth = 1;
@@ -1062,20 +1063,20 @@
       y += 35;
 
       // Name
-      cx.font = "800 28px Inter, sans-serif";
-      cx.fillStyle = "#00d4ff";
+      cx.font = "800 28px Montserrat, sans-serif";
+      cx.fillStyle = "#DFB664";
       cx.fillText(d.name, W / 2, y);
       y += 24;
 
       if (d.alias) {
-        cx.font = "italic 14px Inter, sans-serif";
-        cx.fillStyle = "#94a3c8";
+        cx.font = "italic 14px Montserrat, sans-serif";
+        cx.fillStyle = "#CFC5B3";
         cx.fillText(`"${d.alias}"`, W / 2, y);
         y += 22;
       }
 
-      cx.font = "400 13px Inter, sans-serif";
-      cx.fillStyle = "#94a3c8";
+      cx.font = "400 13px Montserrat, sans-serif";
+      cx.fillStyle = "#CFC5B3";
       cx.fillText(d.experience, W / 2, y);
       y += 35;
 
@@ -1085,19 +1086,19 @@
       y += 30;
 
       // Commitments title
-      cx.font = "bold 11px 'JetBrains Mono', monospace";
-      cx.fillStyle = "#fbbf24";
+      cx.font = "bold 11px Montserrat, sans-serif";
+      cx.fillStyle = "#DFB664";
       cx.fillText(t("ccCertCommitmentsTitle").toUpperCase(), W / 2, y);
       y += 28;
 
       // Commitments
       cx.textAlign = "left";
-      cx.font = "400 13px Inter, sans-serif";
-      cx.fillStyle = "#94a3c8";
+      cx.font = "400 13px Montserrat, sans-serif";
+      cx.fillStyle = "#CFC5B3";
       d.commitments.forEach(text => {
-        cx.fillStyle = "#10b981";
+        cx.fillStyle = "#F0D190";
         cx.fillText("✓", 80, y);
-        cx.fillStyle = "#c8d5e8";
+        cx.fillStyle = "#F5F0E6";
         cx.fillText(text, 105, y);
         y += 24;
       });
@@ -1110,14 +1111,14 @@
       y += 30;
 
       // Promise title
-      cx.font = "bold 11px 'JetBrains Mono', monospace";
-      cx.fillStyle = "#fbbf24";
+      cx.font = "bold 11px Montserrat, sans-serif";
+      cx.fillStyle = "#DFB664";
       cx.fillText(t("ccCertPromiseTitle").toUpperCase(), W / 2, y);
       y += 25;
 
       // Promise text (word wrap)
-      cx.font = "italic 13px Inter, sans-serif";
-      cx.fillStyle = "#c8d5e8";
+      cx.font = "italic 13px Montserrat, sans-serif";
+      cx.fillStyle = "#F5F0E6";
       const promiseText = d.promise || "—";
       const maxLineW = W - 160;
       const lines = wrapText(cx, promiseText, maxLineW);
@@ -1140,27 +1141,27 @@
         y += sigH + 8;
 
         // Signature line
-        cx.strokeStyle = "rgba(251, 191, 36, 0.4)";
+        cx.strokeStyle = "rgba(223,182,100, 0.4)";
         cx.lineWidth = 1;
         cx.beginPath(); cx.moveTo(W / 2 - 100, y); cx.lineTo(W / 2 + 100, y); cx.stroke();
         y += 18;
 
-        cx.font = "400 12px Inter, sans-serif";
-        cx.fillStyle = "#94a3c8";
+        cx.font = "400 12px Montserrat, sans-serif";
+        cx.fillStyle = "#CFC5B3";
         cx.textAlign = "center";
         cx.fillText(d.name, W / 2, y);
         y += 28;
 
         // Timestamp
-        cx.font = "500 10px 'JetBrains Mono', monospace";
-        cx.fillStyle = "#64748b";
+        cx.font = "500 10px Montserrat, sans-serif";
+        cx.fillStyle = "#A99E8B";
         cx.fillText(d.timestamp, W / 2, y);
         y += 35;
 
         // Seal
-        cx.font = "bold 10px 'JetBrains Mono', monospace";
-        cx.fillStyle = "#fbbf24";
-        cx.fillText("🏅  P'TRADERS CERTIFIED COMMITMENT", W / 2, y);
+        cx.font = "bold 10px Montserrat, sans-serif";
+        cx.fillStyle = "#DFB664";
+        cx.fillText(t("ccSealText").toUpperCase(), W / 2, y);
 
         resolve(c.toDataURL("image/png"));
       };
