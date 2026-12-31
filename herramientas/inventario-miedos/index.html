@@ -10,8 +10,8 @@
     /* ── Tool-specific styles ──────────── */
     .tool-page { max-width: 800px; margin: 0 auto; padding: 6rem 1.5rem 4rem; position: relative; z-index: 1; }
 
-    .tool-back { display: inline-flex; align-items: center; gap: 0.4rem; color: var(--muted); font-size: 0.85rem; text-decoration: none; margin-bottom: 2rem; transition: all var(--duration) var(--ease-out); }
-    .tool-back:hover { color: var(--accent); }
+    .tool-back { display: inline-flex; align-items: center; gap: 0.4rem; color: var(--muted); font-size: 0.85rem; text-decoration: none; margin-bottom: 2rem; transition: background-color var(--duration) var(--ease-out), border-color var(--duration) var(--ease-out), color var(--duration) var(--ease-out), opacity var(--duration) var(--ease-out), transform var(--duration) var(--ease-out), visibility var(--duration) var(--ease-out); }
+    @media (hover:hover) and (pointer:fine) { .tool-back:hover { color: var(--accent); } }
 
     .tool-header { text-align: center; margin-bottom: 3rem; }
     .tool-header .tool-icon { font-size: 3rem; margin-bottom: 1rem; }
@@ -38,11 +38,11 @@
       display: flex;
       gap: 1rem;
       align-items: flex-start;
-      transition: all var(--duration) var(--ease-out);
+      transition: background-color var(--duration) var(--ease-out), border-color var(--duration) var(--ease-out), color var(--duration) var(--ease-out), opacity var(--duration) var(--ease-out), transform var(--duration) var(--ease-out), visibility var(--duration) var(--ease-out);
       cursor: pointer;
       user-select: none;
     }
-    .fear-card:hover { border-color: var(--accent-glow); }
+    @media (hover:hover) and (pointer:fine) { .fear-card:hover { border-color: var(--accent-glow); } }
     .fear-card.selected {
       border-color: var(--accent);
       box-shadow: none;
@@ -57,7 +57,7 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      transition: all var(--duration) var(--ease-out);
+      transition: background-color var(--duration) var(--ease-out), border-color var(--duration) var(--ease-out), color var(--duration) var(--ease-out), opacity var(--duration) var(--ease-out), transform var(--duration) var(--ease-out), visibility var(--duration) var(--ease-out);
       margin-top: 2px;
     }
     .fear-card.selected .fear-checkbox {
@@ -147,7 +147,7 @@
       box-shadow: none;
       transition: transform 0.15s ease;
     }
-    .intensity-slider::-webkit-slider-thumb:hover { transform: scale(1.2); }
+    @media (hover:hover) and (pointer:fine) { .intensity-slider::-webkit-slider-thumb:hover { transform: scale(1.2); } }
     .intensity-slider::-moz-range-thumb {
       width: 20px;
       height: 20px;
@@ -340,10 +340,10 @@
       font-size: 0.85rem;
       font-weight: 600;
       cursor: pointer;
-      transition: all var(--duration) var(--ease-out);
+      transition: background-color var(--duration) var(--ease-out), border-color var(--duration) var(--ease-out), color var(--duration) var(--ease-out), opacity var(--duration) var(--ease-out), transform var(--duration) var(--ease-out), visibility var(--duration) var(--ease-out);
       text-decoration: none;
     }
-    .btn-download:hover { border-color: var(--accent); color: var(--accent); }
+    @media (hover:hover) and (pointer:fine) { .btn-download:hover { border-color: var(--accent); color: var(--accent); } }
 
     @keyframes fadeInUp {
       from { opacity: 0; transform: translateY(20px); }
@@ -372,7 +372,7 @@
 <!-- Topbar -->
 <nav class="topbar">
   <a href="../../index.html#return-tools" class="brand">
-    <img src="../../img/leon.webp" alt="P'Traders" class="brand-logo" />
+    <img src="../../img/leon.webp" alt="" class="brand-logo" />
     <span class="brand-text">P'Traders</span>
   </a>
   <div class="topbar-actions">
