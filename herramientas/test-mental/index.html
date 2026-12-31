@@ -5,10 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Test Mental de Arranque — P'Traders</title>
   <meta name="description" content="Evalúa tu estado emocional como trader con 5 afirmaciones honestas.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
   <link rel="stylesheet" href="../../css/style.css">
   <style>
     /* ── Tool-specific styles ──────────── */
@@ -20,7 +16,7 @@
     .tool-header { text-align: center; margin-bottom: 3rem; }
     .tool-header .tool-icon { font-size: 3rem; margin-bottom: 1rem; }
     .tool-header h1 { font-size: clamp(1.6rem, 4vw, 2.2rem); font-weight: 800; margin-bottom: 0.5rem; }
-    .tool-header .module-badge { display: inline-block; background: var(--accent-dim); color: var(--accent); font-family: var(--font-mono); font-size: 0.75rem; font-weight: 700; padding: 0.3rem 0.8rem; border-radius: 20px; letter-spacing: 0.08em; }
+    .tool-header .module-badge { display: inline-block; background: var(--accent-dim); color: var(--accent); font-family: var(--font-mono); font-size: 0.75rem; font-weight: 700; padding: 0.3rem 0.8rem; border-radius: 0; letter-spacing: 0.08em; }
     .tool-header p { color: var(--muted); margin-top: 1rem; line-height: 1.7; }
 
     .instructions { background: var(--glass); border: 1px solid var(--glass-border); border-radius: var(--radius); padding: 1.5rem; margin-bottom: 2.5rem; }
@@ -36,7 +32,7 @@
       transition: all var(--duration) var(--ease-out);
     }
     .question-card:hover { border-color: var(--accent-glow); }
-    .question-card.answered { border-color: rgba(0, 229, 255, 0.25); }
+    .question-card.answered { border-color: rgba(223,182,100, 0.25); }
 
     .question-number {
       font-family: var(--font-mono);
@@ -85,7 +81,7 @@
     .scale-btn {
       width: 44px;
       height: 44px;
-      border-radius: 12px;
+      border-radius: 0;
       border: 1px solid var(--glass-border);
       background: var(--surface);
       color: var(--text);
@@ -104,7 +100,7 @@
       background: var(--accent);
       color: var(--bg);
       border-color: var(--accent);
-      box-shadow: 0 0 20px var(--accent-glow);
+      box-shadow: none;
     }
 
     .submit-area {
@@ -188,12 +184,12 @@
       flex: 1;
       height: 10px;
       background: var(--surface);
-      border-radius: 5px;
+      border-radius: 0;
       overflow: hidden;
     }
     .bar-fill {
       height: 100%;
-      border-radius: 5px;
+      border-radius: 0;
       transition: width 0.8s cubic-bezier(0.22, 1, 0.36, 1);
     }
     .bar-value {
@@ -239,6 +235,10 @@
       .scale-label { font-size: 0.65rem; width: 45px; }
     }
   </style>
+  <link rel="icon" href="../../icono.png" type="image/png">
+  <meta name="theme-color" content="#000000">
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="../../css/marca.css">
 </head>
 <body>
 
@@ -248,9 +248,9 @@
 
 <!-- Topbar -->
 <nav class="topbar">
-  <a href="/#return-tools" class="brand">
-    <img src="../../logo.svg" alt="P'Traders" class="brand-logo" />
-    <span class="brand-text">P'TRADERS</span>
+  <a href="../../index.html#return-tools" class="brand">
+    <img src="../../img/leon.webp" alt="P'Traders" class="brand-logo" />
+    <span class="brand-text">P'Traders</span>
   </a>
   <div class="topbar-actions">
     <div class="lang-toggle">
@@ -261,7 +261,7 @@
 </nav>
 
 <main class="tool-page">
-  <a href="/#return-tools" class="tool-back"><i class="fas fa-arrow-left"></i> <span data-i18n="tmBack">Volver al inicio</span></a>
+  <a href="../../index.html#return-tools" class="tool-back"><i class="fas fa-arrow-left"></i> <span data-i18n="tmBack">Volver al inicio</span></a>
 
   <div class="tool-header">
     <div class="tool-icon">🧠</div>
@@ -271,7 +271,7 @@
   </div>
 
   <div class="instructions">
-    <h3 data-i18n="tmScaleTitle">📏 Escala de puntuación</h3>
+    <h3 data-i18n="tmScaleTitle">Escala de puntuación</h3>
     <p data-i18n="tmScaleDesc"><strong>1</strong> = Nunca me pasa &nbsp; · &nbsp; <strong>5</strong> = Me pasa todo el tiempo</p>
   </div>
 
@@ -378,6 +378,7 @@
 
 </main>
 
+<script src="../../js/marca.js"></script>
 <script src="../../js/i18n.js"></script>
 <script src="../../js/auth.js"></script>
 <script src="../shared/auth-guard.js"></script>
@@ -391,7 +392,7 @@
       tmModule: "MÓDULO 1",
       tmTitle: "Test Mental de Arranque",
       tmSubtitle: "Evalúa honestamente cada afirmación del 1 al 5. Nadie más va a ver tus resultados. Si te mientes aquí, el único que pierde eres tú.",
-      tmScaleTitle: "📏 Escala de puntuación",
+      tmScaleTitle: "Escala de puntuación",
       tmScaleDesc: '<strong>1</strong> = Nunca me pasa &nbsp; · &nbsp; <strong>5</strong> = Me pasa todo el tiempo',
       tmQ: "PREGUNTA 1 / 5",
       tmQ1: '"Me frustro rápido cuando el trade no sale bien."',
@@ -413,11 +414,11 @@
       tmSubmit: "Ver mi resultado",
       tmProgress: "Responde las 5 preguntas para continuar",
       tmProgressDone: "¡Listo! Pulsa el botón.",
-      tmZoneGreen: "🟢 Base Sólida",
-      tmZoneYellow: "🟡 Zona de Alerta",
-      tmZoneRed: "🔴 Señal Clara",
+      tmZoneGreen: "Base Sólida",
+      tmZoneYellow: "Zona de Alerta",
+      tmZoneRed: "Señal Clara",
       tmMsgGreen: "Vas bien. Tienes una base emocional sólida, pero siempre hay espacio para mejorar. Los siguientes módulos te darán herramientas para afinar ese control.",
-      tmMsgYellow: "Tus emociones están influyendo más de lo que crees en tus operaciones. No estás solo en esto — la mayoría de los traders pasan por aquí. Los módulos 2 y 3 van a cambiar tu juego.",
+      tmMsgYellow: "Tus emociones se meten en algunas de tus operaciones. Los módulos 2 y 3 trabajan justo eso.",
       tmMsgRed: "No te asustes. Esto es una señal clara de que necesitas trabajar tu psicología de trading. Y eso es exactamente lo que vamos a hacer en los siguientes módulos. El primer paso ya lo diste.",
       tmResTitle: "Tu puntaje total",
       tmResDe: "de",
@@ -426,17 +427,17 @@
       tmResQ3Short: "Aceptar pérdida",
       tmResQ4Short: "Ops. rojas",
       tmResQ5Short: "Autosabotaje",
-      tmRetake: "🔄 Repetir test",
-      tmDownload: "📥 Descargar resultado",
+      tmRetake: "Repetir test",
+      tmDownload: "Descargar resultado",
       tmContinue: "Continuar al Módulo 2 →",
-      tmCta: "🔥 Quiero el curso completo"
+      tmCta: "Volver a mis herramientas"
     },
     en: {
       tmBack: "Back to home",
       tmModule: "MODULE 1",
-      tmTitle: "Startup Mental Test",
+      tmTitle: "Mental Readiness Test",
       tmSubtitle: "Honestly rate each statement from 1 to 5. No one else will see your results. If you lie to yourself here, the only one who loses is you.",
-      tmScaleTitle: "📏 Scoring scale",
+      tmScaleTitle: "Scoring scale",
       tmScaleDesc: '<strong>1</strong> = Never happens &nbsp; · &nbsp; <strong>5</strong> = Happens all the time',
       tmQ: "QUESTION 1 / 5",
       tmQ1: '"I get frustrated quickly when a trade doesn\'t go well."',
@@ -458,11 +459,11 @@
       tmSubmit: "See my result",
       tmProgress: "Answer all 5 questions to continue",
       tmProgressDone: "Ready! Press the button.",
-      tmZoneGreen: "🟢 Solid Base",
-      tmZoneYellow: "🟡 Alert Zone",
-      tmZoneRed: "🔴 Clear Signal",
+      tmZoneGreen: "Solid Base",
+      tmZoneYellow: "Alert Zone",
+      tmZoneRed: "Clear Signal",
       tmMsgGreen: "You're doing well. You have a solid emotional base, but there's always room to improve. The next modules will give you tools to fine-tune that control.",
-      tmMsgYellow: "Your emotions are influencing your trades more than you think. You're not alone — most traders go through this. Modules 2 and 3 will change your game.",
+      tmMsgYellow: "Your emotions get into some of your trades. Modules 2 and 3 work on exactly that.",
       tmMsgRed: "Don't panic. This is a clear signal that you need to work on your trading psychology. And that's exactly what we're going to do in the next modules. You already took the first step.",
       tmResTitle: "Your total score",
       tmResDe: "of",
@@ -471,10 +472,10 @@
       tmResQ3Short: "Accept loss",
       tmResQ4Short: "Red trades",
       tmResQ5Short: "Self-sabotage",
-      tmRetake: "🔄 Retake test",
-      tmDownload: "📥 Download result",
+      tmRetake: "Retake test",
+      tmDownload: "Download result",
       tmContinue: "Continue to Module 2 →",
-      tmCta: "🔥 I want the full course"
+      tmCta: "Back to my tools"
     }
   };
 
@@ -574,7 +575,7 @@
     }
 
     const shortLabels = [t.tmResQ1Short, t.tmResQ2Short, t.tmResQ3Short, t.tmResQ4Short, t.tmResQ5Short];
-    const barColors = ["#00e5ff", "#2668ff", "#a855f7", "#ff8a3a", "#ff4d6a"];
+    const barColors = ["#DFB664", "#B4863B", "#F0D190", "#E08A5B", "#E8473F"];
 
     let barsHtml = '';
     for (let i = 1; i <= TOTAL_Q; i++) {
@@ -605,7 +606,7 @@
           <button class="btn-download" id="download-btn">${t.tmDownload}</button>
         </div>
         <div style="margin-top:2rem">
-          <a href="https://go.hotmart.com/K101236595F?dp=1" target="_blank" rel="noopener" class="btn btn-primary">${t.tmCta}</a>
+          <a href="../../index.html#tools" class="btn btn-primary">${t.tmCta}</a>
         </div>
       </div>`;
 
