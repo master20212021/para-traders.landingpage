@@ -10,8 +10,8 @@
     /* ── Tool-specific styles ──────────── */
     .tool-page { max-width: 800px; margin: 0 auto; padding: 6rem 1.5rem 4rem; position: relative; z-index: 1; }
 
-    .tool-back { display: inline-flex; align-items: center; gap: 0.4rem; color: var(--muted); font-size: 0.85rem; text-decoration: none; margin-bottom: 2rem; transition: all var(--duration) var(--ease-out); }
-    .tool-back:hover { color: var(--accent); }
+    .tool-back { display: inline-flex; align-items: center; gap: 0.4rem; color: var(--muted); font-size: 0.85rem; text-decoration: none; margin-bottom: 2rem; transition: background-color var(--duration) var(--ease-out), border-color var(--duration) var(--ease-out), color var(--duration) var(--ease-out), opacity var(--duration) var(--ease-out), transform var(--duration) var(--ease-out), visibility var(--duration) var(--ease-out); }
+    @media (hover:hover) and (pointer:fine) { .tool-back:hover { color: var(--accent); } }
 
     .tool-header { text-align: center; margin-bottom: 3rem; }
     .tool-header .tool-icon { font-size: 3rem; margin-bottom: 1rem; }
@@ -52,7 +52,7 @@
       margin-bottom: 1rem;
       transition: border-color 0.3s;
     }
-    .metric-slider-group:hover { border-color: rgba(var(--accent-rgb), 0.3); }
+    @media (hover:hover) and (pointer:fine) { .metric-slider-group:hover { border-color: rgba(var(--accent-rgb), 0.3); } }
 
     .metric-slider-header {
       display: flex; align-items: center; justify-content: space-between;
@@ -82,9 +82,9 @@
       box-shadow: none;
       cursor: pointer; transition: box-shadow 0.2s;
     }
-    input[type="range"]::-webkit-slider-thumb:hover {
+    @media (hover:hover) and (pointer:fine) { input[type="range"]::-webkit-slider-thumb:hover {
       box-shadow: none;
-    }
+    } }
     input[type="range"]::-moz-range-thumb {
       width: 20px; height: 20px; border-radius: 50%;
       background: var(--accent); border: 3px solid var(--bg);
@@ -125,10 +125,10 @@
       color: #14100A; border: none; border-radius: var(--radius-sm);
       padding: 1rem 2rem; font-size: 1rem; font-weight: 700;
       font-family: var(--font-body); cursor: pointer;
-      transition: all var(--duration) var(--ease-out);
+      transition: background-color var(--duration) var(--ease-out), border-color var(--duration) var(--ease-out), color var(--duration) var(--ease-out), opacity var(--duration) var(--ease-out), transform var(--duration) var(--ease-out), visibility var(--duration) var(--ease-out);
       box-shadow: 0 4px 16px var(--accent-glow);
     }
-    .btn-submit-entry:hover { transform: translateY(-2px); box-shadow: 0 8px 28px var(--accent-glow); }
+    @media (hover:hover) and (pointer:fine) { .btn-submit-entry:hover { transform: translateY(-2px); box-shadow: 0 8px 28px var(--accent-glow); } }
 
     /* ── Dashboard ──────────────────────── */
     .dashboard { display: none; animation: fadeInUp 0.5s ease both; }
@@ -187,7 +187,7 @@
       
       text-align: center; transition: transform 0.3s, border-color 0.3s;
     }
-    .metric-card:hover { transform: translateY(-2px); }
+    @media (hover:hover) and (pointer:fine) { .metric-card:hover { transform: translateY(-2px); } }
     .metric-card.best { border-top-color: var(--emerald); }
     .metric-card.worst { border-top-color: var(--rose); }
     .metric-card-icon { font-size: 1.5rem; margin-bottom: 0.5rem; }
@@ -244,7 +244,7 @@
       transition: background 0.2s;
     }
     .history-item:last-child { border-bottom: none; }
-    .history-item:hover { background: rgba(var(--accent-rgb), 0.03); }
+    @media (hover:hover) and (pointer:fine) { .history-item:hover { background: rgba(var(--accent-rgb), 0.03); } }
     .history-item-week {
       font-family: var(--font-mono); font-size: 0.82rem; font-weight: 700; color: var(--accent);
     }
@@ -256,7 +256,7 @@
       background: none; border: none; color: var(--muted); cursor: pointer;
       font-size: 0.8rem; padding: 0.3rem; transition: color 0.2s; margin-left: 0.8rem;
     }
-    .history-item-delete:hover { color: var(--rose); }
+    @media (hover:hover) and (pointer:fine) { .history-item-delete:hover { color: var(--rose); } }
 
     /* ── Actions Bar ────────────────────── */
     .actions-bar {
@@ -268,17 +268,17 @@
       background: var(--surface); color: var(--text);
       border: 1px solid var(--glass-border); border-radius: var(--radius-sm);
       padding: 0.7rem 1.2rem; font-size: 0.85rem; font-weight: 600;
-      cursor: pointer; transition: all var(--duration) var(--ease-out);
+      cursor: pointer; transition: background-color var(--duration) var(--ease-out), border-color var(--duration) var(--ease-out), color var(--duration) var(--ease-out), opacity var(--duration) var(--ease-out), transform var(--duration) var(--ease-out), visibility var(--duration) var(--ease-out);
       text-decoration: none; font-family: var(--font-body);
     }
-    .btn-action:hover { border-color: var(--accent); color: var(--accent); }
-    .btn-action.danger:hover { border-color: var(--rose); color: var(--rose); }
+    @media (hover:hover) and (pointer:fine) { .btn-action:hover { border-color: var(--accent); color: var(--accent); } }
+    @media (hover:hover) and (pointer:fine) { .btn-action.danger:hover { border-color: var(--rose); color: var(--rose); } }
     .btn-action.cta {
       background: var(--accent);
       color: #14100A; border: none; font-weight: 700;
       box-shadow: 0 4px 16px var(--accent-glow);
     }
-    .btn-action.cta:hover { transform: translateY(-1px); box-shadow: 0 6px 24px var(--accent-glow); }
+    @media (hover:hover) and (pointer:fine) { .btn-action.cta:hover { transform: translateY(-1px); box-shadow: 0 6px 24px var(--accent-glow); } }
 
     /* ── Confirm Modal ──────────────────── */
     .confirm-overlay {
@@ -297,12 +297,12 @@
     .confirm-actions { display: flex; gap: 0.8rem; justify-content: center; }
     .confirm-actions button {
       padding: 0.6rem 1.5rem; border-radius: var(--radius-sm); font-size: 0.88rem;
-      font-weight: 700; font-family: var(--font-body); cursor: pointer; transition: all 0.3s;
+      font-weight: 700; font-family: var(--font-body); cursor: pointer; transition: background-color 0.3s, border-color 0.3s, color 0.3s, opacity 0.3s, transform 0.3s, visibility 0.3s;
     }
     .btn-confirm-cancel { background: var(--surface); color: var(--text); border: 1px solid var(--glass-border); }
-    .btn-confirm-cancel:hover { border-color: var(--accent); }
+    @media (hover:hover) and (pointer:fine) { .btn-confirm-cancel:hover { border-color: var(--accent); } }
     .btn-confirm-delete { background: var(--rose); color: #fff; border: none; }
-    .btn-confirm-delete:hover { opacity: 0.85; }
+    @media (hover:hover) and (pointer:fine) { .btn-confirm-delete:hover { opacity: 0.85; } }
 
     /* ── Animations ─────────────────────── */
     @keyframes fadeInUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
@@ -334,7 +334,7 @@
 <!-- Topbar -->
 <nav class="topbar">
   <a href="../../index.html#return-tools" class="brand">
-    <img src="../../img/leon.webp" alt="P'Traders" class="brand-logo" />
+    <img src="../../img/leon.webp" alt="" class="brand-logo" />
     <span class="brand-text">P'Traders</span>
   </a>
   <div class="topbar-actions">
@@ -1001,8 +1001,8 @@
     });
 
     // Scale numbers
-    ctx.font = `500 ${Math.max(8, W * 0.025)}px Montserrat, sans-serif`;
-    ctx.fillStyle = "rgba(207,197,179, 0.35)";
+    ctx.font = `500 ${Math.max(11, W * 0.025)}px Montserrat, sans-serif`;
+    ctx.fillStyle = "rgba(207,197,179, 0.75)";
     for (let ring = 1; ring <= 5; ring++) {
       const r = (maxR / 5) * ring;
       const val = ring * 2;
@@ -1013,15 +1013,15 @@
     const prev = entries.length > 1 ? entries[entries.length - 2] : null;
 
     // Animate fill
-    let animProgress = 0;
-    const animDuration = 800;
+    let animProgress = 0; const limpio = ctx.getImageData(0, 0, canvas.width, canvas.height);
+    const animDuration = matchMedia("(prefers-reduced-motion: reduce)").matches ? 1 : 800;
     const animStart = performance.now();
 
     function drawFrame(now) {
       animProgress = Math.min((now - animStart) / animDuration, 1);
       const eased = 1 - Math.pow(1 - animProgress, 3);
 
-      // Clear data area only
+      ctx.putImageData(limpio, 0, 0);
       ctx.save();
       ctx.beginPath();
       for (let ring = 5; ring >= 0; ring--) {
@@ -1171,7 +1171,7 @@
     }
 
     // Animate
-    let animProgress = 0;
+    let animProgress = 0; const limpio = ctx.getImageData(0, 0, canvas.width, canvas.height);
     const animDuration = 900;
     const animStartTime = performance.now();
 
@@ -1245,7 +1245,7 @@
       });
 
       // X labels
-      ctx.font = `500 ${Math.max(8, W * 0.025)}px Montserrat, sans-serif`;
+      ctx.font = `500 ${Math.max(11, W * 0.025)}px Montserrat, sans-serif`;
       ctx.textAlign = "center";
       ctx.textBaseline = "top";
       ctx.fillStyle = "rgba(207,197,179, 0.5)";
