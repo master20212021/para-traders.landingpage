@@ -3,12 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Box Breathing — P'Traders</title>
-  <meta name="description" content="Respiración Box Breathing: técnica guiada de 4 fases para resetear el sistema nervioso antes de operar. Herramienta interactiva del Módulo 3.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <title>Respiración de 4 tiempos | P'Traders</title>
+  <meta name="description" content="Respiración de 4 tiempos: guía en pantalla para hacer una pausa antes de operar.">
   <link rel="stylesheet" href="../../css/style.css">
   <style>
     /* ── Tool-specific styles ──────────── */
@@ -20,7 +16,7 @@
     .tool-header { text-align: center; margin-bottom: 3rem; }
     .tool-header .tool-icon { font-size: 3rem; margin-bottom: 1rem; }
     .tool-header h1 { font-size: clamp(1.6rem, 4vw, 2.2rem); font-weight: 800; margin-bottom: 0.5rem; }
-    .tool-header .module-badge { display: inline-block; background: var(--accent-dim); color: var(--accent); font-family: var(--font-mono); font-size: 0.75rem; font-weight: 700; padding: 0.3rem 0.8rem; border-radius: 20px; letter-spacing: 0.08em; }
+    .tool-header .module-badge { display: inline-block; background: var(--accent-dim); color: var(--accent); font-family: var(--font-mono); font-size: 0.75rem; font-weight: 700; padding: 0.3rem 0.8rem; border-radius: 0; letter-spacing: 0.08em; }
     .tool-header p { color: var(--muted); margin-top: 1rem; line-height: 1.7; }
 
     .instructions { background: var(--glass); border: 1px solid var(--glass-border); border-radius: var(--radius); padding: 1.5rem; margin-bottom: 2.5rem; }
@@ -63,7 +59,7 @@
       cursor: pointer;
       transition: all 0.25s ease;
       user-select: none;
-      font-family: var(--font-body, Inter, sans-serif);
+      font-family: var(--font-body, Montserrat, sans-serif);
     }
     .duration-chip:hover {
       border-color: var(--accent);
@@ -73,7 +69,7 @@
       background: var(--accent);
       color: var(--bg);
       border-color: var(--accent);
-      box-shadow: 0 0 14px var(--accent-glow, rgba(0,255,200,0.25));
+      box-shadow: none;
     }
 
     .sound-toggle-row {
@@ -96,18 +92,18 @@
       padding: 1rem 3rem;
       border: none;
       border-radius: var(--radius-full, 50px);
-      background: linear-gradient(135deg, var(--accent), var(--emerald, #34d399));
+      background: linear-gradient(135deg, var(--accent), var(--emerald, #F0D190));
       color: var(--bg);
       font-size: 1.1rem;
       font-weight: 800;
       cursor: pointer;
-      font-family: var(--font-body, Inter, sans-serif);
+      font-family: var(--font-body, Montserrat, sans-serif);
       transition: all 0.3s ease;
-      box-shadow: 0 0 30px var(--accent-glow, rgba(0,255,200,0.2));
+      box-shadow: none;
     }
     .btn-start:hover {
       transform: translateY(-2px);
-      box-shadow: 0 0 40px var(--accent-glow, rgba(0,255,200,0.35));
+      box-shadow: none;
     }
 
     /* ── Breathing Session ──────────────── */
@@ -168,7 +164,7 @@
       transition: color 0.4s ease;
     }
     .countdown-text {
-      font-family: var(--font-mono, 'JetBrains Mono', monospace);
+      font-family: var(--font-mono, Montserrat, sans-serif);
       font-size: 2.8rem;
       font-weight: 800;
       line-height: 1;
@@ -177,7 +173,7 @@
 
     /* Cycle & Progress */
     .cycle-counter {
-      font-family: var(--font-mono, 'JetBrains Mono', monospace);
+      font-family: var(--font-mono, Montserrat, sans-serif);
       font-size: 0.8rem;
       color: var(--muted);
       margin: 1rem 0 0.5rem;
@@ -192,20 +188,20 @@
       width: 100%;
       height: 6px;
       background: var(--surface);
-      border-radius: 3px;
+      border-radius: 0;
       overflow: hidden;
     }
     .progress-bar-fill {
       height: 100%;
-      border-radius: 3px;
-      background: linear-gradient(90deg, var(--accent), var(--emerald, #34d399));
+      border-radius: 0;
+      background: linear-gradient(90deg, var(--accent), var(--emerald, #F0D190));
       transition: width 0.3s ease;
       width: 0%;
     }
     .progress-label {
       font-size: 0.7rem;
       color: var(--muted);
-      font-family: var(--font-mono, 'JetBrains Mono', monospace);
+      font-family: var(--font-mono, Montserrat, sans-serif);
       margin-top: 0.3rem;
     }
 
@@ -228,12 +224,12 @@
       font-size: 0.85rem;
       font-weight: 600;
       cursor: pointer;
-      font-family: var(--font-body, Inter, sans-serif);
+      font-family: var(--font-body, Montserrat, sans-serif);
       transition: all 0.25s ease;
     }
     .btn-ctrl:hover { border-color: var(--accent); color: var(--accent); }
-    .btn-ctrl.stop { border-color: var(--rose, #f43f5e); color: var(--rose, #f43f5e); }
-    .btn-ctrl.stop:hover { background: var(--rose, #f43f5e); color: #fff; }
+    .btn-ctrl.stop { border-color: var(--rose, #E8473F); color: var(--rose, #E8473F); }
+    .btn-ctrl.stop:hover { background: var(--rose, #E8473F); color: #fff; }
 
     /* ── Results Screen ─────────────────── */
     .results-card {
@@ -268,7 +264,7 @@
       text-align: center;
     }
     .stat-value {
-      font-family: var(--font-mono, 'JetBrains Mono', monospace);
+      font-family: var(--font-mono, Montserrat, sans-serif);
       font-size: 1.6rem;
       font-weight: 800;
       color: var(--accent);
@@ -300,19 +296,19 @@
       cursor: pointer;
       transition: all 0.25s ease;
       text-decoration: none;
-      font-family: var(--font-body, Inter, sans-serif);
+      font-family: var(--font-body, Montserrat, sans-serif);
     }
     .btn-action:hover { border-color: var(--accent); color: var(--accent); }
     .btn-action.primary {
-      background: linear-gradient(135deg, var(--accent), var(--emerald, #34d399));
+      background: linear-gradient(135deg, var(--accent), var(--emerald, #F0D190));
       color: var(--bg);
       border: none;
       font-weight: 700;
-      box-shadow: 0 0 20px var(--accent-glow, rgba(0,255,200,0.2));
+      box-shadow: none;
     }
-    .btn-action.primary:hover { transform: translateY(-1px); box-shadow: 0 0 30px var(--accent-glow, rgba(0,255,200,0.3)); color: var(--bg); }
+    .btn-action.primary:hover { transform: translateY(-1px); box-shadow: none; color: var(--bg); }
     .btn-action.cta {
-      background: linear-gradient(135deg, #f59e0b, #ef4444);
+      background: linear-gradient(135deg, #F0D190, #E8473F);
       color: #fff;
       border: none;
       font-weight: 700;
@@ -328,7 +324,7 @@
       top: 50%;
       left: 50%;
       transform: translate(-50%, -50%);
-      background: radial-gradient(circle, var(--accent-glow, rgba(0,255,200,0.08)) 0%, transparent 70%);
+      background: radial-gradient(circle, var(--accent-glow, rgba(223,182,100,0.08)) 0%, transparent 70%);
       pointer-events: none;
       z-index: -1;
       transition: opacity 0.5s ease;
@@ -363,6 +359,10 @@
       .session-controls { flex-direction: column; align-items: center; }
     }
   </style>
+  <link rel="icon" href="../../icono.png" type="image/png">
+  <meta name="theme-color" content="#000000">
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="../../css/marca.css">
 </head>
 <body>
 
@@ -372,9 +372,9 @@
 
 <!-- Topbar -->
 <nav class="topbar">
-  <a href="/#return-tools" class="brand">
-    <img src="../../logo.svg" alt="P'Traders" class="brand-logo" />
-    <span class="brand-text">P'TRADERS</span>
+  <a href="../../index.html#return-tools" class="brand">
+    <img src="../../img/leon.webp" alt="P'Traders" class="brand-logo" />
+    <span class="brand-text">P'Traders</span>
   </a>
   <div class="topbar-actions">
     <div class="lang-toggle">
@@ -385,18 +385,18 @@
 </nav>
 
 <main class="tool-page">
-  <a href="/#return-tools" class="tool-back"><i class="fas fa-arrow-left"></i> <span data-i18n="bbBack">Volver al inicio</span></a>
+  <a href="../../index.html#return-tools" class="tool-back"><i class="fas fa-arrow-left"></i> <span data-i18n="bbBack">Volver al inicio</span></a>
 
   <div class="tool-header">
     <div class="tool-icon">🌬️</div>
     <span class="module-badge" data-i18n="bbModule">MÓDULO 3</span>
-    <h1 data-i18n="bbTitle">Respiración Box Breathing</h1>
-    <p data-i18n="bbSubtitle">Técnica guiada de respiración en 4 fases para resetear tu sistema nervioso y operar con claridad mental.</p>
+    <h1 data-i18n="bbTitle">Respiración de 4 tiempos</h1>
+    <p data-i18n="bbSubtitle">Una guía de respiración en 4 tiempos para hacer una pausa antes de operar.</p>
   </div>
 
   <div class="instructions" id="bb-instructions">
-    <h3 data-i18n="bbInstrTitle">🌬️ ¿Qué es Box Breathing?</h3>
-    <p data-i18n="bbInstrDesc">Box Breathing es una técnica usada por Navy SEALs y traders de élite. Consiste en 4 fases de igual duración: inhalar, sostener, exhalar y sostener. Cada ciclo de 16 segundos resetea tu sistema nervioso, reduce el cortisol y te prepara para tomar decisiones con calma.</p>
+    <h3 data-i18n="bbInstrTitle">¿Qué es la respiración de 4 tiempos?</h3>
+    <p data-i18n="bbInstrDesc">Son 4 tiempos iguales: inhala, sostén, exhala y sostén. Cada vuelta dura 16 segundos. Si te mareas, para y respira normal.</p>
   </div>
 
   <!-- ── Setup Screen ──────────────────── -->
@@ -471,6 +471,7 @@
 
 </main>
 
+<script src="../../js/marca.js"></script>
 <script src="../../js/i18n.js"></script>
 <script src="../../js/auth.js"></script>
 <script src="../shared/auth-guard.js"></script>
@@ -482,10 +483,10 @@
     es: {
       bbBack: "Volver al inicio",
       bbModule: "MÓDULO 3",
-      bbTitle: "Respiración Box Breathing",
-      bbSubtitle: "Técnica guiada de respiración en 4 fases para resetear tu sistema nervioso y operar con claridad mental.",
-      bbInstrTitle: "🌬️ ¿Qué es Box Breathing?",
-      bbInstrDesc: "Box Breathing es una técnica usada por Navy SEALs y traders de élite. Consiste en 4 fases de igual duración: inhalar, sostener, exhalar y sostener. Cada ciclo de 16 segundos resetea tu sistema nervioso, reduce el cortisol y te prepara para tomar decisiones con calma.",
+      bbTitle: "Respiración de 4 tiempos",
+      bbSubtitle: "Una guía de respiración en 4 tiempos para hacer una pausa antes de operar.",
+      bbInstrTitle: "¿Qué es la respiración de 4 tiempos?",
+      bbInstrDesc: "Son 4 tiempos iguales: inhala, sostén, exhala y sostén. Cada vuelta dura 16 segundos. Si te mareas, para y respira normal.",
       bbSelectDuration: "Selecciona la duración",
       bbSoundLabel: "Sonido ambiental",
       bbStart: "Comenzar",
@@ -498,23 +499,23 @@
       bbCycleOf: "Ciclo {c} de {t}",
       bbPrepare: "Prepárate...",
       bbCompleteTitle: "Sesión Completa",
-      bbCompleteMsg: "Tu mente está lista para operar con claridad. El estrés se ha reducido y tu enfoque es más nítido.",
+      bbCompleteMsg: "Terminaste. Antes de abrir una operación, revisa tu plan.",
       bbCycles: "Ciclos",
       bbDuration: "Duración",
       bbMinutes: "min",
-      bbRepeat: "🔄 Repetir",
+      bbRepeat: "Repetir",
       bbBackTools: "← Volver",
-      bbCta: "🔥 Quiero el curso completo",
+      bbCta: "Volver a mis herramientas",
       bbStoppedTitle: "Sesión Interrumpida",
       bbStoppedMsg: "Has completado parte de la sesión. Cada respiración cuenta — intenta completar la próxima vez."
     },
     en: {
       bbBack: "Back to home",
       bbModule: "MODULE 3",
-      bbTitle: "Box Breathing Exercise",
-      bbSubtitle: "Guided 4-phase breathing technique to reset your nervous system and trade with mental clarity.",
-      bbInstrTitle: "🌬️ What is Box Breathing?",
-      bbInstrDesc: "Box Breathing is a technique used by Navy SEALs and elite traders. It consists of 4 equal-duration phases: inhale, hold, exhale, and hold. Each 16-second cycle resets your nervous system, reduces cortisol, and prepares you for calm decision-making.",
+      bbTitle: "4-Count Breathing",
+      bbSubtitle: "A 4-count breathing guide to pause before you trade.",
+      bbInstrTitle: "What is 4-count breathing?",
+      bbInstrDesc: "Four equal counts: inhale, hold, exhale and hold. Each round takes 16 seconds. If you feel dizzy, stop and breathe normally.",
       bbSelectDuration: "Select duration",
       bbSoundLabel: "Ambient sound",
       bbStart: "Start",
@@ -527,13 +528,13 @@
       bbCycleOf: "Cycle {c} of {t}",
       bbPrepare: "Get ready...",
       bbCompleteTitle: "Session Complete",
-      bbCompleteMsg: "Your mind is ready to trade with clarity. Stress is reduced and your focus is sharper.",
+      bbCompleteMsg: "You finished. Before you open a trade, check your plan.",
       bbCycles: "Cycles",
       bbDuration: "Duration",
       bbMinutes: "min",
-      bbRepeat: "🔄 Repeat",
+      bbRepeat: "Repeat",
       bbBackTools: "← Back",
-      bbCta: "🔥 I want the full course",
+      bbCta: "Back to my tools",
       bbStoppedTitle: "Session Stopped",
       bbStoppedMsg: "You completed part of the session. Every breath counts — try completing it next time."
     }
@@ -698,10 +699,10 @@
   /* ── Phase Colors ─────────────────────── */
   function getPhaseColor(phase) {
     switch (phase) {
-      case 0: return "#22d3ee"; // cyan — inhale
-      case 1: return "#34d399"; // emerald — hold
-      case 2: return "#60a5fa"; // soft blue — exhale
-      case 3: return "#34d399"; // emerald — hold
+      case 0: return "#DFB664"; // cyan — inhale
+      case 1: return "#F0D190"; // emerald — hold
+      case 2: return "#B4863B"; // soft blue — exhale
+      case 3: return "#F0D190"; // emerald — hold
     }
   }
 
@@ -995,8 +996,8 @@
 
         <div class="results-actions">
           <button class="btn-action primary" id="btn-repeat">${t("bbRepeat")}</button>
-          <a href="/#return-tools" class="btn-action">${t("bbBackTools")}</a>
-          <a href="https://go.hotmart.com/K101236595F?dp=1" target="_blank" rel="noopener" class="btn-action cta">${t("bbCta")}</a>
+          <a href="../../index.html#return-tools" class="btn-action">${t("bbBackTools")}</a>
+          <a href="../../index.html#tools" class="btn-action cta">${t("bbCta")}</a>
         </div>
       </div>
     `;
