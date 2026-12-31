@@ -10,8 +10,8 @@
     /* ── Tool-specific styles ──────────── */
     .tool-page { max-width: 750px; margin: 0 auto; padding: 6rem 1.5rem 4rem; position: relative; z-index: 1; }
 
-    .tool-back { display: inline-flex; align-items: center; gap: 0.4rem; color: var(--muted); font-size: 0.85rem; text-decoration: none; margin-bottom: 2rem; transition: all var(--duration) var(--ease-out); }
-    .tool-back:hover { color: var(--accent); }
+    .tool-back { display: inline-flex; align-items: center; gap: 0.4rem; color: var(--muted); font-size: 0.85rem; text-decoration: none; margin-bottom: 2rem; transition: background-color var(--duration) var(--ease-out), border-color var(--duration) var(--ease-out), color var(--duration) var(--ease-out), opacity var(--duration) var(--ease-out), transform var(--duration) var(--ease-out), visibility var(--duration) var(--ease-out); }
+    @media (hover:hover) and (pointer:fine) { .tool-back:hover { color: var(--accent); } }
 
     .tool-header { text-align: center; margin-bottom: 3rem; }
     .tool-header .tool-icon { font-size: 3rem; margin-bottom: 1rem; }
@@ -57,14 +57,14 @@
       font-size: 0.88rem;
       font-weight: 600;
       cursor: pointer;
-      transition: all 0.25s ease;
+      transition: background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease, opacity 0.25s ease, transform 0.25s ease, visibility 0.25s ease;
       user-select: none;
       font-family: var(--font-body, Montserrat, sans-serif);
     }
-    .duration-chip:hover {
+    @media (hover:hover) and (pointer:fine) { .duration-chip:hover {
       border-color: var(--accent);
       background: var(--accent-dim);
-    }
+    } }
     .duration-chip.selected {
       background: var(--accent);
       color: var(--bg);
@@ -98,13 +98,13 @@
       font-weight: 800;
       cursor: pointer;
       font-family: var(--font-body, Montserrat, sans-serif);
-      transition: all 0.3s ease;
+      transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease, opacity 0.3s ease, transform 0.3s ease, visibility 0.3s ease;
       box-shadow: none;
     }
-    .btn-start:hover {
+    @media (hover:hover) and (pointer:fine) { .btn-start:hover {
       transform: translateY(-2px);
       box-shadow: none;
-    }
+    } }
 
     /* ── Breathing Session ──────────────── */
     .session-area {
@@ -225,11 +225,11 @@
       font-weight: 600;
       cursor: pointer;
       font-family: var(--font-body, Montserrat, sans-serif);
-      transition: all 0.25s ease;
+      transition: background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease, opacity 0.25s ease, transform 0.25s ease, visibility 0.25s ease;
     }
-    .btn-ctrl:hover { border-color: var(--accent); color: var(--accent); }
+    @media (hover:hover) and (pointer:fine) { .btn-ctrl:hover { border-color: var(--accent); color: var(--accent); } }
     .btn-ctrl.stop { border-color: var(--rose, #E8473F); color: var(--rose, #E8473F); }
-    .btn-ctrl.stop:hover { background: var(--rose, #E8473F); color: #fff; }
+    @media (hover:hover) and (pointer:fine) { .btn-ctrl.stop:hover { background: var(--rose, #E8473F); color: #fff; } }
 
     /* ── Results Screen ─────────────────── */
     .results-card {
@@ -294,11 +294,11 @@
       font-size: 0.85rem;
       font-weight: 600;
       cursor: pointer;
-      transition: all 0.25s ease;
+      transition: background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease, opacity 0.25s ease, transform 0.25s ease, visibility 0.25s ease;
       text-decoration: none;
       font-family: var(--font-body, Montserrat, sans-serif);
     }
-    .btn-action:hover { border-color: var(--accent); color: var(--accent); }
+    @media (hover:hover) and (pointer:fine) { .btn-action:hover { border-color: var(--accent); color: var(--accent); } }
     .btn-action.primary {
       background: linear-gradient(135deg, var(--accent), var(--emerald, #F0D190));
       color: var(--bg);
@@ -306,14 +306,14 @@
       font-weight: 700;
       box-shadow: none;
     }
-    .btn-action.primary:hover { transform: translateY(-1px); box-shadow: none; color: var(--bg); }
+    @media (hover:hover) and (pointer:fine) { .btn-action.primary:hover { transform: translateY(-1px); box-shadow: none; color: var(--bg); } }
     .btn-action.cta {
       background: linear-gradient(135deg, #F0D190, #E8473F);
       color: #fff;
       border: none;
       font-weight: 700;
     }
-    .btn-action.cta:hover { transform: translateY(-1px); color: #fff; }
+    @media (hover:hover) and (pointer:fine) { .btn-action.cta:hover { transform: translateY(-1px); color: #fff; } }
 
     /* ── Ambient glow behind box ────────── */
     .ambient-glow {
@@ -373,7 +373,7 @@
 <!-- Topbar -->
 <nav class="topbar">
   <a href="../../index.html#return-tools" class="brand">
-    <img src="../../img/leon.webp" alt="P'Traders" class="brand-logo" />
+    <img src="../../img/leon.webp" alt="" class="brand-logo" />
     <span class="brand-text">P'Traders</span>
   </a>
   <div class="topbar-actions">
