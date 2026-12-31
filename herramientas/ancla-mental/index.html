@@ -10,8 +10,8 @@
     /* ── Tool-specific styles ──────────── */
     .tool-page { max-width: 750px; margin: 0 auto; padding: 6rem 1.5rem 4rem; position: relative; z-index: 1; }
 
-    .tool-back { display: inline-flex; align-items: center; gap: 0.4rem; color: var(--muted); font-size: 0.85rem; text-decoration: none; margin-bottom: 2rem; transition: all var(--duration) var(--ease-out); }
-    .tool-back:hover { color: var(--accent); }
+    .tool-back { display: inline-flex; align-items: center; gap: 0.4rem; color: var(--muted); font-size: 0.85rem; text-decoration: none; margin-bottom: 2rem; transition: background-color var(--duration) var(--ease-out), border-color var(--duration) var(--ease-out), color var(--duration) var(--ease-out), opacity var(--duration) var(--ease-out), transform var(--duration) var(--ease-out), visibility var(--duration) var(--ease-out); }
+    @media (hover:hover) and (pointer:fine) { .tool-back:hover { color: var(--accent); } }
 
     .tool-header { text-align: center; margin-bottom: 3rem; }
     .tool-header .tool-icon { font-size: 3rem; margin-bottom: 1rem; }
@@ -25,7 +25,7 @@
 
     /* ── Progress Bar ───────────────────── */
     .step-progress { display: flex; align-items: center; gap: 0; margin-bottom: 2.5rem; position: relative; }
-    .step-dot { width: 36px; height: 36px; border-radius: 50%; background: var(--surface); border: 2px solid var(--glass-border); display: flex; align-items: center; justify-content: center; font-size: 0.8rem; font-weight: 700; color: var(--muted); position: relative; z-index: 2; transition: all 0.4s ease; flex-shrink: 0; }
+    .step-dot { width: 36px; height: 36px; border-radius: 50%; background: var(--surface); border: 2px solid var(--glass-border); display: flex; align-items: center; justify-content: center; font-size: 0.8rem; font-weight: 700; color: var(--muted); position: relative; z-index: 2; transition: background-color 0.4s ease, border-color 0.4s ease, color 0.4s ease, opacity 0.4s ease, transform 0.4s ease, visibility 0.4s ease; flex-shrink: 0; }
     .step-dot.active { border-color: var(--accent); color: var(--accent); background: var(--accent-dim); box-shadow: none; }
     .step-dot.done { border-color: var(--emerald, #F0D190); background: var(--emerald, #F0D190); color: var(--bg, #14100A); }
     .step-line { flex: 1; height: 3px; background: var(--glass-border); position: relative; overflow: hidden; }
@@ -36,7 +36,7 @@
 
     /* ── Wizard Container ───────────────── */
     .wizard-container { position: relative; overflow: hidden; min-height: 300px; }
-    .wizard-step { position: absolute; top: 0; left: 0; width: 100%; opacity: 0; transform: translateX(60px); transition: all 0.45s cubic-bezier(0.4, 0, 0.2, 1); pointer-events: none; }
+    .wizard-step { position: absolute; top: 0; left: 0; width: 100%; opacity: 0; transform: translateX(60px); transition: background-color 0.45s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.45s cubic-bezier(0.4, 0, 0.2, 1), color 0.45s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.45s cubic-bezier(0.4, 0, 0.2, 1), transform 0.45s cubic-bezier(0.4, 0, 0.2, 1), visibility 0.45s cubic-bezier(0.4, 0, 0.2, 1); pointer-events: none; }
     .wizard-step.active { opacity: 1; transform: translateX(0); pointer-events: auto; position: relative; }
     .wizard-step.exit-left { opacity: 0; transform: translateX(-60px); }
 
@@ -46,8 +46,8 @@
 
     /* ── State Cards (Step 1) ───────────── */
     .state-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.8rem; margin-bottom: 1.5rem; }
-    .state-card { display: flex; flex-direction: column; align-items: center; gap: 0.4rem; padding: 1.2rem 0.6rem; border-radius: var(--radius); border: 2px solid var(--glass-border); background: var(--surface); cursor: pointer; transition: all 0.3s ease; user-select: none; }
-    .state-card:hover { border-color: var(--accent); background: var(--accent-dim); }
+    .state-card { display: flex; flex-direction: column; align-items: center; gap: 0.4rem; padding: 1.2rem 0.6rem; border-radius: var(--radius); border: 2px solid var(--glass-border); background: var(--surface); cursor: pointer; transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease, opacity 0.3s ease, transform 0.3s ease, visibility 0.3s ease; user-select: none; }
+    @media (hover:hover) and (pointer:fine) { .state-card:hover { border-color: var(--accent); background: var(--accent-dim); } }
     .state-card.selected { border-color: var(--accent); background: var(--accent-dim); box-shadow: none; }
     .state-card .state-emoji { font-size: 2rem; }
     .state-card .state-name { font-size: 0.8rem; font-weight: 600; color: var(--text); text-align: center; }
@@ -68,8 +68,8 @@
 
     /* ── Gesture Cards (Step 3) ─────────── */
     .gesture-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 0.8rem; margin-bottom: 1.5rem; }
-    .gesture-card { display: flex; flex-direction: column; align-items: center; gap: 0.4rem; padding: 1.2rem 0.6rem; border-radius: var(--radius); border: 2px solid var(--glass-border); background: var(--surface); cursor: pointer; transition: all 0.3s ease; user-select: none; }
-    .gesture-card:hover { border-color: var(--accent); background: var(--accent-dim); }
+    .gesture-card { display: flex; flex-direction: column; align-items: center; gap: 0.4rem; padding: 1.2rem 0.6rem; border-radius: var(--radius); border: 2px solid var(--glass-border); background: var(--surface); cursor: pointer; transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease, opacity 0.3s ease, transform 0.3s ease, visibility 0.3s ease; user-select: none; }
+    @media (hover:hover) and (pointer:fine) { .gesture-card:hover { border-color: var(--accent); background: var(--accent-dim); } }
     .gesture-card.selected { border-color: var(--accent); background: var(--accent-dim); box-shadow: none; }
     .gesture-card .gesture-emoji { font-size: 2.2rem; }
     .gesture-card .gesture-name { font-size: 0.78rem; font-weight: 600; color: var(--text); text-align: center; line-height: 1.3; }
@@ -95,11 +95,11 @@
 
     /* ── Navigation Buttons ─────────────── */
     .wizard-nav { display: flex; justify-content: space-between; align-items: center; margin-top: 2rem; gap: 1rem; }
-    .btn-wizard { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.75rem 1.8rem; border: 1px solid var(--glass-border); border-radius: var(--radius-full, 50px); background: var(--surface); color: var(--text); font-size: 0.9rem; font-weight: 600; cursor: pointer; font-family: var(--font-body, Montserrat, sans-serif); transition: all 0.3s ease; }
-    .btn-wizard:hover { border-color: var(--accent); color: var(--accent); }
+    .btn-wizard { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.75rem 1.8rem; border: 1px solid var(--glass-border); border-radius: var(--radius-full, 50px); background: var(--surface); color: var(--text); font-size: 0.9rem; font-weight: 600; cursor: pointer; font-family: var(--font-body, Montserrat, sans-serif); transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease, opacity 0.3s ease, transform 0.3s ease, visibility 0.3s ease; }
+    @media (hover:hover) and (pointer:fine) { .btn-wizard:hover { border-color: var(--accent); color: var(--accent); } }
     .btn-wizard:disabled { opacity: 0.4; cursor: not-allowed; pointer-events: none; }
     .btn-wizard.primary { background: linear-gradient(135deg, var(--accent), var(--emerald, #F0D190)); color: var(--bg, #14100A); border: none; font-weight: 800; box-shadow: none; }
-    .btn-wizard.primary:hover { transform: translateY(-2px); box-shadow: none; }
+    @media (hover:hover) and (pointer:fine) { .btn-wizard.primary:hover { transform: translateY(-2px); box-shadow: none; } }
 
     /* ── Results ─────────────────────────── */
     .results-card { background: var(--glass); border: 1px solid transparent; border-image: linear-gradient(135deg, var(--accent), var(--emerald, #F0D190), var(--amber)) 1; border-radius: var(--radius); padding: 2.5rem 2rem; text-align: center; animation: fadeInUp 0.6s ease both; position: relative; overflow: hidden; }
@@ -122,10 +122,10 @@
     .recommendation { background: var(--accent-dim); border: 1px solid var(--accent); border-radius: var(--radius); padding: 1rem; margin-bottom: 2rem; font-size: 0.85rem; color: var(--accent); font-weight: 600; line-height: 1.6; }
 
     .results-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.7rem; }
-    .btn-action { display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.65rem 1.4rem; border-radius: var(--radius-full, 50px); border: 1px solid var(--glass-border); background: var(--surface); color: var(--text); font-size: 0.85rem; font-weight: 600; cursor: pointer; text-decoration: none; font-family: var(--font-body, Montserrat, sans-serif); transition: all 0.25s ease; }
-    .btn-action:hover { border-color: var(--accent); color: var(--accent); }
+    .btn-action { display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.65rem 1.4rem; border-radius: var(--radius-full, 50px); border: 1px solid var(--glass-border); background: var(--surface); color: var(--text); font-size: 0.85rem; font-weight: 600; cursor: pointer; text-decoration: none; font-family: var(--font-body, Montserrat, sans-serif); transition: background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease, opacity 0.25s ease, transform 0.25s ease, visibility 0.25s ease; }
+    @media (hover:hover) and (pointer:fine) { .btn-action:hover { border-color: var(--accent); color: var(--accent); } }
     .btn-action.primary { background: linear-gradient(135deg, var(--accent), var(--emerald, #F0D190)); color: var(--bg, #14100A); border: none; font-weight: 800; box-shadow: none; }
-    .btn-action.primary:hover { box-shadow: none; }
+    @media (hover:hover) and (pointer:fine) { .btn-action.primary:hover { box-shadow: none; } }
     .btn-action.cta { background: linear-gradient(135deg, var(--amber), #F0D190); color: var(--bg, #14100A); border: none; font-weight: 800; }
 
     .hidden { display: none !important; }
@@ -165,7 +165,7 @@
 <!-- Topbar -->
 <nav class="topbar">
   <a href="../../index.html#return-tools" class="brand">
-    <img src="../../img/leon.webp" alt="P'Traders" class="brand-logo" />
+    <img src="../../img/leon.webp" alt="" class="brand-logo" />
     <span class="brand-text">P'Traders</span>
   </a>
   <div class="topbar-actions">
@@ -446,7 +446,7 @@
     return key;
   }
 
-  function applyLang() {
+  function applyLang() { document.documentElement.lang = currentLang;
     document.querySelectorAll("[data-i18n]").forEach(el => {
       const key = el.getAttribute("data-i18n");
       const val = t(key);

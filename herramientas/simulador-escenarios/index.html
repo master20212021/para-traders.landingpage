@@ -10,8 +10,8 @@
     /* ── Tool-specific styles ──────────── */
     .tool-page { max-width: 750px; margin: 0 auto; padding: 6rem 1.5rem 4rem; position: relative; z-index: 1; }
 
-    .tool-back { display: inline-flex; align-items: center; gap: 0.4rem; color: var(--muted); font-size: 0.85rem; text-decoration: none; margin-bottom: 2rem; transition: all var(--duration) var(--ease-out); }
-    .tool-back:hover { color: var(--accent); }
+    .tool-back { display: inline-flex; align-items: center; gap: 0.4rem; color: var(--muted); font-size: 0.85rem; text-decoration: none; margin-bottom: 2rem; transition: background-color var(--duration) var(--ease-out), border-color var(--duration) var(--ease-out), color var(--duration) var(--ease-out), opacity var(--duration) var(--ease-out), transform var(--duration) var(--ease-out), visibility var(--duration) var(--ease-out); }
+    @media (hover:hover) and (pointer:fine) { .tool-back:hover { color: var(--accent); } }
 
     .tool-header { text-align: center; margin-bottom: 3rem; }
     .tool-header .tool-icon { font-size: 3rem; margin-bottom: 1rem; }
@@ -39,10 +39,10 @@
       padding: 1.5rem;
       text-align: center;
       cursor: pointer;
-      transition: all var(--duration) var(--ease-out);
+      transition: background-color var(--duration) var(--ease-out), border-color var(--duration) var(--ease-out), color var(--duration) var(--ease-out), opacity var(--duration) var(--ease-out), transform var(--duration) var(--ease-out), visibility var(--duration) var(--ease-out);
       color: var(--text);
     }
-    .mode-btn:hover { border-color: var(--accent); transform: translateY(-2px); }
+    @media (hover:hover) and (pointer:fine) { .mode-btn:hover { border-color: var(--accent); transform: translateY(-2px); } }
     .mode-btn .mode-icon { font-size: 2rem; margin-bottom: 0.6rem; }
     .mode-btn .mode-name { font-size: 1.05rem; font-weight: 700; margin-bottom: 0.3rem; }
     .mode-btn .mode-desc { font-size: 0.8rem; color: var(--muted); line-height: 1.5; }
@@ -122,7 +122,7 @@
       padding: 1rem 1.3rem;
       text-align: left;
       cursor: pointer;
-      transition: all var(--duration) var(--ease-out);
+      transition: background-color var(--duration) var(--ease-out), border-color var(--duration) var(--ease-out), color var(--duration) var(--ease-out), opacity var(--duration) var(--ease-out), transform var(--duration) var(--ease-out), visibility var(--duration) var(--ease-out);
       color: var(--text);
       font-size: 0.95rem;
       font-weight: 500;
@@ -131,7 +131,7 @@
       align-items: flex-start;
       gap: 0.8rem;
     }
-    .option-btn:hover:not(.disabled) { border-color: var(--accent); background: var(--accent-dim); transform: translateX(4px); box-shadow: none; }
+    @media (hover:hover) and (pointer:fine) { .option-btn:hover:not(.disabled) { border-color: var(--accent); background: var(--accent-dim); transform: translateX(4px); box-shadow: none; } }
     .option-btn .option-letter {
       font-family: var(--font-mono);
       font-weight: 700;
@@ -328,10 +328,10 @@
       font-size: 0.85rem;
       font-weight: 600;
       cursor: pointer;
-      transition: all var(--duration) var(--ease-out);
+      transition: background-color var(--duration) var(--ease-out), border-color var(--duration) var(--ease-out), color var(--duration) var(--ease-out), opacity var(--duration) var(--ease-out), transform var(--duration) var(--ease-out), visibility var(--duration) var(--ease-out);
       text-decoration: none;
     }
-    .btn-download:hover { border-color: var(--accent); color: var(--accent); }
+    @media (hover:hover) and (pointer:fine) { .btn-download:hover { border-color: var(--accent); color: var(--accent); } }
 
     /* ── Pressure mode visual cues ──────── */
     .pressure-active .scenario-card {
@@ -381,7 +381,7 @@
 <!-- Topbar -->
 <nav class="topbar">
   <a href="../../index.html#return-tools" class="brand">
-    <img src="../../img/leon.webp" alt="P'Traders" class="brand-logo" />
+    <img src="../../img/leon.webp" alt="" class="brand-logo" />
     <span class="brand-text">P'Traders</span>
   </a>
   <div class="topbar-actions">

@@ -10,8 +10,8 @@
     /* ── Tool-specific styles ──────────── */
     .tool-page { max-width: 750px; margin: 0 auto; padding: 6rem 1.5rem 4rem; position: relative; z-index: 1; }
 
-    .tool-back { display: inline-flex; align-items: center; gap: 0.4rem; color: var(--muted); font-size: 0.85rem; text-decoration: none; margin-bottom: 2rem; transition: all var(--duration) var(--ease-out); }
-    .tool-back:hover { color: var(--accent); }
+    .tool-back { display: inline-flex; align-items: center; gap: 0.4rem; color: var(--muted); font-size: 0.85rem; text-decoration: none; margin-bottom: 2rem; transition: background-color var(--duration) var(--ease-out), border-color var(--duration) var(--ease-out), color var(--duration) var(--ease-out), opacity var(--duration) var(--ease-out), transform var(--duration) var(--ease-out), visibility var(--duration) var(--ease-out); }
+    @media (hover:hover) and (pointer:fine) { .tool-back:hover { color: var(--accent); } }
 
     .tool-header { text-align: center; margin-bottom: 3rem; }
     .tool-header .tool-icon { font-size: 3rem; margin-bottom: 1rem; }
@@ -45,7 +45,7 @@
       transition: background 0.2s;
       border-bottom: 1px solid transparent;
     }
-    .category-header:hover { background: rgba(255,255,255,0.02); }
+    @media (hover:hover) and (pointer:fine) { .category-header:hover { background: rgba(255,255,255,0.02); } }
     .category-card.open .category-header { border-bottom-color: var(--glass-border); }
 
     .category-icon { font-size: 1.4rem; flex-shrink: 0; }
@@ -88,7 +88,7 @@
       transition: background 0.2s;
     }
     .check-item:last-child { border-bottom: none; }
-    .check-item:hover { background: rgba(255,255,255,0.02); border-radius: 0; margin: 0 -0.5rem; padding-left: 0.5rem; padding-right: 0.5rem; }
+    @media (hover:hover) and (pointer:fine) { .check-item:hover { background: rgba(255,255,255,0.02); border-radius: 0; margin: 0 -0.5rem; padding-left: 0.5rem; padding-right: 0.5rem; } }
 
     .check-text {
       flex: 1;
@@ -96,7 +96,7 @@
       font-weight: 500;
       color: var(--text);
       line-height: 1.4;
-      transition: all 0.3s;
+      transition: background-color 0.3s, border-color 0.3s, color 0.3s, opacity 0.3s, transform 0.3s, visibility 0.3s;
     }
     .check-item.checked .check-text { color: var(--muted); }
 
@@ -105,7 +105,7 @@
       width: 28px;
       text-align: center;
       flex-shrink: 0;
-      transition: all 0.3s var(--ease-spring);
+      transition: background-color 0.3s var(--ease-spring), border-color 0.3s var(--ease-spring), color 0.3s var(--ease-spring), opacity 0.3s var(--ease-spring), transform 0.3s var(--ease-spring), visibility 0.3s var(--ease-spring);
     }
     .check-status.on { animation: popIn 0.3s var(--ease-spring); }
 
@@ -124,7 +124,7 @@
       background: rgba(232,71,63, 0.15);
       border: 1px solid rgba(232,71,63, 0.3);
       border-radius: 0;
-      transition: all 0.35s var(--ease-out);
+      transition: background-color 0.35s var(--ease-out), border-color 0.35s var(--ease-out), color 0.35s var(--ease-out), opacity 0.35s var(--ease-out), transform 0.35s var(--ease-out), visibility 0.35s var(--ease-out);
     }
     .toggle-track::before {
       content: '';
@@ -145,7 +145,7 @@
       top: 2px;
       background: #E8473F;
       border-radius: 50%;
-      transition: all 0.35s var(--ease-spring);
+      transition: background-color 0.35s var(--ease-spring), border-color 0.35s var(--ease-spring), color 0.35s var(--ease-spring), opacity 0.35s var(--ease-spring), transform 0.35s var(--ease-spring), visibility 0.35s var(--ease-spring);
       box-shadow: 0 2px 8px rgba(232,71,63, 0.3);
     }
     .toggle-switch input:checked + .toggle-track {
@@ -241,7 +241,7 @@
       font-size: 1.05rem;
       font-weight: 700;
       margin-bottom: 1rem;
-      transition: all 0.5s;
+      transition: background-color 0.5s, border-color 0.5s, color 0.5s, opacity 0.5s, transform 0.5s, visibility 0.5s;
       text-align: center;
     }
     .verdict-box.green { background: rgba(240,209,144, 0.12); color: #F0D190; border: 1px solid rgba(240,209,144, 0.3); }
@@ -318,12 +318,12 @@
       font-size: 0.85rem;
       font-weight: 600;
       cursor: pointer;
-      transition: all var(--duration) var(--ease-out);
+      transition: background-color var(--duration) var(--ease-out), border-color var(--duration) var(--ease-out), color var(--duration) var(--ease-out), opacity var(--duration) var(--ease-out), transform var(--duration) var(--ease-out), visibility var(--duration) var(--ease-out);
       text-decoration: none;
       font-family: var(--font-body);
     }
-    .btn-action:hover { border-color: var(--accent); color: var(--accent); }
-    .btn-action.reset:hover { border-color: var(--rose); color: var(--rose); }
+    @media (hover:hover) and (pointer:fine) { .btn-action:hover { border-color: var(--accent); color: var(--accent); } }
+    @media (hover:hover) and (pointer:fine) { .btn-action.reset:hover { border-color: var(--rose); color: var(--rose); } }
     .btn-action.cta {
       background: var(--accent);
       color: #14100A;
@@ -331,7 +331,7 @@
       font-weight: 700;
       box-shadow: 0 4px 16px var(--accent-glow);
     }
-    .btn-action.cta:hover { transform: translateY(-1px); box-shadow: 0 6px 24px var(--accent-glow); }
+    @media (hover:hover) and (pointer:fine) { .btn-action.cta:hover { transform: translateY(-1px); box-shadow: 0 6px 24px var(--accent-glow); } }
 
     /* ── Animations ─────────────────────── */
     @keyframes fadeInUp {
@@ -370,7 +370,7 @@
 <!-- Topbar -->
 <nav class="topbar">
   <a href="../../index.html#return-tools" class="brand">
-    <img src="../../img/leon.webp" alt="P'Traders" class="brand-logo" />
+    <img src="../../img/leon.webp" alt="" class="brand-logo" />
     <span class="brand-text">P'Traders</span>
   </a>
   <div class="topbar-actions">
