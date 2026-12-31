@@ -5,10 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Detector de Saboteadores — P'Traders</title>
   <meta name="description" content="Descubre los saboteadores mentales que destruyen tus resultados en trading. Herramienta interactiva del Módulo 2.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
   <link rel="stylesheet" href="../../css/style.css">
   <style>
     /* ── Tool-specific styles ──────────── */
@@ -20,7 +16,7 @@
     .tool-header { text-align: center; margin-bottom: 3rem; }
     .tool-header .tool-icon { font-size: 3rem; margin-bottom: 1rem; }
     .tool-header h1 { font-size: clamp(1.6rem, 4vw, 2.2rem); font-weight: 800; margin-bottom: 0.5rem; }
-    .tool-header .module-badge { display: inline-block; background: var(--accent-dim); color: var(--accent); font-family: var(--font-mono); font-size: 0.75rem; font-weight: 700; padding: 0.3rem 0.8rem; border-radius: 20px; letter-spacing: 0.08em; }
+    .tool-header .module-badge { display: inline-block; background: var(--accent-dim); color: var(--accent); font-family: var(--font-mono); font-size: 0.75rem; font-weight: 700; padding: 0.3rem 0.8rem; border-radius: 0; letter-spacing: 0.08em; }
     .tool-header p { color: var(--muted); margin-top: 1rem; line-height: 1.7; }
 
     .instructions { background: var(--glass); border: 1px solid var(--glass-border); border-radius: var(--radius); padding: 1.5rem; margin-bottom: 2.5rem; }
@@ -30,15 +26,15 @@
     /* ── Progress ────────────────────────── */
     .progress-bar-container {
       background: var(--surface);
-      border-radius: 6px;
+      border-radius: 0;
       height: 8px;
       margin-bottom: 2rem;
       overflow: hidden;
     }
     .progress-bar-fill {
       height: 100%;
-      background: linear-gradient(90deg, var(--accent), #2668ff);
-      border-radius: 6px;
+      background: var(--accent);
+      border-radius: 0;
       transition: width 0.4s cubic-bezier(0.22, 1, 0.36, 1);
       width: 0%;
     }
@@ -71,7 +67,7 @@
     .scenario-card:nth-child(10) { animation-delay: 0.36s; }
 
     .scenario-card:hover { border-color: var(--accent-glow); }
-    .scenario-card.answered { border-color: rgba(0, 229, 255, 0.25); }
+    .scenario-card.answered { border-color: rgba(223,182,100, 0.25); }
 
     .scenario-number {
       display: inline-block;
@@ -81,7 +77,7 @@
       color: var(--bg);
       background: var(--accent);
       padding: 0.2rem 0.6rem;
-      border-radius: 10px;
+      border-radius: 0;
       letter-spacing: 0.08em;
       margin-bottom: 0.8rem;
     }
@@ -107,7 +103,7 @@
       text-align: left;
       background: var(--surface);
       border: 1px solid var(--glass-border);
-      border-radius: 12px;
+      border-radius: 0;
       padding: 0.9rem 1.2rem;
       color: var(--text);
       font-size: 0.9rem;
@@ -124,14 +120,14 @@
     .option-btn.selected {
       background: var(--accent-dim);
       border-color: var(--accent);
-      box-shadow: 0 0 15px var(--accent-glow);
+      box-shadow: none;
     }
 
     .option-letter {
       flex-shrink: 0;
       width: 28px;
       height: 28px;
-      border-radius: 8px;
+      border-radius: 0;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -259,12 +255,12 @@
       flex: 1;
       height: 10px;
       background: var(--surface);
-      border-radius: 5px;
+      border-radius: 0;
       overflow: hidden;
     }
     .bar-fill {
       height: 100%;
-      border-radius: 5px;
+      border-radius: 0;
       transition: width 0.8s cubic-bezier(0.22, 1, 0.36, 1);
     }
     .bar-value {
@@ -305,13 +301,13 @@
       font-size: 0.75rem;
       font-weight: 700;
       padding: 0.15rem 0.5rem;
-      border-radius: 10px;
+      border-radius: 0;
       display: inline-block;
       margin-bottom: 0.4rem;
     }
-    .secondary-score.high { background: rgba(251,113,133,0.15); color: var(--rose); }
-    .secondary-score.mid { background: rgba(251,191,36,0.15); color: var(--amber); }
-    .secondary-score.low { background: rgba(52,211,153,0.15); color: var(--emerald); }
+    .secondary-score.high { background: rgba(232,71,63,0.15); color: var(--rose); }
+    .secondary-score.mid { background: rgba(223,182,100,0.15); color: var(--amber); }
+    .secondary-score.low { background: rgba(240,209,144,0.15); color: var(--emerald); }
     .secondary-desc {
       font-size: 0.83rem;
       color: var(--muted);
@@ -358,6 +354,10 @@
       .bar-label { width: 80px; font-size: 0.65rem; }
     }
   </style>
+  <link rel="icon" href="../../icono.png" type="image/png">
+  <meta name="theme-color" content="#000000">
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="../../css/marca.css">
 </head>
 <body>
 
@@ -367,9 +367,9 @@
 
 <!-- Topbar -->
 <nav class="topbar">
-  <a href="/#return-tools" class="brand">
-    <img src="../../logo.svg" alt="P'Traders" class="brand-logo" />
-    <span class="brand-text">P'TRADERS</span>
+  <a href="../../index.html#return-tools" class="brand">
+    <img src="../../img/leon.webp" alt="P'Traders" class="brand-logo" />
+    <span class="brand-text">P'Traders</span>
   </a>
   <div class="topbar-actions">
     <div class="lang-toggle">
@@ -380,17 +380,17 @@
 </nav>
 
 <main class="tool-page">
-  <a href="/#return-tools" class="tool-back"><i class="fas fa-arrow-left"></i> <span data-i18n="dsBack">Volver al inicio</span></a>
+  <a href="../../index.html#return-tools" class="tool-back"><i class="fas fa-arrow-left"></i> <span data-i18n="dsBack">Volver al inicio</span></a>
 
   <div class="tool-header">
     <div class="tool-icon">🔍</div>
     <span class="module-badge" data-i18n="dsModule">MÓDULO 2</span>
     <h1 data-i18n="dsTitle">Detector de Saboteadores</h1>
-    <p data-i18n="dsSubtitle">Tu peor enemigo en el trading tiene nombre. Responde estos 10 escenarios con total honestidad y descubrirás los patrones inconscientes que destruyen tus resultados.</p>
+    <p data-i18n="dsSubtitle">Diez situaciones. Elige lo que harías de verdad y mira qué error se repite.</p>
   </div>
 
   <div class="instructions">
-    <h3 data-i18n="dsHowTitle">🎯 Cómo funciona</h3>
+    <h3 data-i18n="dsHowTitle">Cómo funciona</h3>
     <p data-i18n="dsHowDesc">Lee cada escenario de trading y elige la respuesta que <strong>más se parece</strong> a lo que realmente harías (no lo que "deberías" hacer). No hay respuestas correctas. Al final descubrirás tu perfil de saboteador dominante.</p>
   </div>
 
@@ -525,6 +525,7 @@
 
 </main>
 
+<script src="../../js/marca.js"></script>
 <script src="../../js/i18n.js"></script>
 <script src="../../js/auth.js"></script>
 <script src="../shared/auth-guard.js"></script>
@@ -534,7 +535,7 @@
   // ── Saboteur Profiles ───────────────────
   const SABOTEURS = {
     negador: {
-      icon: '🙈', color: '#a855f7',
+      icon: '', color: '#F0D190',
       es: {
         name: 'El Negador',
         subtitle: 'THE DENIER',
@@ -559,7 +560,7 @@
       }
     },
     vengador: {
-      icon: '😤', color: '#ff4d6a',
+      icon: '', color: '#E8473F',
       es: {
         name: 'El Vengador',
         subtitle: 'THE AVENGER',
@@ -584,7 +585,7 @@
       }
     },
     impulsivo: {
-      icon: '⚡', color: '#ff8a3a',
+      icon: '', color: '#E08A5B',
       es: {
         name: 'El Impulsivo',
         subtitle: 'THE IMPULSIVE',
@@ -609,14 +610,14 @@
       }
     },
     perfeccionista: {
-      icon: '🎯', color: '#2668ff',
+      icon: '', color: '#B4863B',
       es: {
         name: 'El Perfeccionista',
         subtitle: 'THE PERFECTIONIST',
         desc: 'Tu saboteador dominante es El Perfeccionista. No puedes aceptar pérdidas ni resultados negativos. Fuerzas trades para "terminar en verde", doblas para recuperar y te obsesionas con el P&L. Esta necesidad de perfección te ciega ante la realidad: perder es parte del negocio.',
         advice: [
           'Cambia tu métrica de éxito: de "ganar dinero" a "seguir el plan". Un trade perdedor siguiendo el plan es un éxito.',
-          'Define tu expectativa realista: incluso los mejores traders pierden el 40-50% de sus trades.',
+          'Acepta esto antes de entrar: una operación bien hecha también puede perder.',
           'Deja de mirar el P&L durante la sesión — evalúa solo al final del día.',
           'Acepta que los meses negativos existen. Son parte del camino, no un fracaso.'
         ]
@@ -627,14 +628,14 @@
         desc: 'Your dominant saboteur is The Perfectionist. You can\'t accept losses or negative results. You force trades to "end green," double down to recover, and obsess over P&L. This need for perfection blinds you to reality: losing is part of the business.',
         advice: [
           'Change your success metric: from "making money" to "following the plan." A losing trade following the plan is a success.',
-          'Define realistic expectations: even the best traders lose 40-50% of their trades.',
+          'Accept this before you enter: a trade done right can still lose.',
           'Stop watching P&L during the session — evaluate only at end of day.',
           'Accept that negative months exist. They\'re part of the journey, not failure.'
         ]
       }
     },
     seguidor: {
-      icon: '🐑', color: '#00e5ff',
+      icon: '', color: '#DFB664',
       es: {
         name: 'El Seguidor',
         subtitle: 'THE FOLLOWER',
@@ -682,8 +683,8 @@
       dsBack: "Volver al inicio",
       dsModule: "MÓDULO 2",
       dsTitle: "Detector de Saboteadores",
-      dsSubtitle: "Tu peor enemigo en el trading tiene nombre. Responde estos 10 escenarios con total honestidad y descubrirás los patrones inconscientes que destruyen tus resultados.",
-      dsHowTitle: "🎯 Cómo funciona",
+      dsSubtitle: "Diez situaciones. Elige lo que harías de verdad y mira qué error se repite.",
+      dsHowTitle: "Cómo funciona",
       dsHowDesc: 'Lee cada escenario de trading y elige la respuesta que <strong>más se parece</strong> a lo que realmente harías (no lo que "deberías" hacer). No hay respuestas correctas. Al final descubrirás tu perfil de saboteador dominante.',
       dsProgress: "0 / 10",
       dsProgressHint: "Responde los 10 escenarios para continuar",
@@ -740,14 +741,14 @@
       dsQ10B: "Fuerzo trades los últimos días para cerrar en verde.",
       dsQ10C: "Me siento un fracasado, esto no es para mí.",
       dsResultTitle: "TU SABOTEADOR DOMINANTE",
-      dsSecondaryTitle: "📊 Mapa completo de saboteadores",
+      dsSecondaryTitle: "Mapa completo de saboteadores",
       dsSecondaryDesc: "Estos son todos los patrones detectados en tus respuestas:",
       dsHealthy: "Respuestas saludables",
-      dsHealthyMsg: "¡Excelente! No se detectaron patrones de sabotaje. Tus respuestas indican disciplina y control emocional sólido. Sigue así.",
-      dsRetake: "🔄 Repetir test",
-      dsDownload: "📥 Descargar resultado",
-      dsCta: "🔥 Quiero el curso completo",
-      dsAdviceTitle: "💡 Plan de acción:",
+      dsHealthyMsg: "En estas diez respuestas no salió ningún saboteador. Vuelve a hacerlo después de una mala semana.",
+      dsRetake: "Repetir test",
+      dsDownload: "Descargar resultado",
+      dsCta: "Volver a mis herramientas",
+      dsAdviceTitle: "Plan de acción:",
       dsScoreLabel: "puntos",
       dsNegador: "El Negador",
       dsVengador: "El Vengador",
@@ -759,8 +760,8 @@
       dsBack: "Back to home",
       dsModule: "MODULE 2",
       dsTitle: "Saboteur Detector",
-      dsSubtitle: "Your worst enemy in trading has a name. Answer these 10 scenarios with total honesty and discover the unconscious patterns destroying your results.",
-      dsHowTitle: "🎯 How it works",
+      dsSubtitle: "Ten situations. Choose what you would really do and see which mistake repeats.",
+      dsHowTitle: "How it works",
       dsHowDesc: 'Read each trading scenario and choose the response that <strong>most closely matches</strong> what you\'d actually do (not what you "should" do). There are no right answers. At the end you\'ll discover your dominant saboteur profile.',
       dsProgress: "0 / 10",
       dsProgressHint: "Answer all 10 scenarios to continue",
@@ -817,14 +818,14 @@
       dsQ10B: "I force trades in the last few days to close in the green.",
       dsQ10C: "I feel like a failure, this isn't for me.",
       dsResultTitle: "YOUR DOMINANT SABOTEUR",
-      dsSecondaryTitle: "📊 Complete saboteur map",
+      dsSecondaryTitle: "Complete saboteur map",
       dsSecondaryDesc: "These are all the patterns detected in your answers:",
       dsHealthy: "Healthy responses",
-      dsHealthyMsg: "Excellent! No sabotage patterns detected. Your responses indicate solid discipline and emotional control. Keep it up.",
-      dsRetake: "🔄 Retake test",
-      dsDownload: "📥 Download result",
-      dsCta: "🔥 I want the full course",
-      dsAdviceTitle: "💡 Action plan:",
+      dsHealthyMsg: "No saboteur showed up in these ten answers. Take it again after a bad week.",
+      dsRetake: "Retake test",
+      dsDownload: "Download result",
+      dsCta: "Back to my tools",
+      dsAdviceTitle: "Action plan:",
       dsScoreLabel: "points",
       dsNegador: "The Denier",
       dsVengador: "The Avenger",
@@ -1017,7 +1018,7 @@
             <span class="secondary-icon">${s.icon}</span>
             <div class="secondary-info">
               <p class="secondary-name" style="color:${s.color}">${profile.name}</p>
-              <span class="secondary-score ${level}">${score} ${t.dsScoreLabel}</span>
+              <span class="secondary-score ${level}">${score} ${score === 1 ? t.dsScoreLabel.slice(0, -1) : t.dsScoreLabel}</span>
               <p class="secondary-desc">${profile.desc.substring(0, 120)}…</p>
             </div>
           </div>`;
@@ -1033,7 +1034,7 @@
         <button class="btn-download" id="download-btn">${t.dsDownload}</button>
       </div>
       <div style="margin-top:2rem">
-        <a href="https://go.hotmart.com/K101236595F?dp=1" target="_blank" rel="noopener" class="btn btn-primary">${t.dsCta}</a>
+        <a href="../../index.html#tools" class="btn btn-primary">${t.dsCta}</a>
       </div>`;
 
     html += '</div>'; // results-panel
@@ -1121,7 +1122,7 @@
       const s = SABOTEURS[key];
       const label = saboteurLabels[currentLang][key];
       const bar = '█'.repeat(score) + '░'.repeat(Math.max(0, 6 - score));
-      text += `${s.icon} ${label}: ${bar} ${score} ${t.dsScoreLabel}\n`;
+      text += `${s.icon} ${label}: ${bar} ${score} ${score === 1 ? t.dsScoreLabel.slice(0, -1) : t.dsScoreLabel}\n`;
     });
 
     text += `\n${currentLang === 'es' ? 'Respuestas saludables' : 'Healthy responses'}: ${healthyCount}/10\n`;
