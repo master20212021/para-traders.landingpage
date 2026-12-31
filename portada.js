@@ -1,4 +1,4 @@
-/* P'Traders, portada estilo Apple. Conserva lo de la web actual: idioma en pt_lang, acceso con Auth (js/auth.js),
+/* Para Traders, portada estilo Apple. Conserva lo de la web actual: idioma en pt_lang, acceso con Auth (js/auth.js),
    ids del modal, id="tools" y el regreso desde las herramientas con #return-tools. */
 (() => {
   const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
@@ -22,7 +22,7 @@
     n11: 'Commitment Contract', d11: 'You choose your commitments and sign them.',
     z1: 'YOU LOSE.', z2: 'THE PLAN HOLDS.', z3: 'That is what you train in the course. We give no signals and promise no profits.',
     riesgo: 'Trading carries a high level of risk and you can lose money. This course is educational and covers the psychological side of trading. Past performance does not indicate future results.',
-    f1: 'Privacy', f2: 'Terms', f3: 'Contact', f5: "© 2026 P'Traders. All rights reserved.",
+    f1: 'Privacy', f2: 'Terms', f3: 'Contact', f5: "© 2026 Para Traders. All rights reserved.",
     md1: 'Enter your code', md2: 'We emailed it to you when you bought the course. It opens all 11 tools.', md3: 'Open the tools', md4: 'Go back', md5: 'Don’t have the course yet? See it here',
     titulo: 'Trading psychology course in Spanish | Para Traders', descripcion: 'Video course in Spanish for traders who break their plan after a loss. Includes 11 web tools. $97 on Hotmart, with a 7-day guarantee.',
     nav3: 'Modules', nav4: 'Questions', ctac: 'Course, $97', alt6: 'The gold plate with the word plan, put together from seven pieces',

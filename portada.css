@@ -65,7 +65,7 @@ p{text-wrap:pretty}
 .idiomas button.active{color:var(--oro)}
 .cabeza .solo-ancho{display:none}
 .cabeza .compra{display:none;text-decoration:none}
-@media (max-width:344px){.marca span{display:none}}
+@media (max-width:359px){.marca span{display:none}}
 /* celular, ya pasada la portada: el nombre cede su lugar al botón de compra */
 @media (max-width:699px){
   .saltos{display:none}
@@ -293,7 +293,10 @@ footer nav a{display:inline-flex;align-items:center;min-height:44px;text-decorat
 }
 /* celular: la ventana arriba, para que el teclado no tape el botón */
 @media (max-width:699px){.velo{place-items:start center;padding-top:calc(var(--cabeza) + .25rem)}}
-@media (min-width:1000px){.cabeza .amplio{display:inline-flex}.mandos.dos .placa{font-size:var(--texto)}}
+/* tableta: textos cortos en la barra para que el nombre completo quepa sin apretar */
+@media (min-width:700px) and (max-width:899px){.cabeza .largo{display:none}.cabeza .corto{display:inline}}
+@media (min-width:1120px){.cabeza .amplio{display:inline-flex}}
+@media (min-width:1000px){.mandos.dos .placa{font-size:var(--texto)}}
 @media (min-width:700px) and (max-width:999px){.tablero{gap:2rem;padding:2.25rem 1.75rem}.cabeza nav{gap:1.125rem}.lista button{column-gap:.75rem}}
 /* pantallas bajas: el navegador dentro de Instagram o un celular chico */
 @media (max-width:699px) and (max-height:700px){.dicho{padding-top:calc(var(--cabeza) + .5rem)}.dicho p{margin-top:.625rem;line-height:1.4}.dicho .placa{margin-top:.875rem;min-height:3.25rem}.dicho .nota{margin-top:.5rem}:root{--gigante:min(16.5vw,5rem)}}
