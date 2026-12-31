@@ -5,10 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Simulador de Escenarios — P'Traders</title>
   <meta name="description" content="Practica la toma de decisiones bajo presión en escenarios controlados de trading. Herramienta del Módulo 5.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
   <link rel="stylesheet" href="../../css/style.css">
   <style>
     /* ── Tool-specific styles ──────────── */
@@ -20,7 +16,7 @@
     .tool-header { text-align: center; margin-bottom: 3rem; }
     .tool-header .tool-icon { font-size: 3rem; margin-bottom: 1rem; }
     .tool-header h1 { font-size: clamp(1.6rem, 4vw, 2.2rem); font-weight: 800; margin-bottom: 0.5rem; }
-    .tool-header .module-badge { display: inline-block; background: var(--accent-dim); color: var(--accent); font-family: var(--font-mono); font-size: 0.75rem; font-weight: 700; padding: 0.3rem 0.8rem; border-radius: 20px; letter-spacing: 0.08em; }
+    .tool-header .module-badge { display: inline-block; background: var(--accent-dim); color: var(--accent); font-family: var(--font-mono); font-size: 0.75rem; font-weight: 700; padding: 0.3rem 0.8rem; border-radius: 0; letter-spacing: 0.08em; }
     .tool-header p { color: var(--muted); margin-top: 1rem; line-height: 1.7; }
 
     .instructions { background: var(--glass); border: 1px solid var(--glass-border); border-radius: var(--radius); padding: 1.5rem; margin-bottom: 2.5rem; }
@@ -50,7 +46,7 @@
     .mode-btn .mode-icon { font-size: 2rem; margin-bottom: 0.6rem; }
     .mode-btn .mode-name { font-size: 1.05rem; font-weight: 700; margin-bottom: 0.3rem; }
     .mode-btn .mode-desc { font-size: 0.8rem; color: var(--muted); line-height: 1.5; }
-    .mode-btn.selected { border-color: var(--accent); background: var(--accent-dim); box-shadow: 0 0 30px var(--accent-glow); }
+    .mode-btn.selected { border-color: var(--accent); background: var(--accent-dim); box-shadow: none; }
 
     /* ── Scenario Card ──────────────────── */
     .scenario-wrapper {
@@ -75,12 +71,12 @@
       width: 100%;
       height: 8px;
       background: var(--surface);
-      border-radius: 4px;
+      border-radius: 0;
       overflow: hidden;
     }
     .timer-fill {
       height: 100%;
-      border-radius: 4px;
+      border-radius: 0;
       background: var(--emerald);
       transition: width 0.1s linear, background 0.3s ease;
       width: 100%;
@@ -135,7 +131,7 @@
       align-items: flex-start;
       gap: 0.8rem;
     }
-    .option-btn:hover:not(.disabled) { border-color: var(--accent); background: var(--accent-dim); transform: translateX(4px); box-shadow: 0 0 20px var(--accent-glow); }
+    .option-btn:hover:not(.disabled) { border-color: var(--accent); background: var(--accent-dim); transform: translateX(4px); box-shadow: none; }
     .option-btn .option-letter {
       font-family: var(--font-mono);
       font-weight: 700;
@@ -144,15 +140,15 @@
       color: var(--accent);
       width: 32px;
       height: 32px;
-      border-radius: 8px;
+      border-radius: 0;
       display: flex;
       align-items: center;
       justify-content: center;
       flex-shrink: 0;
     }
-    .option-btn.correct { border-color: var(--emerald); background: rgba(52, 211, 153, 0.08); }
+    .option-btn.correct { border-color: var(--emerald); background: rgba(240,209,144, 0.08); }
     .option-btn.correct .option-letter { background: var(--emerald); color: #000; }
-    .option-btn.wrong { border-color: var(--rose); background: rgba(244, 63, 94, 0.08); }
+    .option-btn.wrong { border-color: var(--rose); background: rgba(232,71,63, 0.08); }
     .option-btn.wrong .option-letter { background: var(--rose); color: #fff; }
     .option-btn.disabled { pointer-events: none; opacity: 0.6; }
     .option-btn.disabled.correct { opacity: 1; }
@@ -167,8 +163,8 @@
       margin-bottom: 1.5rem;
       animation: slideIn 0.4s ease both;
     }
-    .feedback-card.correct-fb { border-color: rgba(52, 211, 153, 0.4); }
-    .feedback-card.wrong-fb { border-color: rgba(244, 63, 94, 0.4); }
+    .feedback-card.correct-fb { border-color: rgba(240,209,144, 0.4); }
+    .feedback-card.wrong-fb { border-color: rgba(232,71,63, 0.4); }
     .feedback-icon { font-size: 1.8rem; margin-bottom: 0.5rem; }
     .feedback-title { font-size: 1rem; font-weight: 700; margin-bottom: 0.5rem; }
     .feedback-title.correct-title { color: var(--emerald); }
@@ -261,12 +257,12 @@
       flex: 1;
       height: 10px;
       background: var(--surface);
-      border-radius: 5px;
+      border-radius: 0;
       overflow: hidden;
     }
     .bar-fill {
       height: 100%;
-      border-radius: 5px;
+      border-radius: 0;
       transition: width 0.8s cubic-bezier(0.22, 1, 0.36, 1);
     }
     .bar-value {
@@ -303,7 +299,7 @@
     }
     .wrong-item {
       background: var(--surface);
-      border-left: 3px solid var(--rose);
+      
       border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
       padding: 1rem 1.2rem;
       margin-bottom: 0.8rem;
@@ -339,8 +335,8 @@
 
     /* ── Pressure mode visual cues ──────── */
     .pressure-active .scenario-card {
-      border-color: rgba(244, 63, 94, 0.2);
-      box-shadow: 0 0 40px rgba(244, 63, 94, 0.05);
+      border-color: rgba(232,71,63, 0.2);
+      box-shadow: none;
     }
     .pressure-active .scenario-counter {
       color: var(--rose);
@@ -371,6 +367,10 @@
       .results-panel { padding: 1.5rem; }
     }
   </style>
+  <link rel="icon" href="../../icono.png" type="image/png">
+  <meta name="theme-color" content="#000000">
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="../../css/marca.css">
 </head>
 <body>
 
@@ -380,9 +380,9 @@
 
 <!-- Topbar -->
 <nav class="topbar">
-  <a href="/#return-tools" class="brand">
-    <img src="../../logo.svg" alt="P'Traders" class="brand-logo" />
-    <span class="brand-text">P'TRADERS</span>
+  <a href="../../index.html#return-tools" class="brand">
+    <img src="../../img/leon.webp" alt="P'Traders" class="brand-logo" />
+    <span class="brand-text">P'Traders</span>
   </a>
   <div class="topbar-actions">
     <div class="lang-toggle">
@@ -393,7 +393,7 @@
 </nav>
 
 <main class="tool-page">
-  <a href="/#return-tools" class="tool-back"><i class="fas fa-arrow-left"></i> <span data-i18n="seBack">Volver al inicio</span></a>
+  <a href="../../index.html#return-tools" class="tool-back"><i class="fas fa-arrow-left"></i> <span data-i18n="seBack">Volver al inicio</span></a>
 
   <div class="tool-header">
     <div class="tool-icon">🎲</div>
@@ -403,8 +403,8 @@
   </div>
 
   <div class="instructions" id="instructions-panel">
-    <h3 data-i18n="seInstrTitle">🎯 ¿Cómo funciona?</h3>
-    <p data-i18n="seInstrDesc">Elige un modo, enfrenta 10 escenarios reales de trading y toma la mejor decisión. En modo Presión tendrás 30 segundos por escenario — igual que en el mercado real.</p>
+    <h3 data-i18n="seInstrTitle">¿Cómo funciona?</h3>
+    <p data-i18n="seInstrDesc">Elige un modo y decide en 10 situaciones. En modo Presión tienes 30 segundos para cada una.</p>
   </div>
 
   <!-- Mode Selection -->
@@ -418,7 +418,7 @@
       <button class="mode-btn" id="mode-pressure">
         <div class="mode-icon">⚡</div>
         <div class="mode-name" data-i18n="seModePressure">Presión</div>
-        <div class="mode-desc" data-i18n="seModePressureDesc">30 segundos por escenario. Simula el estrés real del trading.</div>
+        <div class="mode-desc" data-i18n="seModePressureDesc">30 segundos por situación.</div>
       </button>
     </div>
   </div>
@@ -431,6 +431,7 @@
 
 </main>
 
+<script src="../../js/marca.js"></script>
 <script src="../../js/i18n.js"></script>
 <script src="../../js/auth.js"></script>
 <script src="../shared/auth-guard.js"></script>
@@ -444,27 +445,27 @@
       seModule: "MÓDULO 5",
       seTitle: "Simulador de Escenarios",
       seSubtitle: "La demo es tu gimnasio mental — como entrenas, operas. Practica la toma de decisiones bajo presión en escenarios controlados.",
-      seInstrTitle: "🎯 ¿Cómo funciona?",
-      seInstrDesc: "Elige un modo, enfrenta 10 escenarios reales de trading y toma la mejor decisión. En modo Presión tendrás 30 segundos por escenario — igual que en el mercado real.",
+      seInstrTitle: "¿Cómo funciona?",
+      seInstrDesc: "Elige un modo y decide en 10 situaciones. En modo Presión tienes 30 segundos para cada una.",
       seModePractice: "Práctica",
       seModePracticeDesc: "Sin timer. Aprende a tu ritmo.",
       seModePressure: "Presión",
-      seModePressureDesc: "30 segundos por escenario. Simula el estrés real del trading.",
+      seModePressureDesc: "30 segundos por situación.",
       seScenario: "ESCENARIO",
       seOf: "de",
-      seTimerUp: "⏰ ¡Se acabó el tiempo! En el trading real, la indecisión cuesta dinero.",
-      seCorrect: "✅ ¡Decisión correcta!",
-      seWrong: "❌ No es la mejor decisión",
+      seTimerUp: "¡Se acabó el tiempo! En el trading real, la indecisión cuesta dinero.",
+      seCorrect: "¡Decisión correcta!",
+      seWrong: "No es la mejor decisión",
       seNext: "Siguiente escenario →",
       seFinish: "Ver resultados →",
       seBias: "Sesgo / Saboteador relacionado:",
       seResTitle: "Tu puntuación",
       seResOf: "de",
-      seRatingA: "🏆 Trader Disciplinado",
-      seRatingB: "👍 En Buen Camino",
-      seRatingC: "⚠️ Necesitas Práctica",
-      seRatingD: "📚 Vuelve al Módulo 4",
-      seMsgA: "Excelente control emocional y toma de decisiones. Estás listo para operar con consistencia.",
+      seRatingA: "Trader Disciplinado",
+      seRatingB: "En Buen Camino",
+      seRatingC: "Necesitas Práctica",
+      seRatingD: "Vuelve al Módulo 4",
+      seMsgA: "Elegiste casi siempre seguir el plan. Repítelo en modo Presión.",
       seMsgB: "Buena base, pero hay escenarios que te desafían. Revisa los que fallaste y refuerza esas áreas.",
       seMsgC: "Tus sesgos aún influyen demasiado. Repasa los módulos 2 y 3 y vuelve a intentarlo.",
       seMsgD: "Necesitas repasar los fundamentos. Vuelve al Módulo 4 para fortalecer tu plan de trading.",
@@ -477,9 +478,9 @@
       seSeconds: "segundos",
       seWrongTitle: "Escenarios a reforzar",
       seCorrectAnswer: "Respuesta correcta:",
-      seRetake: "🔄 Repetir simulación",
-      seDownload: "📥 Descargar resultados",
-      seCta: "🔥 Quiero el curso completo",
+      seRetake: "Repetir simulación",
+      seDownload: "Descargar resultados",
+      seCta: "Volver a mis herramientas",
       seS1: "Estás en profit +2R. El precio empieza a retroceder.",
       seS1A: "Tomar profit ahora",
       seS1B: "Mover stop a breakeven",
@@ -490,7 +491,7 @@
       seS2A: "Tomarla — la señal es válida",
       seS2B: "Pasar — estás en tu límite de pérdida",
       seS2C: "Tomarla con doble tamaño para recuperar",
-      seS2Exp: "Cuando estás en tu límite de pérdida, la disciplina dice: para. Operar para recuperarse es venganza contra el mercado y siempre termina mal.",
+      seS2Exp: "Llegaste a tu límite de pérdida. Tu plan dice que pares. Operar para recuperar es venganza.",
       seS2Bias: "Trading de venganza / Sesgo de recuperación",
       seS3: "Tu análisis dice short pero todo el mundo en el grupo dice long.",
       seS3A: "Seguir tu análisis",
@@ -520,13 +521,13 @@
       seS7A: "Cerrar todo — fin de semana",
       seS7B: "Un trade más para terminar en verde",
       seS7C: "Mantener posiciones abiertas el fin de semana",
-      seS7Exp: "Viernes tarde es el peor momento para tomar decisiones de trading. Cierra, descansa, vuelve el lunes con mente clara.",
+      seS7Exp: "Es viernes tarde y no es tu mejor momento para decidir. Cierra, descansa y vuelve el lunes.",
       seS7Bias: "Aversión a cerrar en pérdida / Sesgo de finalización",
       seS8: "Ves una vela gigante de impulso. No estaba en tu plan.",
       seS8A: "Entrar — ¡se está moviendo!",
       seS8B: "Dejarlo ir — es FOMO",
       seS8C: "Poner alerta para entrada en pullback",
-      seS8Exp: "Perseguir impulsos es la forma más rápida de comprar el techo o vender el piso. Si no estaba en tu plan, no es tu trade.",
+      seS8Exp: "Si no estaba en tu plan, no es tu operación. Déjala ir.",
       seS8Bias: "FOMO / Sesgo de acción",
       seS9: "Tu colega te muestra que ganó $500 hoy con una crypto.",
       seS9A: "Abrir una posición en crypto",
@@ -546,27 +547,27 @@
       seModule: "MODULE 5",
       seTitle: "Scenario Simulator",
       seSubtitle: "The demo is your mental gym — how you train is how you trade. Practice decision-making under pressure in controlled scenarios.",
-      seInstrTitle: "🎯 How does it work?",
-      seInstrDesc: "Choose a mode, face 10 real trading scenarios and make the best decision. In Pressure mode you'll have 30 seconds per scenario — just like the real market.",
+      seInstrTitle: "How does it work?",
+      seInstrDesc: "Choose a mode and decide in 10 situations. In Pressure mode you have 30 seconds for each one.",
       seModePractice: "Practice",
       seModePracticeDesc: "No timer. Learn at your own pace.",
       seModePressure: "Pressure",
-      seModePressureDesc: "30 seconds per scenario. Simulates real trading stress.",
+      seModePressureDesc: "30 seconds per situation.",
       seScenario: "SCENARIO",
       seOf: "of",
-      seTimerUp: "⏰ Time's up! In real trading, hesitation costs money.",
-      seCorrect: "✅ Correct decision!",
-      seWrong: "❌ Not the best decision",
+      seTimerUp: "Time's up! In real trading, hesitation costs money.",
+      seCorrect: "Correct decision!",
+      seWrong: "Not the best decision",
       seNext: "Next scenario →",
       seFinish: "See results →",
       seBias: "Related bias / saboteur:",
       seResTitle: "Your score",
       seResOf: "of",
-      seRatingA: "🏆 Disciplined Trader",
-      seRatingB: "👍 On the Right Track",
-      seRatingC: "⚠️ You Need Practice",
-      seRatingD: "📚 Go Back to Module 4",
-      seMsgA: "Excellent emotional control and decision-making. You're ready to trade with consistency.",
+      seRatingA: "Disciplined Trader",
+      seRatingB: "On the Right Track",
+      seRatingC: "You Need Practice",
+      seRatingD: "Go Back to Module 4",
+      seMsgA: "You almost always chose the plan. Try it again in Pressure mode.",
       seMsgB: "Good foundation, but some scenarios challenge you. Review the ones you missed and strengthen those areas.",
       seMsgC: "Your biases still influence you too much. Review modules 2 and 3 and try again.",
       seMsgD: "You need to review the fundamentals. Go back to Module 4 to strengthen your trading plan.",
@@ -579,9 +580,9 @@
       seSeconds: "seconds",
       seWrongTitle: "Scenarios to Reinforce",
       seCorrectAnswer: "Correct answer:",
-      seRetake: "🔄 Retake simulation",
-      seDownload: "📥 Download results",
-      seCta: "🔥 I want the full course",
+      seRetake: "Retake simulation",
+      seDownload: "Download results",
+      seCta: "Back to my tools",
       seS1: "You're in +2R profit. Price starts pulling back.",
       seS1A: "Take profit now",
       seS1B: "Move stop to breakeven",
@@ -592,7 +593,7 @@
       seS2A: "Take it — the signal is valid",
       seS2B: "Skip — you're at your loss limit",
       seS2C: "Take it with double size to recover",
-      seS2Exp: "When you're at your loss limit, discipline says: stop. Trading to recover is revenge trading and it always ends badly.",
+      seS2Exp: "You hit your loss limit. Your plan says stop. Trading to win it back is revenge.",
       seS2Bias: "Revenge trading / Recovery bias",
       seS3: "Your analysis says short but everyone in the group says long.",
       seS3A: "Follow your analysis",
@@ -622,13 +623,13 @@
       seS7A: "Close everything — weekend",
       seS7B: "One more trade to end green",
       seS7C: "Hold current positions over weekend",
-      seS7Exp: "Late Friday is the worst time to make trading decisions. Close, rest, come back Monday with a clear mind.",
+      seS7Exp: "It is late Friday and not your best time to decide. Close, rest and come back Monday.",
       seS7Bias: "Aversion to closing at a loss / Completion bias",
       seS8: "You see a huge impulse candle. It wasn't in your plan.",
       seS8A: "Jump in — it's moving!",
       seS8B: "Let it go — it's FOMO",
       seS8C: "Set an alert for a pullback entry",
-      seS8Exp: "Chasing impulses is the fastest way to buy the top or sell the bottom. If it wasn't in your plan, it's not your trade.",
+      seS8Exp: "If it was not in your plan, it is not your trade. Let it go.",
       seS8Bias: "FOMO / Action bias",
       seS9: "Your colleague shows you they made $500 today on a crypto.",
       seS9A: "Open a crypto position",
@@ -1047,7 +1048,7 @@
           <button class="btn-download" id="download-btn">${t.seDownload}</button>
         </div>
         <div style="margin-top:2rem">
-          <a href="https://go.hotmart.com/K101236595F?dp=1" target="_blank" rel="noopener" class="btn btn-primary">${t.seCta}</a>
+          <a href="../../index.html#tools" class="btn btn-primary">${t.seCta}</a>
         </div>
       </div>`;
 

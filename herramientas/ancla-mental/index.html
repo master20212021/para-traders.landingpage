@@ -4,11 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Ancla Mental — P'Traders</title>
-  <meta name="description" content="Generador de Ancla Mental: crea un ancla personal basada en PNL para acceder a estados emocionales de alto rendimiento en segundos. Herramienta del Módulo 3.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <meta name="description" content="Generador de Ancla Mental: eliges un gesto y lo practicas para recordarte volver al plan.">
   <link rel="stylesheet" href="../../css/style.css">
   <style>
     /* ── Tool-specific styles ──────────── */
@@ -20,7 +16,7 @@
     .tool-header { text-align: center; margin-bottom: 3rem; }
     .tool-header .tool-icon { font-size: 3rem; margin-bottom: 1rem; }
     .tool-header h1 { font-size: clamp(1.6rem, 4vw, 2.2rem); font-weight: 800; margin-bottom: 0.5rem; }
-    .tool-header .module-badge { display: inline-block; background: var(--accent-dim); color: var(--accent); font-family: var(--font-mono); font-size: 0.75rem; font-weight: 700; padding: 0.3rem 0.8rem; border-radius: 20px; letter-spacing: 0.08em; }
+    .tool-header .module-badge { display: inline-block; background: var(--accent-dim); color: var(--accent); font-family: var(--font-mono); font-size: 0.75rem; font-weight: 700; padding: 0.3rem 0.8rem; border-radius: 0; letter-spacing: 0.08em; }
     .tool-header p { color: var(--muted); margin-top: 1rem; line-height: 1.7; }
 
     .instructions { background: var(--glass); border: 1px solid var(--glass-border); border-radius: var(--radius); padding: 1.5rem; margin-bottom: 2.5rem; }
@@ -30,13 +26,13 @@
     /* ── Progress Bar ───────────────────── */
     .step-progress { display: flex; align-items: center; gap: 0; margin-bottom: 2.5rem; position: relative; }
     .step-dot { width: 36px; height: 36px; border-radius: 50%; background: var(--surface); border: 2px solid var(--glass-border); display: flex; align-items: center; justify-content: center; font-size: 0.8rem; font-weight: 700; color: var(--muted); position: relative; z-index: 2; transition: all 0.4s ease; flex-shrink: 0; }
-    .step-dot.active { border-color: var(--accent); color: var(--accent); background: var(--accent-dim); box-shadow: 0 0 16px var(--accent-glow, rgba(0,255,200,0.25)); }
-    .step-dot.done { border-color: var(--emerald, #34d399); background: var(--emerald, #34d399); color: var(--bg, #0a0f1a); }
+    .step-dot.active { border-color: var(--accent); color: var(--accent); background: var(--accent-dim); box-shadow: none; }
+    .step-dot.done { border-color: var(--emerald, #F0D190); background: var(--emerald, #F0D190); color: var(--bg, #14100A); }
     .step-line { flex: 1; height: 3px; background: var(--glass-border); position: relative; overflow: hidden; }
-    .step-line-fill { height: 100%; width: 0%; background: linear-gradient(90deg, var(--accent), var(--emerald, #34d399)); transition: width 0.5s ease; }
+    .step-line-fill { height: 100%; width: 0%; background: linear-gradient(90deg, var(--accent), var(--emerald, #F0D190)); transition: width 0.5s ease; }
     .step-label { position: absolute; top: 44px; left: 50%; transform: translateX(-50%); font-size: 0.65rem; color: var(--muted); white-space: nowrap; font-weight: 600; }
     .step-dot.active .step-label { color: var(--accent); }
-    .step-dot.done .step-label { color: var(--emerald, #34d399); }
+    .step-dot.done .step-label { color: var(--emerald, #F0D190); }
 
     /* ── Wizard Container ───────────────── */
     .wizard-container { position: relative; overflow: hidden; min-height: 300px; }
@@ -52,36 +48,36 @@
     .state-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.8rem; margin-bottom: 1.5rem; }
     .state-card { display: flex; flex-direction: column; align-items: center; gap: 0.4rem; padding: 1.2rem 0.6rem; border-radius: var(--radius); border: 2px solid var(--glass-border); background: var(--surface); cursor: pointer; transition: all 0.3s ease; user-select: none; }
     .state-card:hover { border-color: var(--accent); background: var(--accent-dim); }
-    .state-card.selected { border-color: var(--accent); background: var(--accent-dim); box-shadow: 0 0 18px var(--accent-glow, rgba(0,255,200,0.2)); }
+    .state-card.selected { border-color: var(--accent); background: var(--accent-dim); box-shadow: none; }
     .state-card .state-emoji { font-size: 2rem; }
     .state-card .state-name { font-size: 0.8rem; font-weight: 600; color: var(--text); text-align: center; }
     .state-card.selected .state-name { color: var(--accent); }
     .state-limit-msg { font-size: 0.78rem; color: var(--amber); text-align: center; margin-top: -0.5rem; margin-bottom: 1rem; min-height: 1.2rem; }
 
     /* ── Textarea (Step 2) ──────────────── */
-    .moment-textarea { width: 100%; min-height: 120px; padding: 1rem; border-radius: var(--radius); border: 1px solid var(--glass-border); background: var(--surface); color: var(--text); font-family: var(--font-body, Inter, sans-serif); font-size: 0.9rem; resize: vertical; transition: border-color 0.3s ease; line-height: 1.6; }
-    .moment-textarea:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 12px var(--accent-glow, rgba(0,255,200,0.15)); }
+    .moment-textarea { width: 100%; min-height: 120px; padding: 1rem; border-radius: var(--radius); border: 1px solid var(--glass-border); background: var(--surface); color: var(--text); font-family: var(--font-body, Montserrat, sans-serif); font-size: 0.9rem; resize: vertical; transition: border-color 0.3s ease; line-height: 1.6; }
+    .moment-textarea:focus { outline: none; border-color: var(--accent); box-shadow: none; }
     .moment-textarea::placeholder { color: var(--muted); }
-    .char-counter { font-size: 0.75rem; color: var(--muted); text-align: right; margin-top: 0.4rem; font-family: var(--font-mono, 'JetBrains Mono', monospace); }
+    .char-counter { font-size: 0.75rem; color: var(--muted); text-align: right; margin-top: 0.4rem; font-family: var(--font-mono, Montserrat, sans-serif); }
     .char-counter.warn { color: var(--amber); }
     .tips-box { background: var(--surface); border: 1px solid var(--glass-border); border-radius: var(--radius); padding: 1rem; margin-top: 1rem; }
     .tips-box h4 { font-size: 0.8rem; color: var(--amber); font-weight: 700; margin-bottom: 0.5rem; }
     .tips-box ul { list-style: none; padding: 0; margin: 0; }
     .tips-box li { font-size: 0.8rem; color: var(--muted); padding: 0.25rem 0; }
-    .tips-box li::before { content: "💡 "; }
+    .tips-box li::before { content: none; }
 
     /* ── Gesture Cards (Step 3) ─────────── */
     .gesture-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 0.8rem; margin-bottom: 1.5rem; }
     .gesture-card { display: flex; flex-direction: column; align-items: center; gap: 0.4rem; padding: 1.2rem 0.6rem; border-radius: var(--radius); border: 2px solid var(--glass-border); background: var(--surface); cursor: pointer; transition: all 0.3s ease; user-select: none; }
     .gesture-card:hover { border-color: var(--accent); background: var(--accent-dim); }
-    .gesture-card.selected { border-color: var(--accent); background: var(--accent-dim); box-shadow: 0 0 18px var(--accent-glow, rgba(0,255,200,0.2)); }
+    .gesture-card.selected { border-color: var(--accent); background: var(--accent-dim); box-shadow: none; }
     .gesture-card .gesture-emoji { font-size: 2.2rem; }
     .gesture-card .gesture-name { font-size: 0.78rem; font-weight: 600; color: var(--text); text-align: center; line-height: 1.3; }
     .gesture-card.selected .gesture-name { color: var(--accent); }
     .keyword-input-wrap { margin-top: 1rem; display: none; }
     .keyword-input-wrap.visible { display: block; }
-    .keyword-input { width: 100%; padding: 0.8rem 1rem; border-radius: var(--radius); border: 1px solid var(--glass-border); background: var(--surface); color: var(--text); font-family: var(--font-body, Inter, sans-serif); font-size: 0.95rem; text-align: center; font-weight: 700; letter-spacing: 0.05em; transition: border-color 0.3s ease; }
-    .keyword-input:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 12px var(--accent-glow, rgba(0,255,200,0.15)); }
+    .keyword-input { width: 100%; padding: 0.8rem 1rem; border-radius: var(--radius); border: 1px solid var(--glass-border); background: var(--surface); color: var(--text); font-family: var(--font-body, Montserrat, sans-serif); font-size: 0.95rem; text-align: center; font-weight: 700; letter-spacing: 0.05em; transition: border-color 0.3s ease; }
+    .keyword-input:focus { outline: none; border-color: var(--accent); box-shadow: none; }
     .keyword-input::placeholder { color: var(--muted); font-weight: 400; }
 
     /* ── Activation (Step 4) ────────────── */
@@ -89,25 +85,25 @@
     .timer-wrap { position: relative; width: 200px; height: 200px; margin: 1.5rem auto; }
     .timer-svg { width: 100%; height: 100%; transform: rotate(-90deg); }
     .timer-track { fill: none; stroke: var(--glass-border); stroke-width: 6; }
-    .timer-fill { fill: none; stroke-width: 6; stroke-linecap: round; transition: stroke-dashoffset 1s linear, stroke 0.4s ease; filter: drop-shadow(0 0 8px var(--accent-glow, rgba(0,255,200,0.3))); }
+    .timer-fill { fill: none; stroke-width: 6; stroke-linecap: round; transition: stroke-dashoffset 1s linear, stroke 0.4s ease; filter: drop-shadow(0 0 8px var(--accent-glow, rgba(223,182,100,0.3))); }
     .timer-center { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; }
-    .timer-seconds { font-family: var(--font-mono, 'JetBrains Mono', monospace); font-size: 3rem; font-weight: 800; color: var(--accent); }
+    .timer-seconds { font-family: var(--font-mono, Montserrat, sans-serif); font-size: 3rem; font-weight: 800; color: var(--accent); }
     .timer-phase-text { font-size: 0.85rem; font-weight: 600; color: var(--muted); margin-top: 0.3rem; }
     .activation-instruction { font-size: 1rem; font-weight: 700; color: var(--text); margin-bottom: 0.5rem; min-height: 2rem; line-height: 1.5; }
     .activation-sub { font-size: 0.85rem; color: var(--muted); margin-bottom: 1.5rem; }
-    .rep-counter { font-family: var(--font-mono, 'JetBrains Mono', monospace); font-size: 0.85rem; color: var(--muted); margin-top: 1rem; }
+    .rep-counter { font-family: var(--font-mono, Montserrat, sans-serif); font-size: 0.85rem; color: var(--muted); margin-top: 1rem; }
 
     /* ── Navigation Buttons ─────────────── */
     .wizard-nav { display: flex; justify-content: space-between; align-items: center; margin-top: 2rem; gap: 1rem; }
-    .btn-wizard { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.75rem 1.8rem; border: 1px solid var(--glass-border); border-radius: var(--radius-full, 50px); background: var(--surface); color: var(--text); font-size: 0.9rem; font-weight: 600; cursor: pointer; font-family: var(--font-body, Inter, sans-serif); transition: all 0.3s ease; }
+    .btn-wizard { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.75rem 1.8rem; border: 1px solid var(--glass-border); border-radius: var(--radius-full, 50px); background: var(--surface); color: var(--text); font-size: 0.9rem; font-weight: 600; cursor: pointer; font-family: var(--font-body, Montserrat, sans-serif); transition: all 0.3s ease; }
     .btn-wizard:hover { border-color: var(--accent); color: var(--accent); }
     .btn-wizard:disabled { opacity: 0.4; cursor: not-allowed; pointer-events: none; }
-    .btn-wizard.primary { background: linear-gradient(135deg, var(--accent), var(--emerald, #34d399)); color: var(--bg, #0a0f1a); border: none; font-weight: 800; box-shadow: 0 0 24px var(--accent-glow, rgba(0,255,200,0.2)); }
-    .btn-wizard.primary:hover { transform: translateY(-2px); box-shadow: 0 0 36px var(--accent-glow, rgba(0,255,200,0.35)); }
+    .btn-wizard.primary { background: linear-gradient(135deg, var(--accent), var(--emerald, #F0D190)); color: var(--bg, #14100A); border: none; font-weight: 800; box-shadow: none; }
+    .btn-wizard.primary:hover { transform: translateY(-2px); box-shadow: none; }
 
     /* ── Results ─────────────────────────── */
-    .results-card { background: var(--glass); border: 1px solid transparent; border-image: linear-gradient(135deg, var(--accent), var(--emerald, #34d399), var(--amber)) 1; border-radius: var(--radius); padding: 2.5rem 2rem; text-align: center; animation: fadeInUp 0.6s ease both; position: relative; overflow: hidden; }
-    .results-card::before { content: ""; position: absolute; inset: -1px; border-radius: var(--radius); padding: 2px; background: linear-gradient(135deg, var(--accent), var(--emerald, #34d399), var(--amber)); mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0); -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0); mask-composite: exclude; -webkit-mask-composite: xor; pointer-events: none; }
+    .results-card { background: var(--glass); border: 1px solid transparent; border-image: linear-gradient(135deg, var(--accent), var(--emerald, #F0D190), var(--amber)) 1; border-radius: var(--radius); padding: 2.5rem 2rem; text-align: center; animation: fadeInUp 0.6s ease both; position: relative; overflow: hidden; }
+    .results-card::before { content: ""; position: absolute; inset: -1px; border-radius: var(--radius); padding: 2px; background: linear-gradient(135deg, var(--accent), var(--emerald, #F0D190), var(--amber)); mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0); -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0); mask-composite: exclude; -webkit-mask-composite: xor; pointer-events: none; }
     .results-icon { font-size: 3.5rem; margin-bottom: 1rem; }
     .results-title { font-size: 1.4rem; font-weight: 800; margin-bottom: 0.5rem; }
     .results-subtitle { font-size: 0.9rem; color: var(--muted); margin-bottom: 2rem; }
@@ -126,11 +122,11 @@
     .recommendation { background: var(--accent-dim); border: 1px solid var(--accent); border-radius: var(--radius); padding: 1rem; margin-bottom: 2rem; font-size: 0.85rem; color: var(--accent); font-weight: 600; line-height: 1.6; }
 
     .results-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.7rem; }
-    .btn-action { display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.65rem 1.4rem; border-radius: var(--radius-full, 50px); border: 1px solid var(--glass-border); background: var(--surface); color: var(--text); font-size: 0.85rem; font-weight: 600; cursor: pointer; text-decoration: none; font-family: var(--font-body, Inter, sans-serif); transition: all 0.25s ease; }
+    .btn-action { display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.65rem 1.4rem; border-radius: var(--radius-full, 50px); border: 1px solid var(--glass-border); background: var(--surface); color: var(--text); font-size: 0.85rem; font-weight: 600; cursor: pointer; text-decoration: none; font-family: var(--font-body, Montserrat, sans-serif); transition: all 0.25s ease; }
     .btn-action:hover { border-color: var(--accent); color: var(--accent); }
-    .btn-action.primary { background: linear-gradient(135deg, var(--accent), var(--emerald, #34d399)); color: var(--bg, #0a0f1a); border: none; font-weight: 800; box-shadow: 0 0 20px var(--accent-glow, rgba(0,255,200,0.2)); }
-    .btn-action.primary:hover { box-shadow: 0 0 30px var(--accent-glow, rgba(0,255,200,0.35)); }
-    .btn-action.cta { background: linear-gradient(135deg, var(--amber), #f59e0b); color: var(--bg, #0a0f1a); border: none; font-weight: 800; }
+    .btn-action.primary { background: linear-gradient(135deg, var(--accent), var(--emerald, #F0D190)); color: var(--bg, #14100A); border: none; font-weight: 800; box-shadow: none; }
+    .btn-action.primary:hover { box-shadow: none; }
+    .btn-action.cta { background: linear-gradient(135deg, var(--amber), #F0D190); color: var(--bg, #14100A); border: none; font-weight: 800; }
 
     .hidden { display: none !important; }
 
@@ -139,8 +135,8 @@
       to { opacity: 1; transform: translateY(0); }
     }
     @keyframes pulse-glow {
-      0%, 100% { box-shadow: 0 0 16px var(--accent-glow, rgba(0,255,200,0.2)); }
-      50% { box-shadow: 0 0 32px var(--accent-glow, rgba(0,255,200,0.45)); }
+      0%, 100% { box-shadow: none; }
+      50% { box-shadow: none; }
     }
 
     @media (max-width: 600px) {
@@ -155,6 +151,10 @@
       .btn-action { justify-content: center; }
     }
   </style>
+  <link rel="icon" href="../../icono.png" type="image/png">
+  <meta name="theme-color" content="#000000">
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="../../css/marca.css">
 </head>
 <body>
 
@@ -164,9 +164,9 @@
 
 <!-- Topbar -->
 <nav class="topbar">
-  <a href="/#return-tools" class="brand">
-    <img src="../../logo.svg" alt="P'Traders" class="brand-logo" />
-    <span class="brand-text">P'TRADERS</span>
+  <a href="../../index.html#return-tools" class="brand">
+    <img src="../../img/leon.webp" alt="P'Traders" class="brand-logo" />
+    <span class="brand-text">P'Traders</span>
   </a>
   <div class="topbar-actions">
     <div class="lang-toggle">
@@ -177,18 +177,18 @@
 </nav>
 
 <main class="tool-page">
-  <a href="/#return-tools" class="tool-back"><i class="fas fa-arrow-left"></i> <span data-i18n="amBack">Volver al inicio</span></a>
+  <a href="../../index.html#return-tools" class="tool-back"><i class="fas fa-arrow-left"></i> <span data-i18n="amBack">Volver al inicio</span></a>
 
   <div class="tool-header">
     <div class="tool-icon">⚓</div>
     <span class="module-badge" data-i18n="amModule">MÓDULO 3</span>
     <h1 data-i18n="amTitle">Generador de Ancla Mental</h1>
-    <p data-i18n="amSubtitle">Crea un ancla personal basada en PNL para acceder a estados emocionales de alto rendimiento en segundos.</p>
+    <p data-i18n="amSubtitle">Elige un gesto y practícalo. Te servirá de recordatorio para volver a tu plan.</p>
   </div>
 
   <div class="instructions" id="am-instructions">
-    <h3 data-i18n="amInstrTitle">⚓ ¿Qué es un Ancla Mental?</h3>
-    <p data-i18n="amInstrDesc">Un ancla mental es una técnica de PNL que asocia un gesto físico con un estado emocional intenso. Al repetir el proceso, creas un atajo neurológico que te permite activar ese estado de alto rendimiento en segundos — ideal antes de tomar una operación importante.</p>
+    <h3 data-i18n="amInstrTitle">¿Qué es un Ancla Mental?</h3>
+    <p data-i18n="amInstrDesc">Un ancla mental es un gesto que unes a un recuerdo en el que estabas en calma. Lo repites varias veces y lo haces antes de operar, como recordatorio.</p>
   </div>
 
   <!-- ── Step Progress ─────────────────── -->
@@ -245,7 +245,7 @@
     <div class="wizard-step" id="step-3">
       <div class="step-card">
         <h2 data-i18n="amS3Title">Tu Gesto Ancla</h2>
-        <p class="step-desc" data-i18n="amS3Desc">Elige un gesto físico que asociarás con tu estado de alto rendimiento. Este será tu „disparador" antes de operar.</p>
+        <p class="step-desc" data-i18n="amS3Desc">Elige el gesto que harás antes de operar.</p>
         <div class="gesture-grid" id="gesture-grid"></div>
         <div class="keyword-input-wrap" id="keyword-wrap">
           <input type="text" class="keyword-input" id="keyword-input" maxlength="20" data-placeholder-i18n="amKeywordPlaceholder" placeholder="Tu palabra clave (ej: ENFOQUE)">
@@ -261,7 +261,7 @@
     <div class="wizard-step" id="step-4">
       <div class="step-card">
         <h2 data-i18n="amS4Title">Activa tu Ancla</h2>
-        <p class="step-desc" data-i18n="amS4Desc">Sigue el ejercicio guiado para programar tu ancla. Se repetirá 3 veces para fortalecer la conexión neuronal.</p>
+        <p class="step-desc" data-i18n="amS4Desc">Sigue el ejercicio guiado. Se repite 3 veces.</p>
         <div class="activation-area" id="activation-area">
           <div class="activation-instruction" id="activ-instruction" data-i18n="amS4Ready">Presiona el botón cuando estés listo</div>
           <div class="activation-sub" id="activ-sub"></div>
@@ -291,6 +291,7 @@
 
 </main>
 
+<script src="../../js/marca.js"></script>
 <script src="../../js/i18n.js"></script>
 <script src="../../js/auth.js"></script>
 <script src="../shared/auth-guard.js"></script>
@@ -303,9 +304,9 @@
       amBack: "Volver al inicio",
       amModule: "MÓDULO 3",
       amTitle: "Generador de Ancla Mental",
-      amSubtitle: "Crea un ancla personal basada en PNL para acceder a estados emocionales de alto rendimiento en segundos.",
-      amInstrTitle: "⚓ ¿Qué es un Ancla Mental?",
-      amInstrDesc: "Un ancla mental es una técnica de PNL que asocia un gesto físico con un estado emocional intenso. Al repetir el proceso, creas un atajo neurológico que te permite activar ese estado de alto rendimiento en segundos — ideal antes de tomar una operación importante.",
+      amSubtitle: "Elige un gesto y practícalo. Te servirá de recordatorio para volver a tu plan.",
+      amInstrTitle: "¿Qué es un Ancla Mental?",
+      amInstrDesc: "Un ancla mental es un gesto que unes a un recuerdo en el que estabas en calma. Lo repites varias veces y lo haces antes de operar, como recordatorio.",
       amStep1Label: "Estado",
       amStep2Label: "Momento",
       amStep3Label: "Gesto",
@@ -323,34 +324,34 @@
       amS2Tip2: "Cuanto más específico y vívido, más potente será el ancla",
       amS2Tip3: "Revive la emoción mientras escribes, no solo el evento",
       amS3Title: "Tu Gesto Ancla",
-      amS3Desc: "Elige un gesto físico que asociarás con tu estado de alto rendimiento. Este será tu \"disparador\" antes de operar.",
+      amS3Desc: "Elige el gesto que harás antes de operar.",
       amKeywordPlaceholder: "Tu palabra clave (ej: ENFOQUE)",
       amS4Title: "Activa tu Ancla",
-      amS4Desc: "Sigue el ejercicio guiado para programar tu ancla. Se repetirá 3 veces para fortalecer la conexión neuronal.",
+      amS4Desc: "Sigue el ejercicio guiado. Se repite 3 veces.",
       amS4Ready: "Presiona el botón cuando estés listo",
       amS4Start: "Comenzar Activación",
       amS4Phase1: "Cierra los ojos y revive tu momento cumbre intensamente",
       amS4Phase2: "¡En el pico de la emoción, realiza tu gesto!",
       amS4Phase3: "Suelta y respira profundamente",
       amS4RepOf: "Repetición {c} de {t}",
-      amS4Complete: "¡Ancla programada!",
+      amS4Complete: "Listo. Ya tienes tu gesto.",
       amResultTitle: "Tu Ancla Mental Está Lista",
-      amResultSubtitle: "Has creado un ancla poderosa. Practica diariamente para fortalecer la conexión neuronal.",
+      amResultSubtitle: "Este es tu gesto. Practícalo para acordarte de usarlo.",
       amResultStates: "Estados Objetivo",
       amResultMoment: "Momento Cumbre",
       amResultGesture: "Gesto Ancla",
-      amProtocolTitle: "🧠 Tu Protocolo de Ancla",
+      amProtocolTitle: "Tu Protocolo de Ancla",
       amProtocol1: "Siéntate cómodamente y cierra los ojos",
       amProtocol2: "Revive tu momento cumbre con todos los sentidos",
       amProtocol3: "Cuando la emoción sea intensa, realiza tu gesto ancla",
       amProtocol4: "Mantén 5 segundos y suelta respirando profundo",
       amProtocol5: "Repite 3 veces por sesión",
-      amRecommendation: "📅 Practica este protocolo 3 veces al día durante 7 días para fortalecer la vía neuronal. Úsalo antes de cada sesión de trading.",
-      amSave: "💾 Guardar",
-      amSaved: "✅ Guardado",
-      amDownload: "📄 Descargar .txt",
-      amNewAnchor: "⚓ Nueva Ancla",
-      amCta: "🔥 Quiero el curso completo",
+      amRecommendation: "Practícalo 3 veces al día durante 7 días. Después, úsalo antes de cada sesión.",
+      amSave: "Guardar",
+      amSaved: "Guardado",
+      amDownload: "Descargar .txt",
+      amNewAnchor: "Nueva Ancla",
+      amCta: "Volver a mis herramientas",
       amStatCalm: "Calma",
       amStatConfidence: "Confianza",
       amStatFocus: "Enfoque",
@@ -367,9 +368,9 @@
       amBack: "Back to home",
       amModule: "MODULE 3",
       amTitle: "Mental Anchor Generator",
-      amSubtitle: "Create a personal NLP-based anchor to access high-performance emotional states in seconds.",
-      amInstrTitle: "⚓ What is a Mental Anchor?",
-      amInstrDesc: "A mental anchor is an NLP technique that associates a physical gesture with an intense emotional state. By repeating the process, you create a neurological shortcut that lets you activate that high-performance state in seconds — ideal before taking an important trade.",
+      amSubtitle: "Pick a gesture and practice it. It will be your reminder to go back to your plan.",
+      amInstrTitle: "What is a Mental Anchor?",
+      amInstrDesc: "A mental anchor is a gesture you link to a memory of feeling calm. You repeat it several times and use it before you trade, as a reminder.",
       amStep1Label: "State",
       amStep2Label: "Moment",
       amStep3Label: "Gesture",
@@ -387,34 +388,34 @@
       amS2Tip2: "The more specific and vivid, the more powerful the anchor",
       amS2Tip3: "Relive the emotion as you write, not just the event",
       amS3Title: "Your Anchor Gesture",
-      amS3Desc: "Choose a physical gesture to associate with your high-performance state. This will be your \"trigger\" before trading.",
+      amS3Desc: "Choose the gesture you will make before you trade.",
       amKeywordPlaceholder: "Your keyword (e.g.: FOCUS)",
       amS4Title: "Activate Your Anchor",
-      amS4Desc: "Follow the guided exercise to program your anchor. It will repeat 3 times to strengthen the neural connection.",
+      amS4Desc: "Follow the guided exercise. It repeats 3 times.",
       amS4Ready: "Press the button when you're ready",
       amS4Start: "Start Activation",
       amS4Phase1: "Close your eyes and relive your peak moment intensely",
       amS4Phase2: "At the peak of the emotion, perform your gesture!",
       amS4Phase3: "Release and breathe deeply",
       amS4RepOf: "Repetition {c} of {t}",
-      amS4Complete: "Anchor programmed!",
+      amS4Complete: "Done. You have your gesture.",
       amResultTitle: "Your Mental Anchor Is Ready",
-      amResultSubtitle: "You've created a powerful anchor. Practice daily to strengthen the neural pathway.",
+      amResultSubtitle: "This is your gesture. Practice it so you remember to use it.",
       amResultStates: "Target States",
       amResultMoment: "Peak Moment",
       amResultGesture: "Anchor Gesture",
-      amProtocolTitle: "🧠 Your Anchor Protocol",
+      amProtocolTitle: "Your Anchor Protocol",
       amProtocol1: "Sit comfortably and close your eyes",
       amProtocol2: "Relive your peak moment with all your senses",
       amProtocol3: "When the emotion is intense, perform your anchor gesture",
       amProtocol4: "Hold for 5 seconds and release with a deep breath",
       amProtocol5: "Repeat 3 times per session",
-      amRecommendation: "📅 Practice this protocol 3 times daily for 7 days to strengthen the neural pathway. Use it before every trading session.",
-      amSave: "💾 Save",
-      amSaved: "✅ Saved",
-      amDownload: "📄 Download .txt",
-      amNewAnchor: "⚓ New Anchor",
-      amCta: "🔥 I want the full course",
+      amRecommendation: "Practice it 3 times a day for 7 days. Then use it before each session.",
+      amSave: "Save",
+      amSaved: "Saved",
+      amDownload: "Download .txt",
+      amNewAnchor: "New Anchor",
+      amCta: "Back to my tools",
       amStatCalm: "Calm",
       amStatConfidence: "Confidence",
       amStatFocus: "Focus",
@@ -647,7 +648,7 @@
   const PHASES = [
     { key: "amS4Phase1", duration: 10, color: "var(--accent)" },
     { key: "amS4Phase2", duration: 5,  color: "var(--amber)" },
-    { key: "amS4Phase3", duration: 5,  color: "var(--emerald, #34d399)" }
+    { key: "amS4Phase3", duration: 5,  color: "var(--emerald, #F0D190)" }
   ];
   const TOTAL_REPS = 3;
 
@@ -691,7 +692,7 @@
     // Set gesture name as sub-text on phase 2
     if (phaseIdx === 1 && selectedGesture) {
       const g = GESTURES.find(x => x.id === selectedGesture);
-      let gestureName = g ? (g.emoji + " " + t(g.key)) : "";
+      let gestureName = g ? (t(g.key)) : "";
       if (g && g.needsKeyword && keyword) gestureName += `: "${keyword}"`;
       $activSub.textContent = gestureName;
     }
@@ -719,7 +720,7 @@
     clearInterval(activationTimer);
     $timerWrap.style.display = "none";
     $activInstr.textContent = t("amS4Complete");
-    $activSub.textContent = "✅";
+    $activSub.textContent = "";
     $repCounter.textContent = "";
 
     setTimeout(() => showResults(), 1200);
@@ -734,11 +735,11 @@
 
     const stateNames = selectedStates.map(id => {
       const s = STATES.find(x => x.id === id);
-      return s ? s.emoji + " " + t(s.key) : id;
+      return s ? t(s.key) : id;
     }).join(", ");
 
     const g = GESTURES.find(x => x.id === selectedGesture);
-    let gestureName = g ? g.emoji + " " + t(g.key) : "";
+    let gestureName = g ? t(g.key) : "";
     if (g && g.needsKeyword && keyword) gestureName += ` — "${keyword}"`;
 
     $results.innerHTML = `
@@ -779,7 +780,7 @@
           <button class="btn-action primary" id="btn-save-anchor">${t("amSave")}</button>
           <button class="btn-action" id="btn-download-anchor">${t("amDownload")}</button>
           <button class="btn-action" id="btn-new-anchor">${t("amNewAnchor")}</button>
-          <a href="https://go.hotmart.com/K101236595F?dp=1" target="_blank" rel="noopener" class="btn-action cta">${t("amCta")}</a>
+          <a href="../../index.html#tools" class="btn-action cta">${t("amCta")}</a>
         </div>
       </div>
     `;

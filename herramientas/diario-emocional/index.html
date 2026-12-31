@@ -5,10 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Diario Emocional — P'Traders</title>
   <meta name="description" content="Registra tus emociones antes, durante y después de cada sesión de trading. Herramienta interactiva del Módulo 2.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
   <link rel="stylesheet" href="../../css/style.css">
   <style>
     /* ── Tool-specific styles ──────────── */
@@ -20,7 +16,7 @@
     .tool-header { text-align: center; margin-bottom: 3rem; }
     .tool-header .tool-icon { font-size: 3rem; margin-bottom: 1rem; }
     .tool-header h1 { font-size: clamp(1.6rem, 4vw, 2.2rem); font-weight: 800; margin-bottom: 0.5rem; }
-    .tool-header .module-badge { display: inline-block; background: var(--accent-dim); color: var(--accent); font-family: var(--font-mono); font-size: 0.75rem; font-weight: 700; padding: 0.3rem 0.8rem; border-radius: 20px; letter-spacing: 0.08em; }
+    .tool-header .module-badge { display: inline-block; background: var(--accent-dim); color: var(--accent); font-family: var(--font-mono); font-size: 0.75rem; font-weight: 700; padding: 0.3rem 0.8rem; border-radius: 0; letter-spacing: 0.08em; }
     .tool-header p { color: var(--muted); margin-top: 1rem; line-height: 1.7; }
 
     .instructions { background: var(--glass); border: 1px solid var(--glass-border); border-radius: var(--radius); padding: 1.5rem; margin-bottom: 2.5rem; }
@@ -90,7 +86,7 @@
     .form-input:focus {
       outline: none;
       border-color: var(--accent);
-      box-shadow: 0 0 0 3px var(--accent-dim);
+      box-shadow: none;
     }
 
     textarea.form-input {
@@ -139,7 +135,7 @@
       width: 100%;
       height: 8px;
       background: var(--surface);
-      border-radius: 4px;
+      border-radius: 0;
       outline: none;
       cursor: pointer;
     }
@@ -150,7 +146,7 @@
       height: 24px;
       border-radius: 50%;
       background: var(--accent);
-      box-shadow: 0 0 12px var(--accent-glow);
+      box-shadow: none;
       cursor: pointer;
       transition: transform 0.2s var(--ease-spring);
     }
@@ -162,7 +158,7 @@
       height: 24px;
       border-radius: 50%;
       background: var(--accent);
-      box-shadow: 0 0 12px var(--accent-glow);
+      box-shadow: none;
       border: none;
       cursor: pointer;
     }
@@ -205,7 +201,7 @@
       background: var(--accent);
       color: var(--bg);
       border-color: var(--accent);
-      box-shadow: 0 0 14px var(--accent-glow);
+      box-shadow: none;
     }
 
     /* ── Toggle Switch ──────────────────── */
@@ -237,7 +233,7 @@
       inset: 0;
       background: var(--surface);
       border: 1px solid var(--glass-border);
-      border-radius: 14px;
+      border-radius: 0;
       transition: all 0.3s var(--ease-out);
     }
     .toggle-track::after {
@@ -258,7 +254,7 @@
     .toggle-switch input:checked + .toggle-track::after {
       transform: translateX(24px);
       background: var(--accent);
-      box-shadow: 0 0 8px var(--accent-glow);
+      box-shadow: none;
     }
     .toggle-hint {
       font-size: 0.72rem;
@@ -296,7 +292,7 @@
       background: var(--accent);
       color: var(--bg);
       border-color: var(--accent);
-      box-shadow: 0 0 14px var(--accent-glow);
+      box-shadow: none;
     }
     .radio-option input { display: none; }
 
@@ -318,7 +314,7 @@
     .star-rating .star.active,
     .star-rating .star.active ~ .star {
       color: var(--gold);
-      text-shadow: 0 0 12px rgba(251, 191, 36, 0.5);
+      text-shadow: 0 0 12px rgba(223,182,100, 0.5);
     }
     .star-rating .star:hover {
       transform: scale(1.2);
@@ -454,7 +450,7 @@
     }
     .timeline-list::-webkit-scrollbar { width: 4px; }
     .timeline-list::-webkit-scrollbar-track { background: transparent; }
-    .timeline-list::-webkit-scrollbar-thumb { background: var(--glass-border); border-radius: 2px; }
+    .timeline-list::-webkit-scrollbar-thumb { background: var(--glass-border); border-radius: 0; }
 
     .timeline-entry {
       display: flex;
@@ -531,6 +527,10 @@
       .summary-row { flex-direction: column; align-items: flex-start; gap: 0.3rem; }
     }
   </style>
+  <link rel="icon" href="../../icono.png" type="image/png">
+  <meta name="theme-color" content="#000000">
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="../../css/marca.css">
 </head>
 <body>
 
@@ -540,9 +540,9 @@
 
 <!-- Topbar -->
 <nav class="topbar">
-  <a href="/#return-tools" class="brand">
-    <img src="../../logo.svg" alt="P'Traders" class="brand-logo" />
-    <span class="brand-text">P'TRADERS</span>
+  <a href="../../index.html#return-tools" class="brand">
+    <img src="../../img/leon.webp" alt="P'Traders" class="brand-logo" />
+    <span class="brand-text">P'Traders</span>
   </a>
   <div class="topbar-actions">
     <div class="lang-toggle">
@@ -553,7 +553,7 @@
 </nav>
 
 <main class="tool-page">
-  <a href="/#return-tools" class="tool-back"><i class="fas fa-arrow-left"></i> <span data-i18n="deBack">Volver al inicio</span></a>
+  <a href="../../index.html#return-tools" class="tool-back"><i class="fas fa-arrow-left"></i> <span data-i18n="deBack">Volver al inicio</span></a>
 
   <div class="tool-header">
     <div class="tool-icon">📔</div>
@@ -563,8 +563,8 @@
   </div>
 
   <div class="instructions">
-    <h3 data-i18n="deInstrTitle">📝 Cómo usar este diario</h3>
-    <p data-i18n="deInstrDesc">Completa las 3 secciones honestamente después de cada sesión. Tu diario se guarda localmente — nadie más lo ve. La consistencia es la clave: en 30 días verás patrones que hoy no puedes detectar.</p>
+    <h3 data-i18n="deInstrTitle">Cómo usar este diario</h3>
+    <p data-i18n="deInstrDesc">Completa las 3 secciones después de cada sesión. Se guarda solo en este navegador. Revísalo cada mes y busca qué se repite.</p>
   </div>
 
   <!-- ── Form Sections ─────────────────── -->
@@ -601,13 +601,13 @@
       <div class="form-group">
         <label class="form-label" data-i18n="dePrimaryEmotion">Emoción principal</label>
         <div class="chip-group" id="chips-before">
-          <span class="chip" data-emotion="calm" data-i18n="deCalm">😌 Calma</span>
-          <span class="chip" data-emotion="anxious" data-i18n="deAnxious">😰 Ansiedad</span>
-          <span class="chip" data-emotion="excited" data-i18n="deExcited">🤩 Euforia</span>
-          <span class="chip" data-emotion="fearful" data-i18n="deFearful">😨 Miedo</span>
-          <span class="chip" data-emotion="confident" data-i18n="deConfident">💪 Confianza</span>
-          <span class="chip" data-emotion="frustrated" data-i18n="deFrustrated">😤 Frustración</span>
-          <span class="chip" data-emotion="neutral" data-i18n="deNeutral">😐 Neutral</span>
+          <span class="chip" data-emotion="calm" data-i18n="deCalm">Calma</span>
+          <span class="chip" data-emotion="anxious" data-i18n="deAnxious">Ansiedad</span>
+          <span class="chip" data-emotion="excited" data-i18n="deExcited">Euforia</span>
+          <span class="chip" data-emotion="fearful" data-i18n="deFearful">Miedo</span>
+          <span class="chip" data-emotion="confident" data-i18n="deConfident">Confianza</span>
+          <span class="chip" data-emotion="frustrated" data-i18n="deFrustrated">Frustración</span>
+          <span class="chip" data-emotion="neutral" data-i18n="deNeutral">Neutral</span>
         </div>
       </div>
 
@@ -660,13 +660,13 @@
       <div class="form-group">
         <label class="form-label" data-i18n="deStrongestEmotion">Emoción más fuerte durante la sesión</label>
         <div class="chip-group" id="chips-during">
-          <span class="chip" data-emotion="calm" data-i18n="deCalm">😌 Calma</span>
-          <span class="chip" data-emotion="anxious" data-i18n="deAnxious">😰 Ansiedad</span>
-          <span class="chip" data-emotion="excited" data-i18n="deExcited">🤩 Euforia</span>
-          <span class="chip" data-emotion="fearful" data-i18n="deFearful">😨 Miedo</span>
-          <span class="chip" data-emotion="confident" data-i18n="deConfident">💪 Confianza</span>
-          <span class="chip" data-emotion="frustrated" data-i18n="deFrustrated">😤 Frustración</span>
-          <span class="chip" data-emotion="neutral" data-i18n="deNeutral">😐 Neutral</span>
+          <span class="chip" data-emotion="calm" data-i18n="deCalm">Calma</span>
+          <span class="chip" data-emotion="anxious" data-i18n="deAnxious">Ansiedad</span>
+          <span class="chip" data-emotion="excited" data-i18n="deExcited">Euforia</span>
+          <span class="chip" data-emotion="fearful" data-i18n="deFearful">Miedo</span>
+          <span class="chip" data-emotion="confident" data-i18n="deConfident">Confianza</span>
+          <span class="chip" data-emotion="frustrated" data-i18n="deFrustrated">Frustración</span>
+          <span class="chip" data-emotion="neutral" data-i18n="deNeutral">Neutral</span>
         </div>
       </div>
 
@@ -754,12 +754,13 @@
 
   <!-- Past Entries Timeline -->
   <div class="timeline-section" id="timeline-section">
-    <h3 class="timeline-title" data-i18n="deTimeline">📅 Entradas anteriores</h3>
+    <h3 class="timeline-title" data-i18n="deTimeline">Entradas anteriores</h3>
     <div class="timeline-list" id="timeline-list"></div>
   </div>
 
 </main>
 
+<script src="../../js/marca.js"></script>
 <script src="../../js/i18n.js"></script>
 <script src="../../js/auth.js"></script>
 <script src="../shared/auth-guard.js"></script>
@@ -773,8 +774,8 @@
       deModule: "MÓDULO 2",
       deTitle: "Diario Emocional",
       deSubtitle: "Registra tus emociones antes, durante y después de cada sesión de trading. Identifica patrones emocionales que sabotean tus resultados.",
-      deInstrTitle: "📝 Cómo usar este diario",
-      deInstrDesc: "Completa las 3 secciones honestamente después de cada sesión. Tu diario se guarda localmente — nadie más lo ve. La consistencia es la clave: en 30 días verás patrones que hoy no puedes detectar.",
+      deInstrTitle: "Cómo usar este diario",
+      deInstrDesc: "Completa las 3 secciones después de cada sesión. Se guarda solo en este navegador. Revísalo cada mes y busca qué se repite.",
       deS1Title: "Antes de Operar",
       deS2Title: "Durante la Sesión",
       deS3Title: "Después de Operar",
@@ -803,14 +804,14 @@
       deYes: "Sí",
       deNo: "No",
       deSubmit: "Guardar entrada",
-      deCalm: "😌 Calma",
-      deAnxious: "😰 Ansiedad",
-      deExcited: "🤩 Euforia",
-      deFearful: "😨 Miedo",
-      deConfident: "💪 Confianza",
-      deFrustrated: "😤 Frustración",
-      deNeutral: "😐 Neutral",
-      deSummaryTitle: "📔 Resumen de la Sesión",
+      deCalm: "Calma",
+      deAnxious: "Ansiedad",
+      deExcited: "Euforia",
+      deFearful: "Miedo",
+      deConfident: "Confianza",
+      deFrustrated: "Frustración",
+      deNeutral: "Neutral",
+      deSummaryTitle: "Resumen de la Sesión",
       deSummaryDate: "Fecha",
       deSummaryJourney: "Viaje emocional",
       deSummaryBefore: "Antes",
@@ -821,10 +822,10 @@
       deSummaryTriggers: "Disparadores detectados",
       deSummaryTakeaway: "Aprendizaje clave",
       deSummaryNoLesson: "Sin lección registrada",
-      deNewEntry: "📝 Nueva entrada",
-      deDownload: "📥 Descargar",
-      deCta: "🔥 Quiero el curso completo",
-      deTimeline: "📅 Entradas anteriores",
+      deNewEntry: "Nueva entrada",
+      deDownload: "Descargar",
+      deCta: "Volver a mis herramientas",
+      deTimeline: "Entradas anteriores",
       deTimelineEmpty: "Aún no tienes entradas. ¡Empieza hoy!",
       deTimelineClear: "Borrar historial",
       deTriggerNoSleep: "Falta de descanso",
@@ -832,18 +833,18 @@
       deTriggerRevenge: "Impulso de revenge trading",
       deTriggerLowPlan: "Bajo cumplimiento del plan",
       deTriggerNoTriggers: "Ninguno detectado — ¡buen día!",
-      deCompAlways: "✅ Excelente",
-      deCompMostly: "🟡 Bueno",
-      deCompSometimes: "🟠 Mejorable",
-      deCompNever: "🔴 Crítico"
+      deCompAlways: "Excelente",
+      deCompMostly: "Bueno",
+      deCompSometimes: "Mejorable",
+      deCompNever: "Crítico"
     },
     en: {
       deBack: "Back to home",
       deModule: "MODULE 2",
       deTitle: "Emotional Journal",
       deSubtitle: "Record your emotions before, during, and after each trading session. Identify emotional patterns that sabotage your results.",
-      deInstrTitle: "📝 How to use this journal",
-      deInstrDesc: "Complete all 3 sections honestly after each session. Your journal is saved locally — no one else sees it. Consistency is key: in 30 days you'll spot patterns you can't see today.",
+      deInstrTitle: "How to use this journal",
+      deInstrDesc: "Complete the 3 sections after each session. It is saved only in this browser. Review it every month and look for what repeats.",
       deS1Title: "Before Trading",
       deS2Title: "During Session",
       deS3Title: "After Trading",
@@ -872,14 +873,14 @@
       deYes: "Yes",
       deNo: "No",
       deSubmit: "Save entry",
-      deCalm: "😌 Calm",
-      deAnxious: "😰 Anxious",
-      deExcited: "🤩 Excited",
-      deFearful: "😨 Fearful",
-      deConfident: "💪 Confident",
-      deFrustrated: "😤 Frustrated",
-      deNeutral: "😐 Neutral",
-      deSummaryTitle: "📔 Session Summary",
+      deCalm: "Calm",
+      deAnxious: "Anxious",
+      deExcited: "Excited",
+      deFearful: "Fearful",
+      deConfident: "Confident",
+      deFrustrated: "Frustrated",
+      deNeutral: "Neutral",
+      deSummaryTitle: "Session Summary",
       deSummaryDate: "Date",
       deSummaryJourney: "Emotional journey",
       deSummaryBefore: "Before",
@@ -890,10 +891,10 @@
       deSummaryTriggers: "Triggers identified",
       deSummaryTakeaway: "Key takeaway",
       deSummaryNoLesson: "No lesson recorded",
-      deNewEntry: "📝 New entry",
-      deDownload: "📥 Download",
-      deCta: "🔥 I want the full course",
-      deTimeline: "📅 Past entries",
+      deNewEntry: "New entry",
+      deDownload: "Download",
+      deCta: "Back to my tools",
+      deTimeline: "Past entries",
       deTimelineEmpty: "No entries yet. Start today!",
       deTimelineClear: "Clear history",
       deTriggerNoSleep: "Lack of rest",
@@ -901,10 +902,10 @@
       deTriggerRevenge: "Revenge trading impulse",
       deTriggerLowPlan: "Low plan compliance",
       deTriggerNoTriggers: "None detected — good day!",
-      deCompAlways: "✅ Excellent",
-      deCompMostly: "🟡 Good",
-      deCompSometimes: "🟠 Needs work",
-      deCompNever: "🔴 Critical"
+      deCompAlways: "Excellent",
+      deCompMostly: "Good",
+      deCompSometimes: "Needs work",
+      deCompNever: "Critical"
     }
   };
 
@@ -950,8 +951,8 @@
 
   /* ── Emoji Map ────────────────────────── */
   const emojiMap = {
-    1: "😫", 2: "😢", 3: "😟", 4: "😕", 5: "😐",
-    6: "🙂", 7: "😊", 8: "😄", 9: "🤩", 10: "🔥"
+    1: "", 2: "", 3: "", 4: "", 5: "",
+    6: "", 7: "", 8: "", 9: "", 10: ""
   };
 
   function moodColor(val) {
@@ -962,10 +963,10 @@
   }
 
   function moodBg(val) {
-    if (val <= 3) return "#f43f5e";
-    if (val <= 5) return "#f59e0b";
-    if (val <= 7) return "#00d4ff";
-    return "#10b981";
+    if (val <= 3) return "#E8473F";
+    if (val <= 5) return "#F0D190";
+    if (val <= 7) return "#DFB664";
+    return "#F0D190";
   }
 
   /* ── Date ──────────────────────────────── */
@@ -1103,7 +1104,7 @@
     return t(map[val] || "deCompSometimes");
   }
   function complianceColor(val) {
-    return { always: "var(--emerald)", mostly: "var(--amber)", sometimes: "#ff8a3a", never: "var(--rose)" }[val] || "var(--muted)";
+    return { always: "var(--emerald)", mostly: "var(--amber)", sometimes: "#E08A5B", never: "var(--rose)" }[val] || "var(--muted)";
   }
 
   /* ── Triggers ─────────────────────────── */
@@ -1168,7 +1169,7 @@
             <button class="btn-action" id="btn-download">${t("deDownload")}</button>
           </div>
           <div style="text-align:center;margin-top:1.2rem">
-            <a href="https://go.hotmart.com/K101236595F?dp=1" target="_blank" rel="noopener" class="btn btn-primary">${t("deCta")}</a>
+            <a href="../../index.html#tools" class="btn btn-primary">${t("deCta")}</a>
           </div>
         </div>
       </div>`;
@@ -1240,7 +1241,7 @@
     txt += `${line}\n\n`;
 
     txt += `▸ ${t("deS1Title").toUpperCase()}\n`;
-    txt += `  ${t("deMoodBefore")}: ${data.moodBefore}/10 ${emojiMap[data.moodBefore]}\n`;
+    txt += `  ${t("deMoodBefore")}: ${data.moodBefore}/10\n`;
     txt += `  ${t("dePrimaryEmotion")}: ${emotionLabel(data.emotionBefore)}\n`;
     txt += `  ${t("deSleep")}: ${data.sleptWell ? t("deYes") : t("deNo")}\n`;
     txt += `  ${t("dePlan")}: ${data.reviewedPlan ? t("deYes") : t("deNo")}\n\n`;
@@ -1250,10 +1251,10 @@
     txt += `  ${t("deFollowPlan")}: ${complianceLabel(data.followPlan)}\n`;
     txt += `  ${t("deStrongestEmotion")}: ${emotionLabel(data.emotionDuring)}\n`;
     txt += `  ${t("deRevenge")}: ${data.revengeDesire ? t("deYes") : t("deNo")}\n`;
-    txt += `  ${t("deMoodDuring")}: ${data.moodDuring}/10 ${emojiMap[data.moodDuring]}\n\n`;
+    txt += `  ${t("deMoodDuring")}: ${data.moodDuring}/10\n\n`;
 
     txt += `▸ ${t("deS3Title").toUpperCase()}\n`;
-    txt += `  ${t("deMoodAfter")}: ${data.moodAfter}/10 ${emojiMap[data.moodAfter]}\n`;
+    txt += `  ${t("deMoodAfter")}: ${data.moodAfter}/10\n`;
     txt += `  ${t("deDiscipline")}: ${starsStr} (${data.discipline}/5)\n`;
     txt += `  ${t("deDifferent")}: ${data.different || "—"}\n`;
     txt += `  ${t("deLesson")}: ${data.lesson || "—"}\n\n`;

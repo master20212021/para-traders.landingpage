@@ -4,11 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Checklist Pre-Mercado — P'Traders</title>
-  <meta name="description" content="Revisa tu estado psicológico antes de cada sesión de trading. Checklist profesional basado en el Módulo 4.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <meta name="description" content="Checklist Pre-Mercado: doce preguntas antes de abrir tu plataforma.">
   <link rel="stylesheet" href="../../css/style.css">
   <style>
     /* ── Tool-specific styles ──────────── */
@@ -20,7 +16,7 @@
     .tool-header { text-align: center; margin-bottom: 3rem; }
     .tool-header .tool-icon { font-size: 3rem; margin-bottom: 1rem; }
     .tool-header h1 { font-size: clamp(1.6rem, 4vw, 2.2rem); font-weight: 800; margin-bottom: 0.5rem; }
-    .tool-header .module-badge { display: inline-block; background: var(--accent-dim); color: var(--accent); font-family: var(--font-mono); font-size: 0.75rem; font-weight: 700; padding: 0.3rem 0.8rem; border-radius: 20px; letter-spacing: 0.08em; }
+    .tool-header .module-badge { display: inline-block; background: var(--accent-dim); color: var(--accent); font-family: var(--font-mono); font-size: 0.75rem; font-weight: 700; padding: 0.3rem 0.8rem; border-radius: 0; letter-spacing: 0.08em; }
     .tool-header p { color: var(--muted); margin-top: 1rem; line-height: 1.7; }
 
     .instructions { background: var(--glass); border: 1px solid var(--glass-border); border-radius: var(--radius); padding: 1.5rem; margin-bottom: 2.5rem; }
@@ -78,9 +74,9 @@
     .category-items { padding: 0.8rem 1.5rem 1.2rem; }
 
     /* header color bars */
-    .category-card[data-cat="mental"] .category-header { border-left: 4px solid var(--accent); }
-    .category-card[data-cat="prep"] .category-header { border-left: 4px solid var(--amber); }
-    .category-card[data-cat="discipline"] .category-header { border-left: 4px solid var(--emerald); }
+    .category-card[data-cat="mental"] .category-header {  }
+    .category-card[data-cat="prep"] .category-header {  }
+    .category-card[data-cat="discipline"] .category-header {  }
 
     /* ── Checklist Items ────────────────── */
     .check-item {
@@ -92,7 +88,7 @@
       transition: background 0.2s;
     }
     .check-item:last-child { border-bottom: none; }
-    .check-item:hover { background: rgba(255,255,255,0.02); border-radius: 8px; margin: 0 -0.5rem; padding-left: 0.5rem; padding-right: 0.5rem; }
+    .check-item:hover { background: rgba(255,255,255,0.02); border-radius: 0; margin: 0 -0.5rem; padding-left: 0.5rem; padding-right: 0.5rem; }
 
     .check-text {
       flex: 1;
@@ -125,19 +121,19 @@
       position: absolute;
       cursor: pointer;
       inset: 0;
-      background: rgba(244, 63, 94, 0.15);
-      border: 1px solid rgba(244, 63, 94, 0.3);
-      border-radius: 15px;
+      background: rgba(232,71,63, 0.15);
+      border: 1px solid rgba(232,71,63, 0.3);
+      border-radius: 0;
       transition: all 0.35s var(--ease-out);
     }
     .toggle-track::before {
-      content: '✕';
+      content: '';
       position: absolute;
       right: 8px;
       top: 50%;
       transform: translateY(-50%);
       font-size: 0.65rem;
-      color: rgba(244, 63, 94, 0.7);
+      color: rgba(232,71,63, 0.7);
       transition: opacity 0.2s;
     }
     .toggle-track::after {
@@ -147,25 +143,25 @@
       height: 24px;
       left: 2px;
       top: 2px;
-      background: #f43f5e;
+      background: #E8473F;
       border-radius: 50%;
       transition: all 0.35s var(--ease-spring);
-      box-shadow: 0 2px 8px rgba(244, 63, 94, 0.3);
+      box-shadow: 0 2px 8px rgba(232,71,63, 0.3);
     }
     .toggle-switch input:checked + .toggle-track {
-      background: rgba(16, 185, 129, 0.15);
-      border-color: rgba(16, 185, 129, 0.4);
+      background: rgba(240,209,144, 0.15);
+      border-color: rgba(240,209,144, 0.4);
     }
     .toggle-switch input:checked + .toggle-track::before {
       content: '✓';
       left: 10px;
       right: auto;
-      color: rgba(16, 185, 129, 0.7);
+      color: rgba(240,209,144, 0.7);
     }
     .toggle-switch input:checked + .toggle-track::after {
       transform: translateX(26px);
-      background: #10b981;
-      box-shadow: 0 2px 8px rgba(16, 185, 129, 0.4), 0 0 12px rgba(16, 185, 129, 0.2);
+      background: #F0D190;
+      box-shadow: none;
     }
 
     /* ── Readiness Meter ────────────────── */
@@ -248,10 +244,10 @@
       transition: all 0.5s;
       text-align: center;
     }
-    .verdict-box.green { background: rgba(16, 185, 129, 0.12); color: #10b981; border: 1px solid rgba(16, 185, 129, 0.3); }
-    .verdict-box.yellow { background: rgba(245, 158, 11, 0.12); color: #f59e0b; border: 1px solid rgba(245, 158, 11, 0.3); }
-    .verdict-box.orange { background: rgba(249, 115, 22, 0.12); color: #f97316; border: 1px solid rgba(249, 115, 22, 0.3); }
-    .verdict-box.red { background: rgba(244, 63, 94, 0.12); color: #f43f5e; border: 1px solid rgba(244, 63, 94, 0.3); }
+    .verdict-box.green { background: rgba(240,209,144, 0.12); color: #F0D190; border: 1px solid rgba(240,209,144, 0.3); }
+    .verdict-box.yellow { background: rgba(240,209,144, 0.12); color: #F0D190; border: 1px solid rgba(240,209,144, 0.3); }
+    .verdict-box.orange { background: rgba(224,138,91, 0.12); color: #E08A5B; border: 1px solid rgba(224,138,91, 0.3); }
+    .verdict-box.red { background: rgba(232,71,63, 0.12); color: #E8473F; border: 1px solid rgba(232,71,63, 0.3); }
 
     .motivation-text {
       font-size: 0.88rem;
@@ -281,7 +277,7 @@
       font-size: 0.85rem;
       color: var(--muted);
       padding: 0.4rem 0.8rem;
-      background: rgba(244, 63, 94, 0.06);
+      background: rgba(232,71,63, 0.06);
       border-radius: var(--radius-sm);
     }
     .pending-item::before { content: '✕'; color: var(--rose); font-size: 0.75rem; font-weight: 700; }
@@ -291,13 +287,13 @@
       display: inline-flex;
       align-items: center;
       gap: 0.5rem;
-      background: linear-gradient(135deg, rgba(249, 115, 22, 0.15), rgba(245, 158, 11, 0.10));
-      border: 1px solid rgba(249, 115, 22, 0.25);
+      background: linear-gradient(135deg, rgba(224,138,91, 0.15), rgba(240,209,144, 0.10));
+      border: 1px solid rgba(224,138,91, 0.25);
       border-radius: var(--radius-full);
       padding: 0.6rem 1.2rem;
       font-size: 0.88rem;
       font-weight: 700;
-      color: #f97316;
+      color: #E08A5B;
       margin-bottom: 1.5rem;
     }
     .streak-badge .fire { font-size: 1.1rem; }
@@ -329,8 +325,8 @@
     .btn-action:hover { border-color: var(--accent); color: var(--accent); }
     .btn-action.reset:hover { border-color: var(--rose); color: var(--rose); }
     .btn-action.cta {
-      background: linear-gradient(135deg, var(--accent), #2668ff);
-      color: #fff;
+      background: var(--accent);
+      color: #14100A;
       border: none;
       font-weight: 700;
       box-shadow: 0 4px 16px var(--accent-glow);
@@ -360,6 +356,10 @@
       .btn-action { justify-content: center; }
     }
   </style>
+  <link rel="icon" href="../../icono.png" type="image/png">
+  <meta name="theme-color" content="#000000">
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="../../css/marca.css">
 </head>
 <body>
 
@@ -369,9 +369,9 @@
 
 <!-- Topbar -->
 <nav class="topbar">
-  <a href="/#return-tools" class="brand">
-    <img src="../../logo.svg" alt="P'Traders" class="brand-logo" />
-    <span class="brand-text">P'TRADERS</span>
+  <a href="../../index.html#return-tools" class="brand">
+    <img src="../../img/leon.webp" alt="P'Traders" class="brand-logo" />
+    <span class="brand-text">P'Traders</span>
   </a>
   <div class="topbar-actions">
     <div class="lang-toggle">
@@ -382,17 +382,17 @@
 </nav>
 
 <main class="tool-page">
-  <a href="/#return-tools" class="tool-back"><i class="fas fa-arrow-left"></i> <span data-i18n="cpBack">Volver al inicio</span></a>
+  <a href="../../index.html#return-tools" class="tool-back"><i class="fas fa-arrow-left"></i> <span data-i18n="cpBack">Volver al inicio</span></a>
 
   <div class="tool-header">
     <div class="tool-icon">✅</div>
     <span class="module-badge" data-i18n="cpModule">MÓDULO 4</span>
     <h1 data-i18n="cpTitle">Checklist Pre-Mercado</h1>
-    <p data-i18n="cpSubtitle">Revisa tu estado psicológico antes de cada sesión. Los traders profesionales no operan sin completar su checklist primero.</p>
+    <p data-i18n="cpSubtitle">Doce preguntas antes de abrir tu plataforma.</p>
   </div>
 
   <div class="instructions">
-    <h3 data-i18n="cpInstrTitle">📋 Cómo usar este checklist</h3>
+    <h3 data-i18n="cpInstrTitle">Cómo usar este checklist</h3>
     <p data-i18n="cpInstrDesc">Activa cada ítem que puedas confirmar honestamente ANTES de abrir tu plataforma. Si tu puntuación es baja, respeta la señal: el mercado estará ahí mañana. Proteger tu capital empieza aquí.</p>
   </div>
 
@@ -562,12 +562,12 @@
       </div>
     </div>
 
-    <div id="verdict-box" class="verdict-box red" data-i18n="cpVerdict0">🔴 No operes hoy</div>
+    <div id="verdict-box" class="verdict-box red" data-i18n="cpVerdict0">No operes hoy</div>
     <div id="motivation-text" class="motivation-text" data-i18n="cpMotiv0">Tu mente no está lista. Protege tu capital y vuelve mañana con más fuerza.</div>
 
     <!-- Pending items -->
     <div id="pending-section" class="pending-section">
-      <div class="pending-title" data-i18n="cpPendingTitle">⚠️ Ítems pendientes:</div>
+      <div class="pending-title" data-i18n="cpPendingTitle">Ítems pendientes:</div>
       <div class="pending-list" id="pending-list"></div>
     </div>
   </div>
@@ -576,11 +576,12 @@
   <div class="actions-bar">
     <button class="btn-action reset" id="btn-reset"><i class="fas fa-redo"></i> <span data-i18n="cpReset">Reiniciar</span></button>
     <button class="btn-action" id="btn-download"><i class="fas fa-download"></i> <span data-i18n="cpDownload">Descargar .txt</span></button>
-    <a href="https://go.hotmart.com/K101236595F?dp=1" target="_blank" rel="noopener" class="btn-action cta"><i class="fas fa-fire"></i> <span data-i18n="cpCta">Quiero el curso completo</span></a>
+    <a href="../../index.html#tools" class="btn-action cta"><i class="fas fa-fire"></i> <span data-i18n="cpCta">Volver a mis herramientas</span></a>
   </div>
 
 </main>
 
+<script src="../../js/marca.js"></script>
 <script src="../../js/i18n.js"></script>
 <script src="../../js/auth.js"></script>
 <script src="../shared/auth-guard.js"></script>
@@ -593,8 +594,8 @@
       cpBack: "Volver al inicio",
       cpModule: "MÓDULO 4",
       cpTitle: "Checklist Pre-Mercado",
-      cpSubtitle: "Revisa tu estado psicológico antes de cada sesión. Los traders profesionales no operan sin completar su checklist primero.",
-      cpInstrTitle: "📋 Cómo usar este checklist",
+      cpSubtitle: "Doce preguntas antes de abrir tu plataforma.",
+      cpInstrTitle: "Cómo usar este checklist",
       cpInstrDesc: "Activa cada ítem que puedas confirmar honestamente ANTES de abrir tu plataforma. Si tu puntuación es baja, respeta la señal: el mercado estará ahí mañana. Proteger tu capital empieza aquí.",
       cpCat1: "Estado Mental",
       cpCat2: "Preparación",
@@ -612,18 +613,18 @@
       cpQ11: "¿Acepto que puedo perder hoy y está bien?",
       cpQ12: "¿Tengo mi diario listo para registrar?",
       cpMeterTitle: "NIVEL DE PREPARACIÓN",
-      cpVerdict12: "🟢 Listo para operar",
-      cpVerdict9: "🟡 Casi listo — revisa los ítems pendientes",
-      cpVerdict6: "🟠 Precaución — mejor espera",
-      cpVerdict0: "🔴 No operes hoy",
-      cpMotiv12: "¡Excelente! Tu mente y tu plan están alineados. Opera con confianza y disciplina.",
+      cpVerdict12: "Listo para operar",
+      cpVerdict9: "Casi listo — revisa los ítems pendientes",
+      cpVerdict6: "Precaución — mejor espera",
+      cpVerdict0: "No operes hoy",
+      cpMotiv12: "Doce de doce. Ahora sigue tu plan.",
       cpMotiv9: "Estás cerca. Revisa lo que falta y decide si puedes completarlo antes de operar.",
       cpMotiv6: "Tu preparación es incompleta. El mercado no perdona la improvisación. Tómate un momento.",
       cpMotiv0: "Tu mente no está lista. Protege tu capital y vuelve mañana con más fuerza.",
-      cpPendingTitle: "⚠️ Ítems pendientes:",
+      cpPendingTitle: "Ítems pendientes:",
       cpReset: "Reiniciar",
       cpDownload: "Descargar .txt",
-      cpCta: "Quiero el curso completo",
+      cpCta: "Volver a mis herramientas",
       cpStreak: "{n} días seguidos completando tu checklist",
       cpStreak1: "1 día completando tu checklist",
       cpNoPending: "¡Todos los ítems completados!",
@@ -639,8 +640,8 @@
       cpBack: "Back to home",
       cpModule: "MODULE 4",
       cpTitle: "Pre-Market Checklist",
-      cpSubtitle: "Review your psychological state before each session. Professional traders never trade without completing their checklist first.",
-      cpInstrTitle: "📋 How to use this checklist",
+      cpSubtitle: "Twelve questions before you open your platform.",
+      cpInstrTitle: "How to use this checklist",
       cpInstrDesc: "Toggle each item you can honestly confirm BEFORE opening your platform. If your score is low, respect the signal: the market will be there tomorrow. Protecting your capital starts here.",
       cpCat1: "Mental State",
       cpCat2: "Preparation",
@@ -658,18 +659,18 @@
       cpQ11: "Do I accept I can lose today and that's okay?",
       cpQ12: "Is my journal ready to record?",
       cpMeterTitle: "READINESS LEVEL",
-      cpVerdict12: "🟢 Ready to trade",
-      cpVerdict9: "🟡 Almost ready — review pending items",
-      cpVerdict6: "🟠 Caution — better wait",
-      cpVerdict0: "🔴 Don't trade today",
-      cpMotiv12: "Excellent! Your mind and plan are aligned. Trade with confidence and discipline.",
+      cpVerdict12: "Ready to trade",
+      cpVerdict9: "Almost ready — review pending items",
+      cpVerdict6: "Caution — better wait",
+      cpVerdict0: "Don't trade today",
+      cpMotiv12: "Twelve out of twelve. Now follow your plan.",
       cpMotiv9: "You're close. Review what's missing and decide if you can address it before trading.",
       cpMotiv6: "Your preparation is incomplete. The market doesn't forgive improvisation. Take a moment.",
       cpMotiv0: "Your mind isn't ready. Protect your capital and come back stronger tomorrow.",
-      cpPendingTitle: "⚠️ Pending items:",
+      cpPendingTitle: "Pending items:",
       cpReset: "Reset",
       cpDownload: "Download .txt",
-      cpCta: "I want the full course",
+      cpCta: "Back to my tools",
       cpStreak: "{n} day streak completing your checklist",
       cpStreak1: "1 day completing your checklist",
       cpNoPending: "All items completed!",
@@ -814,10 +815,10 @@
 
   /* ── Score color helpers ──────────────── */
   function scoreColor(score) {
-    if (score === 12) return "#10b981";
-    if (score >= 9) return "#f59e0b";
-    if (score >= 6) return "#f97316";
-    return "#f43f5e";
+    if (score === 12) return "#F0D190";
+    if (score >= 9) return "#F0D190";
+    if (score >= 6) return "#E08A5B";
+    return "#E8473F";
   }
   function scoreZone(score) {
     if (score === 12) return "green";

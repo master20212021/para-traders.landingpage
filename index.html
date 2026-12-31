@@ -1,1165 +1,221 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>P'Traders — Psicología del Trading: App + Curso</title>
-  <meta name="description" content="El ecosistema completo de psicología del trading. App con IA para analizar emociones y gráficos + Curso de 6 módulos con 11 herramientas interactivas." />
-  <!-- Open Graph -->
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://www.paratrades.com/" />
-  <meta property="og:title" content="P'Traders — App + Curso de Psicología del Trading" />
-  <meta property="og:description" content="Analiza tus emociones con IA, domina tu mentalidad y opera con confianza. App + Curso completo." />
-  <meta property="og:image" content="https://www.paratrades.com/og-image.png" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="P'Traders — App + Curso de Psicología del Trading" />
-  <meta name="twitter:description" content="Analiza tus emociones con IA, domina tu mentalidad y opera con confianza. App + Curso completo." />
-  <meta name="twitter:image" content="https://www.paratrades.com/og-image.png" />
-  <link rel="canonical" href="https://www.paratrades.com/" />
-  <link rel="alternate" hreflang="es" href="https://www.paratrades.com/" />
-  <link rel="alternate" hreflang="en" href="https://www.paratrades.com/" />
-  <link rel="alternate" hreflang="x-default" href="https://www.paratrades.com/" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" media="print" onload="this.media='all'" />
-  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" /></noscript>
-  <link rel="icon" type="image/svg+xml" href="logo.svg" />
-  <link rel="stylesheet" href="css/style.css?v=5.0" />
-  <script type="application/ld+json">
-  [{
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "P'Traders App",
-    "applicationCategory": "FinanceApplication",
-    "operatingSystem": "Web",
-    "url": "https://app.paratrades.com/",
-    "description": "AI-powered trading psychology app. Analyze emotions, charts, and market predictions in real time.",
-    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.8", "ratingCount": "500" }
-  },{
-    "@context": "https://schema.org",
-    "@type": "Course",
-    "name": "Curso de Psicología del Trading — P'Traders",
-    "description": "6 módulos en video + 11 herramientas interactivas para dominar la psicología del trading.",
-    "provider": { "@type": "Organization", "name": "P'Traders", "url": "https://www.paratrades.com" },
-    "url": "https://go.hotmart.com/K101236595F?dp=1",
-    "hasCourseInstance": { "@type": "CourseInstance", "courseMode": "online" }
-  },{
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      { "@type": "Question", "name": "What's the difference between the App and the Course?", "acceptedAnswer": { "@type": "Answer", "text": "The App is a web platform with AI to analyze your emotions and charts in real time. The Course is a 6-module video program with 11 interactive tools for deep trading psychology learning." }},
-      { "@type": "Question", "name": "Is the App free?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. The App has a free plan (Beginner) with limited daily analyses. Premium plans available." }},
-      { "@type": "Question", "name": "Do I need previous trading experience?", "acceptedAnswer": { "@type": "Answer", "text": "No. Both the app and course are designed for all levels." }},
-      { "@type": "Question", "name": "What does the course include?", "acceptedAnswer": { "@type": "Answer", "text": "6 video modules, 11 exclusive interactive web tools, trader community access, downloadable materials, and lifetime updates." }},
-      { "@type": "Question", "name": "Does the app work on any device?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. It's a web application (PWA) that works in your browser from any device." }}
-    ]
-  }]
-  </script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-i="titulo">Curso de psicotrading en video | P'Traders</title>
+<meta name="description" content="Curso en video para traders que rompen su plan después de una pérdida. Incluye 11 herramientas web. $97 en Hotmart, con 7 días de garantía.">
+<meta name="theme-color" content="#000000">
+<link rel="canonical" href="https://www.paratrades.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.paratrades.com/">
+<meta property="og:site_name" content="P'Traders">
+<meta property="og:locale" content="es_ES">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="Perdiste una. ¿Qué haces ahora?">
+<meta property="og:description" content="6 módulos en video y 11 herramientas web para seguir tu plan.">
+<meta property="og:image" content="https://www.paratrades.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="P'Traders: una vela roja choca contra una placa dorada con la palabra plan y la placa aguanta">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icono.png" type="image/png" sizes="64x64">
+<link rel="apple-touch-icon" href="icono-180.png">
+<link rel="preload" href="fonts/Montserrat-ExtraBold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/Montserrat-Medium.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/seq/portada-ancha-00.webp" as="image" type="image/webp" media="(min-aspect-ratio:1/1) and (prefers-reduced-motion:no-preference)">
+<link rel="preload" href="img/seq/portada-alta-00.webp" as="image" type="image/webp" media="(max-aspect-ratio:1/1) and (prefers-reduced-motion:no-preference)">
+<link rel="stylesheet" href="portada.css">
+<script>{const c=document.documentElement.classList;c.add('js');if(!matchMedia('(prefers-reduced-motion:reduce)').matches&&!(navigator.connection||{}).saveData)c.add('mueve')}</script>
 </head>
 <body>
-  <a href="#main-content" class="skip-nav">Skip to main content</a>
+<a class="saltar" href="#contenido" data-i="saltar">Ir al contenido</a>
 
-  <!-- Background effects -->
-  <canvas id="particles-canvas"></canvas>
-  <div class="bg-noise"></div>
-  <div class="bg-glow bg-glow--1"></div>
-  <div class="bg-glow bg-glow--2"></div>
-
-  <!-- ═══ TOPBAR ═══ -->
-  <header class="topbar" id="topbar">
-    <div class="brand">
-      <img src="logo.svg" alt="P'Traders" class="brand-logo" />
-      <span class="brand-text">P'TRADERS</span>
-    </div>
-    <nav class="topbar-nav">
-      <a href="#products" data-i18n="nav_products">Productos</a>
-      <a href="#app-features" data-i18n="nav_app">La App</a>
-      <a href="#roadmap" data-i18n="nav_roadmap">El Curso</a>
-      <a href="#testimonials" data-i18n="nav_testimonials">Testimonios</a>
-      <a href="#faq" data-i18n="nav_faq">FAQ</a>
-    </nav>
-    <div class="topbar-actions">
-      <div class="lang-toggle">
-        <button class="lang-btn active" data-lang="es">ES</button>
-        <button class="lang-btn" data-lang="en">EN</button>
-      </div>
-      <a href="https://app.paratrades.com/" target="_blank" class="topbar-cta">
-        <i class="fa-solid fa-rocket"></i>
-        <span data-i18n="nav_cta">Abrir App</span>
-      </a>
-      <button class="hamburger" id="hamburger" aria-label="Menu">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
-  </header>
-
-  <!-- ═══ MOBILE MENU ═══ -->
-  <div class="mobile-menu-overlay" id="mobile-menu">
-    <nav class="mobile-menu-nav">
-      <a href="#products" data-i18n="nav_products">Productos</a>
-      <a href="#app-features" data-i18n="nav_app">La App</a>
-      <a href="#roadmap" data-i18n="nav_roadmap">El Curso</a>
-      <a href="#testimonials" data-i18n="nav_testimonials">Testimonios</a>
-      <a href="#faq" data-i18n="nav_faq">FAQ</a>
-      <a href="https://app.paratrades.com/" target="_blank" class="btn btn-primary" data-i18n="nav_cta">Abrir App</a>
-    </nav>
-  </div>
-
-  <main id="main-content">
-  <!-- ═══ HERO ═══ -->
-  <section class="hero" id="hero">
-    <div class="hero-badge">
-      <span class="badge-dot"></span>
-      <span data-i18n="hero_badge">App Disponible + Curso con Acceso Inmediato</span>
-    </div>
-    <h1 class="hero-title">
-      <span data-i18n="hero_title_1">Tu Ecosistema de </span><span class="highlight" data-i18n="hero_title_hl">Psicología</span><br />
-      <span data-i18n="hero_title_2">del Trading</span>
-    </h1>
-    <p class="hero-subtitle" data-i18n="hero_subtitle">
-      App con inteligencia artificial para analizar emociones y gráficos en tiempo real + Curso completo de 6 módulos con 11 herramientas interactivas. Todo lo que necesitas para operar con disciplina.
-    </p>
-    <div class="hero-actions">
-      <a href="https://app.paratrades.com/" target="_blank" class="btn btn-primary btn-lg btn-pulse">
-        <i class="fa-solid fa-bolt"></i>
-        <span data-i18n="hero_cta_primary">Explorar la App</span>
-      </a>
-      <a href="#products" class="btn btn-secondary btn-lg" id="btn-demo">
-        <i class="fa-solid fa-arrow-down"></i>
-        <span data-i18n="hero_cta_secondary">Ver Productos</span>
-      </a>
-    </div>
-    <div class="hero-social">
-      <a href="https://www.facebook.com/paraltraders" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
-      <a href="https://www.instagram.com/para_traders__" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-      <a href="https://www.tiktok.com/@para_traders" target="_blank" rel="noopener" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
-      <a href="https://t.me/erostrading" target="_blank" rel="noopener" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
-    </div>
-  </section>
-
-  <!-- ═══ STATS BAR ═══ -->
-  <section class="stats-bar reveal">
-    <div class="stats-grid">
-      <div class="stat-item">
-        <div class="stat-number" data-target="500">0</div>
-        <div class="stat-label" data-i18n="stat_1">Traders en la Comunidad</div>
-      </div>
-      <div class="stat-item">
-        <div class="stat-number" data-target="6">0</div>
-        <div class="stat-label" data-i18n="stat_2">Módulos del Curso</div>
-      </div>
-      <div class="stat-item">
-        <div class="stat-number" data-target="11">0</div>
-        <div class="stat-label" data-i18n="stat_3">Herramientas IA</div>
-      </div>
-      <div class="stat-item">
-        <div class="stat-number" data-target="24">0</div>
-        <div class="stat-label" data-i18n="stat_4">Acceso 24/7</div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══ PRODUCTS SHOWCASE ═══ -->
-  <section class="section" id="products">
-    <div class="container">
-      <div class="section-header reveal">
-        <span class="section-tag"><i class="fa-solid fa-gem"></i> <span data-i18n="products_tag">DOS PRODUCTOS, UN ECOSISTEMA</span></span>
-        <h2 class="section-title" data-i18n="products_title">Elige tu camino o combina ambos</h2>
-        <p class="section-desc" data-i18n="products_desc">La app te da herramientas de IA en tiempo real. El curso te da el conocimiento profundo. Juntos, son imbatibles.</p>
-      </div>
-      <div class="products-grid stagger-children reveal">
-        <!-- APP CARD -->
-        <div class="product-card product-card--app">
-          <div class="product-card-accent"></div>
-          <div class="product-badge product-badge--app"><i class="fa-solid fa-microchip"></i> <span data-i18n="product_app_badge">PLATAFORMA IA</span></div>
-          <div class="product-icon-ring product-icon-ring--app">
-            <i class="fa-solid fa-brain"></i>
-          </div>
-          <h3 class="product-name" data-i18n="product_app_name">La App</h3>
-          <p class="product-tagline" data-i18n="product_app_tagline">Inteligencia artificial al servicio de tu operativa</p>
-          <ul class="product-features">
-            <li><i class="fa-solid fa-check"></i> <span data-i18n="product_app_f1">Analizador de emociones con IA</span></li>
-            <li><i class="fa-solid fa-check"></i> <span data-i18n="product_app_f2">Analizador de gráficos con IA</span></li>
-            <li><i class="fa-solid fa-check"></i> <span data-i18n="product_app_f3">Predicciones de mercado</span></li>
-            <li><i class="fa-solid fa-check"></i> <span data-i18n="product_app_f4">Diario de trading inteligente</span></li>
-            <li><i class="fa-solid fa-check"></i> <span data-i18n="product_app_f5">Checklist pre-mercado</span></li>
-            <li><i class="fa-solid fa-check"></i> <span data-i18n="product_app_f6">Planes desde gratis</span></li>
-          </ul>
-          <a href="https://app.paratrades.com/" target="_blank" class="btn btn-primary btn-block">
-            <i class="fa-solid fa-arrow-right"></i>
-            <span data-i18n="product_app_cta">Abrir la App Gratis</span>
-          </a>
-        </div>
-        <!-- COURSE CARD -->
-        <div class="product-card product-card--course">
-          <div class="product-card-accent product-card-accent--gold"></div>
-          <div class="product-badge product-badge--course"><i class="fa-solid fa-graduation-cap"></i> <span data-i18n="product_course_badge">CURSO COMPLETO</span></div>
-          <div class="product-icon-ring product-icon-ring--course">
-            <i class="fa-solid fa-book-open"></i>
-          </div>
-          <h3 class="product-name" data-i18n="product_course_name">El Curso</h3>
-          <p class="product-tagline" data-i18n="product_course_tagline">Conocimiento profundo para transformar tu mentalidad</p>
-          <ul class="product-features">
-            <li><i class="fa-solid fa-check"></i> <span data-i18n="product_course_f1">6 módulos en video</span></li>
-            <li><i class="fa-solid fa-check"></i> <span data-i18n="product_course_f2">11 herramientas interactivas</span></li>
-            <li><i class="fa-solid fa-check"></i> <span data-i18n="product_course_f3">Comunidad de traders</span></li>
-            <li><i class="fa-solid fa-check"></i> <span data-i18n="product_course_f4">Material descargable</span></li>
-            <li><i class="fa-solid fa-check"></i> <span data-i18n="product_course_f5">Actualizaciones de por vida</span></li>
-            <li><i class="fa-solid fa-check"></i> <span data-i18n="product_course_f6">Acceso a las 11 herramientas web</span></li>
-          </ul>
-          <a href="https://go.hotmart.com/K101236595F?dp=1" target="_blank" class="btn btn-gold btn-block">
-            <i class="fa-solid fa-arrow-right"></i>
-            <span data-i18n="product_course_cta">Inscribirme al Curso</span>
-          </a>
-          <div class="product-guarantee">
-            <i class="fa-solid fa-shield-halved"></i>
-            <span data-i18n="product_course_guarantee">7 días de garantía — Pago seguro via Hotmart</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══ APP GALLERY — Capturas y Videos Reales ═══ -->
-  <section class="section section--gallery" id="app-gallery">
-    <div class="container">
-      <div class="section-header reveal">
-        <span class="section-tag section-tag--app"><i class="fa-solid fa-images"></i> <span data-i18n="gallery_tag">MIRA LA APP EN ACCIÓN</span></span>
-        <h2 class="section-title" data-i18n="gallery_title">Mira la app en acción</h2>
-        <p class="section-desc" data-i18n="gallery_subtitle">Capturas reales de la plataforma</p>
-      </div>
-
-      <div class="app-gallery reveal">
-        <!-- Category filters -->
-        <div class="gallery-filters">
-          <button class="gallery-filter active" data-filter="all" data-i18n="gallery_all">Todas</button>
-          <button class="gallery-filter" data-filter="video" data-i18n="gallery_video"><i class="fa-solid fa-play"></i> Videos</button>
-          <button class="gallery-filter" data-filter="profile" data-i18n="gallery_profile">Perfil</button>
-          <button class="gallery-filter" data-filter="simulator" data-i18n="gallery_simulator">Simuladores</button>
-          <button class="gallery-filter" data-filter="chart" data-i18n="gallery_chart">Gráfico IA</button>
-          <button class="gallery-filter" data-filter="checklist" data-i18n="gallery_checklist">Checklist</button>
-          <button class="gallery-filter" data-filter="journal" data-i18n="gallery_journal">Diario</button>
-        </div>
-
-        <!-- Carousel track -->
-        <div class="gallery-viewport">
-          <div class="gallery-track" id="gallery-track">
-            <!-- Videos FIRST for impact -->
-            <div class="gallery-slide gallery-slide--video" data-category="video">
-              <div class="gallery-video-frame">
-                <video src="assets/videos/es/01-analizador-graficos.mp4#t=0.001" playsinline muted loop preload="metadata"></video>
-                <button class="gallery-video-play" aria-label="Play video"><i class="fa-solid fa-play"></i></button>
-              </div>
-              <span class="gallery-caption" data-i18n="gallery_vid_01">Analizador de Gráficos IA</span>
-            </div>
-            <div class="gallery-slide gallery-slide--video" data-category="video">
-              <div class="gallery-video-frame">
-                <video src="assets/videos/es/02-analizador-emociones.mp4#t=0.001" playsinline muted loop preload="metadata"></video>
-                <button class="gallery-video-play" aria-label="Play video"><i class="fa-solid fa-play"></i></button>
-              </div>
-              <span class="gallery-caption" data-i18n="gallery_vid_02">Analizador de Emociones</span>
-            </div>
-            <div class="gallery-slide gallery-slide--video" data-category="video">
-              <div class="gallery-video-frame">
-                <video src="assets/videos/es/03-diario-notas.mp4#t=0.001" playsinline muted loop preload="metadata"></video>
-                <button class="gallery-video-play" aria-label="Play video"><i class="fa-solid fa-play"></i></button>
-              </div>
-              <span class="gallery-caption" data-i18n="gallery_vid_03">Diario de Notas</span>
-            </div>
-            <div class="gallery-slide gallery-slide--video" data-category="video">
-              <div class="gallery-video-frame">
-                <video src="assets/videos/es/04-noticias-ia.mp4#t=0.001" playsinline muted loop preload="metadata"></video>
-                <button class="gallery-video-play" aria-label="Play video"><i class="fa-solid fa-play"></i></button>
-              </div>
-              <span class="gallery-caption" data-i18n="gallery_vid_04">Noticias con IA</span>
-            </div>
-            <!-- Screenshots -->
-            <div class="gallery-slide" data-category="chart">
-              <div class="gallery-phone">
-                <img src="assets/screenshots/es/04-grafico-ia-analisis.jpeg" alt="Análisis de gráfico IA" loading="lazy">
-              </div>
-              <span class="gallery-caption" data-i18n="gallery_cap_04">Análisis multi-timeframe</span>
-            </div>
-            <div class="gallery-slide" data-category="simulator">
-              <div class="gallery-phone">
-                <img src="assets/screenshots/es/10-simulador-gimnasio-mental.jpeg" alt="Gimnasio Mental" loading="lazy">
-              </div>
-              <span class="gallery-caption" data-i18n="gallery_cap_10">Tu Gimnasio Mental</span>
-            </div>
-            <div class="gallery-slide" data-category="journal">
-              <div class="gallery-phone">
-                <img src="assets/screenshots/es/15-diario-panel-notas.jpeg" alt="Panel del diario" loading="lazy">
-              </div>
-              <span class="gallery-caption" data-i18n="gallery_cap_15">Panel y notas IA</span>
-            </div>
-            <div class="gallery-slide" data-category="profile">
-              <div class="gallery-phone">
-                <img src="assets/screenshots/es/01-perfil-progreso-logros.jpeg" alt="Perfil - Progreso y logros" loading="lazy">
-              </div>
-              <span class="gallery-caption" data-i18n="gallery_cap_01">Progreso y logros</span>
-            </div>
-            <div class="gallery-slide" data-category="profile">
-              <div class="gallery-phone">
-                <img src="assets/screenshots/es/02-perfil-misiones.jpeg" alt="Perfil - Misiones" loading="lazy">
-              </div>
-              <span class="gallery-caption" data-i18n="gallery_cap_02">Misiones para ganar análisis</span>
-            </div>
-            <div class="gallery-slide" data-category="profile">
-              <div class="gallery-phone">
-                <img src="assets/screenshots/es/03-elite-coaching-ia.jpeg" alt="Elite - Coaching IA" loading="lazy">
-              </div>
-              <span class="gallery-caption" data-i18n="gallery_cap_03">Coaching IA Elite</span>
-            </div>
-            <div class="gallery-slide" data-category="chart">
-              <div class="gallery-phone">
-                <img src="assets/screenshots/es/12-grafico-ia-mercados.jpeg" alt="Selección de mercados" loading="lazy">
-              </div>
-              <span class="gallery-caption" data-i18n="gallery_cap_12">Selección de mercados</span>
-            </div>
-            <div class="gallery-slide" data-category="simulator">
-              <div class="gallery-phone">
-                <img src="assets/screenshots/es/05-simulador-modo-accion.jpeg" alt="Simulador Modo Acción" loading="lazy">
-              </div>
-              <span class="gallery-caption" data-i18n="gallery_cap_05">Modo Acción</span>
-            </div>
-            <div class="gallery-slide" data-category="simulator">
-              <div class="gallery-phone">
-                <img src="assets/screenshots/es/06-simulador-identifica-vela.jpeg" alt="Identifica la Vela" loading="lazy">
-              </div>
-              <span class="gallery-caption" data-i18n="gallery_cap_06">Identifica la Vela</span>
-            </div>
-            <div class="gallery-slide" data-category="simulator">
-              <div class="gallery-phone">
-                <img src="assets/screenshots/es/09-simulador-identifica-patron.jpeg" alt="Identifica el Patrón" loading="lazy">
-              </div>
-              <span class="gallery-caption" data-i18n="gallery_cap_09">Identifica el Patrón</span>
-            </div>
-            <div class="gallery-slide" data-category="simulator">
-              <div class="gallery-phone">
-                <img src="assets/screenshots/es/08-simulador-desafio-trading.jpeg" alt="Desafío de Trading" loading="lazy">
-              </div>
-              <span class="gallery-caption" data-i18n="gallery_cap_08">Desafío de Trading</span>
-            </div>
-            <div class="gallery-slide" data-category="simulator">
-              <div class="gallery-phone">
-                <img src="assets/screenshots/es/11-simulador-accion-correcto.jpeg" alt="Resultado correcto" loading="lazy">
-              </div>
-              <span class="gallery-caption" data-i18n="gallery_cap_11">Resultado correcto</span>
-            </div>
-            <div class="gallery-slide" data-category="simulator">
-              <div class="gallery-phone">
-                <img src="assets/screenshots/es/07-simulador-vela-dificil.jpeg" alt="Vela difícil" loading="lazy">
-              </div>
-              <span class="gallery-caption" data-i18n="gallery_cap_07">Nivel difícil</span>
-            </div>
-            <div class="gallery-slide" data-category="checklist">
-              <div class="gallery-phone">
-                <img src="assets/screenshots/es/14-checklist-pre-mercado.jpeg" alt="Checklist pre-mercado" loading="lazy">
-              </div>
-              <span class="gallery-caption" data-i18n="gallery_cap_14">Checklist pre-mercado</span>
-            </div>
-            <div class="gallery-slide" data-category="checklist">
-              <div class="gallery-phone">
-                <img src="assets/screenshots/es/13-checklist-parcial.jpeg" alt="Checklist parcial" loading="lazy">
-              </div>
-              <span class="gallery-caption" data-i18n="gallery_cap_13">Checklist en progreso</span>
-            </div>
-            <div class="gallery-slide" data-category="journal">
-              <div class="gallery-phone">
-                <img src="assets/screenshots/es/16-diario-registra-operacion.jpeg" alt="Registrar operación" loading="lazy">
-              </div>
-              <span class="gallery-caption" data-i18n="gallery_cap_16">Registrar operación</span>
-            </div>
-            <div class="gallery-slide" data-category="journal">
-              <div class="gallery-phone">
-                <img src="assets/screenshots/es/17-diario-historial-operaciones.jpeg" alt="Historial" loading="lazy">
-              </div>
-              <span class="gallery-caption" data-i18n="gallery_cap_17">Historial de operaciones</span>
-            </div>
-            <div class="gallery-slide" data-category="journal">
-              <div class="gallery-phone">
-                <img src="assets/screenshots/es/18-diario-dashboard-emociones.jpeg" alt="Dashboard emociones" loading="lazy">
-              </div>
-              <span class="gallery-caption" data-i18n="gallery_cap_18">Dashboard de emociones</span>
-            </div>
-            <div class="gallery-slide" data-category="journal">
-              <div class="gallery-phone">
-                <img src="assets/screenshots/es/19-diario-rendimiento-grafico.jpeg" alt="Rendimiento gráfico" loading="lazy">
-              </div>
-              <span class="gallery-caption" data-i18n="gallery_cap_19">Rendimiento y gráficos</span>
-            </div>
-            <div class="gallery-slide" data-category="profile">
-              <div class="gallery-phone">
-                <img src="assets/screenshots/es/20-elite-recursos-biblioteca.jpeg" alt="Biblioteca Elite" loading="lazy">
-              </div>
-              <span class="gallery-caption" data-i18n="gallery_cap_20">Recursos Elite</span>
-            </div>
-            <div class="gallery-slide" data-category="chart">
-              <div class="gallery-phone">
-                <img src="assets/screenshots/es/21-grafico-ia-noticias.jpeg" alt="Noticias IA" loading="lazy">
-              </div>
-              <span class="gallery-caption" data-i18n="gallery_cap_21">Noticias del mercado</span>
-            </div>
-            <div class="gallery-slide" data-category="chart">
-              <div class="gallery-phone">
-                <img src="assets/screenshots/es/22-grafico-multiframe-upload.jpeg" alt="Upload Multi-Timeframe" loading="lazy">
-              </div>
-              <span class="gallery-caption" data-i18n="gallery_cap_22">Multi-Timeframe Upload</span>
-            </div>
-            <div class="gallery-slide" data-category="chart">
-              <div class="gallery-phone">
-                <img src="assets/screenshots/es/23-grafico-multiframe-config.jpeg" alt="Config Multi-Timeframe" loading="lazy">
-              </div>
-              <span class="gallery-caption" data-i18n="gallery_cap_23">Config Multi-Timeframe</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Navigation -->
-        <div class="gallery-nav">
-          <button class="gallery-arrow gallery-prev" aria-label="Previous"><i class="fa-solid fa-chevron-left"></i></button>
-          <div class="gallery-dots" id="gallery-dots"></div>
-          <button class="gallery-arrow gallery-next" aria-label="Next"><i class="fa-solid fa-chevron-right"></i></button>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══ APP FEATURES ═══ -->
-  <section class="section" id="app-features">
-    <div class="container">
-      <div class="section-header reveal">
-        <span class="section-tag section-tag--app"><i class="fa-solid fa-microchip"></i> <span data-i18n="appfeat_tag">LA APP — INTELIGENCIA ARTIFICIAL</span></span>
-        <h2 class="section-title" data-i18n="appfeat_title">Tu copiloto de trading con IA</h2>
-        <p class="section-desc" data-i18n="appfeat_desc">Accede desde cualquier dispositivo. Analiza tus emociones, gráficos y predicciones de mercado en tiempo real.</p>
-      </div>
-      <div class="app-showcase reveal">
-        <div class="app-showcase-features stagger-children">
-          <div class="app-feat-card">
-            <div class="app-feat-icon" style="background: rgba(var(--accent-rgb), 0.1); color: var(--accent);">
-              <i class="fa-solid fa-brain"></i>
-            </div>
-            <div>
-              <h4 class="app-feat-title" data-i18n="appfeat_1_title">Analizador de Emociones IA</h4>
-              <p class="app-feat-desc" data-i18n="appfeat_1_desc">Describe cómo te sientes y la IA te da un diagnóstico emocional completo con recomendaciones para operar.</p>
-            </div>
-          </div>
-          <div class="app-feat-card">
-            <div class="app-feat-icon" style="background: rgba(59,130,246,0.1); color: var(--blue);">
-              <i class="fa-solid fa-chart-column"></i>
-            </div>
-            <div>
-              <h4 class="app-feat-title" data-i18n="appfeat_2_title">Analizador de Gráficos IA</h4>
-              <p class="app-feat-desc" data-i18n="appfeat_2_desc">Sube una captura de tu gráfico y recibe análisis técnico con soportes, resistencias y posibles entradas.</p>
-            </div>
-          </div>
-          <div class="app-feat-card">
-            <div class="app-feat-icon" style="background: rgba(139,92,246,0.1); color: var(--violet);">
-              <i class="fa-solid fa-wand-magic-sparkles"></i>
-            </div>
-            <div>
-              <h4 class="app-feat-title" data-i18n="appfeat_3_title">Predicciones de Mercado</h4>
-              <p class="app-feat-desc" data-i18n="appfeat_3_desc">Predicciones actualizadas para los principales pares y activos, generadas por IA.</p>
-            </div>
-          </div>
-          <div class="app-feat-card">
-            <div class="app-feat-icon" style="background: rgba(16,185,129,0.1); color: var(--emerald);">
-              <i class="fa-solid fa-clipboard-check"></i>
-            </div>
-            <div>
-              <h4 class="app-feat-title" data-i18n="appfeat_4_title">Checklist & Diario de Trading</h4>
-              <p class="app-feat-desc" data-i18n="appfeat_4_desc">Rutina pre-mercado inteligente y diario emocional integrado para seguir tu evolución.</p>
-            </div>
-          </div>
-          <div class="app-feat-card">
-            <div class="app-feat-icon" style="background: rgba(245,158,11,0.1); color: var(--amber);">
-              <i class="fa-solid fa-ranking-star"></i>
-            </div>
-            <div>
-              <h4 class="app-feat-title" data-i18n="appfeat_5_title">Gamificación & Logros</h4>
-              <p class="app-feat-desc" data-i18n="appfeat_5_desc">Gana XP, desbloquea logros y mantén la motivación mientras desarrollas disciplina real.</p>
-            </div>
-          </div>
-          <div class="app-feat-card">
-            <div class="app-feat-icon" style="background: rgba(244,63,94,0.1); color: var(--rose);">
-              <i class="fa-solid fa-wind"></i>
-            </div>
-            <div>
-              <h4 class="app-feat-title" data-i18n="appfeat_6_title">Coaching & Respiración</h4>
-              <p class="app-feat-desc" data-i18n="appfeat_6_desc">Coaching personalizado con IA y técnicas de respiración guiada para resetear antes de operar.</p>
-            </div>
-          </div>
-        </div>
-        <div class="app-showcase-visual">
-          <div class="app-phone-wrapper">
-            <div class="app-phone app-phone--real">
-              <img src="assets/screenshots/es/12-grafico-ia-mercados.jpeg" alt="P'Traders App - AI Markets" class="app-phone-screenshot" loading="lazy">
-            </div>
-          </div>
-          <a href="https://app.paratrades.com/" target="_blank" class="btn btn-primary btn-lg" style="margin-top:1.5rem">
-            <i class="fa-solid fa-arrow-right"></i>
-            <span data-i18n="appfeat_cta">Probar la App Gratis</span>
-          </a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══ COURSE DIVIDER ═══ -->
-  <div class="section-divider reveal">
-    <div class="divider-line"></div>
-    <span class="divider-text" data-i18n="divider_course"><i class="fa-solid fa-graduation-cap"></i> EL CURSO</span>
-    <div class="divider-line"></div>
-  </div>
-
-  <!-- ═══ OUTCOMES ═══ -->
-  <section class="section" id="outcomes">
-    <div class="container">
-      <div class="section-header reveal">
-        <span class="section-tag section-tag--gold"><i class="fa-solid fa-bullseye"></i> <span data-i18n="outcomes_tag">RESULTADOS DEL CURSO</span></span>
-        <h2 class="section-title" data-i18n="outcomes_title">¿Qué vas a lograr con el curso?</h2>
-        <p class="section-desc" data-i18n="outcomes_desc">No es solo teoría. Es un sistema probado con herramientas prácticas que vas a usar cada día de operativa.</p>
-      </div>
-      <div class="outcomes-grid stagger-children reveal">
-        <div class="outcome-card" style="--card-accent: linear-gradient(135deg, var(--gold), var(--amber))">
-          <div class="outcome-icon" style="background: rgba(251,191,36,0.1); color: var(--gold);">
-            <i class="fa-solid fa-brain"></i>
-          </div>
-          <h3 class="outcome-title" data-i18n="outcome_1_title">Domina tus Emociones</h3>
-          <p class="outcome-desc" data-i18n="outcome_1_desc">Identifica miedo, codicia y frustración antes de que saboteen tu operativa. Herramientas de autodiagnóstico en tiempo real.</p>
-        </div>
-        <div class="outcome-card" style="--card-accent: linear-gradient(135deg, var(--amber), var(--rose))">
-          <div class="outcome-icon" style="background: rgba(245,158,11,0.1); color: var(--amber);">
-            <i class="fa-solid fa-shield-halved"></i>
-          </div>
-          <h3 class="outcome-title" data-i18n="outcome_2_title">Construye Disciplina Real</h3>
-          <p class="outcome-desc" data-i18n="outcome_2_desc">Crea rutinas pre-mercado, checklists y planes de contingencia. Un framework completo para operar con consistencia.</p>
-        </div>
-        <div class="outcome-card" style="--card-accent: linear-gradient(135deg, var(--emerald), var(--gold))">
-          <div class="outcome-icon" style="background: rgba(16,185,129,0.1); color: var(--emerald);">
-            <i class="fa-solid fa-chart-line"></i>
-          </div>
-          <h3 class="outcome-title" data-i18n="outcome_3_title">Opera con Confianza</h3>
-          <p class="outcome-desc" data-i18n="outcome_3_desc">Transforma la ansiedad en calma operativa. Aprende a confiar en tu plan y ejecutar sin dudar.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══ ABOUT ═══ -->
-  <section class="section" id="about">
-    <div class="container">
-      <div class="about-layout reveal">
-        <div class="about-left" style="order:2;text-align:center">
-          <div class="about-avatar">
-            <img src="logo-oficial.png" alt="P'Traders Instructor" class="about-avatar-img">
-          </div>
-          <span class="section-tag section-tag--gold" style="display:inline-flex"><i class="fa-solid fa-user-tie"></i> <span data-i18n="about_tag">TU INSTRUCTOR</span></span>
-          <h2 class="section-title" style="text-align:center;margin-bottom:1.2rem" data-i18n="about_title">De trader a trader</h2>
-          <p class="about-text" data-i18n="about_p1">
-            Este curso nació de <strong>años de experiencia</strong> operando mercados reales — cometiendo errores,
-            descubriendo patrones emocionales y desarrollando sistemas para manejarlos.
-          </p>
-          <p class="about-text" data-i18n="about_p2">
-            Cada herramienta, cada módulo, cada ejercicio viene de la <strong>trinchera real del trading</strong>.
-            No es teoría de libro: es el sistema que uso cada día antes de abrir una operación.
-          </p>
-        </div>
-        <div class="about-right" style="order:1">
-          <div class="about-quote-card">
-            <div class="about-quote-accent"></div>
-            <blockquote class="about-quote" data-i18n="about_quote">
-              “El 80% del trading es psicología. Este curso es el 80% que nadie te enseña.”
-            </blockquote>
-          </div>
-          <div class="about-credentials">
-            <span class="credential"><i class="fa-solid fa-circle-check"></i> <span data-i18n="cred_1">Trader Activo +5 años</span></span>
-            <span class="credential"><i class="fa-solid fa-circle-check"></i> <span data-i18n="cred_2">Mercados Forex & Futuros</span></span>
-            <span class="credential"><i class="fa-solid fa-circle-check"></i> <span data-i18n="cred_3">Comunidad +500 traders</span></span>
-            <span class="credential"><i class="fa-solid fa-circle-check"></i> <span data-i18n="cred_4">Enfoque Psicología Aplicada</span></span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══ ROADMAP ═══ -->
-  <section class="section" id="roadmap">
-    <div class="container">
-      <div class="section-header reveal">
-        <span class="section-tag section-tag--gold"><i class="fa-solid fa-route"></i> <span data-i18n="roadmap_tag">PROGRAMA</span></span>
-        <h2 class="section-title" data-i18n="roadmap_title">Tu camino de transformación</h2>
-        <p class="section-desc" data-i18n="roadmap_desc">6 módulos diseñados como una ruta progresiva. Cada paso construye sobre el anterior.</p>
-      </div>
-      <div class="roadmap-timeline stagger-children reveal">
-        <div class="roadmap-item">
-          <div class="roadmap-marker">00</div>
-          <div class="roadmap-body">
-            <h3 class="roadmap-title" data-i18n="mod0_title">Introducción</h3>
-            <p class="roadmap-desc" data-i18n="mod0_desc">Bienvenida al curso. Tu punto de partida y cómo aprovechar al máximo cada herramienta.</p>
-          </div>
-        </div>
-        <div class="roadmap-item">
-          <div class="roadmap-marker">01</div>
-          <div class="roadmap-body">
-            <h3 class="roadmap-title" data-i18n="mod1_title">Despierta: El Espejo del Trader</h3>
-            <p class="roadmap-desc" data-i18n="mod1_desc">Autodiagnóstico profundo. Identifica tus miedos, creencias limitantes y el estado real de tu psicología operativa.</p>
-          </div>
-        </div>
-        <div class="roadmap-item">
-          <div class="roadmap-marker">02</div>
-          <div class="roadmap-body">
-            <h3 class="roadmap-title" data-i18n="mod2_title">Saboteadores Internos</h3>
-            <p class="roadmap-desc" data-i18n="mod2_desc">Descubre los patrones inconscientes que destruyen tus operaciones: venganza, parálisis, euforia descontrolada.</p>
-          </div>
-        </div>
-        <div class="roadmap-item">
-          <div class="roadmap-marker">03</div>
-          <div class="roadmap-body">
-            <h3 class="roadmap-title" data-i18n="mod3_title">Mentalidad de Acero</h3>
-            <p class="roadmap-desc" data-i18n="mod3_desc">Construye resiliencia emocional. Técnicas de respiración, anclas mentales y rutinas de alto rendimiento.</p>
-          </div>
-        </div>
-        <div class="roadmap-item">
-          <div class="roadmap-marker">04</div>
-          <div class="roadmap-body">
-            <h3 class="roadmap-title" data-i18n="mod4_title">Tu Plan de Acción</h3>
-            <p class="roadmap-desc" data-i18n="mod4_desc">Framework completo: checklist pre-mercado, plan de contingencia y sistema de gestión emocional diario.</p>
-          </div>
-        </div>
-        <div class="roadmap-item">
-          <div class="roadmap-marker">05</div>
-          <div class="roadmap-body">
-            <h3 class="roadmap-title" data-i18n="mod5_title">La Demo: Tu Gimnasio Mental</h3>
-            <p class="roadmap-desc" data-i18n="mod5_desc">Aprende a usar la cuenta demo como herramienta real de entrenamiento. Rutina diaria, manejo del FOMO y disciplina antes de operar con dinero real.</p>
-          </div>
-        </div>
-        <div class="roadmap-item">
-          <div class="roadmap-marker">06</div>
-          <div class="roadmap-body">
-            <h3 class="roadmap-title" data-i18n="mod6_title">Cierre y Compromiso</h3>
-            <p class="roadmap-desc" data-i18n="mod6_desc">Consolida todo lo aprendido. Firma tu contrato personal y únete a la comunidad de traders transformados.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══ TOOLS ═══ -->
-  <section class="section" id="tools">
-    <div class="container">
-      <div class="section-header reveal">
-        <span class="section-tag section-tag--gold"><i class="fa-solid fa-toolbox"></i> <span data-i18n="tools_tag">HERRAMIENTAS DEL CURSO</span></span>
-        <h2 class="section-title" data-i18n="tools_title">11 herramientas interactivas incluidas</h2>
-        <p class="section-desc" data-i18n="tools_desc">No son PDFs aburridos. Son herramientas web interactivas que usarás antes, durante y después de cada sesión de trading.</p>
-      </div>
-      <div class="tools-grid stagger-children reveal" id="tools-grid">
-        <!-- Tool 1 -->
-        <div class="tool-card locked" data-tool="test-mental">
-          <div class="tool-icon-box" style="background: rgba(var(--accent-rgb), 0.1); color: var(--accent);">
-            <i class="fa-solid fa-brain"></i>
-          </div>
-          <div class="tool-content">
-            <div class="tool-module" data-i18n="tool_mod1">MÓDULO 1</div>
-            <div class="tool-name" data-i18n="tool_1_name">Test de Fortaleza Mental</div>
-            <div class="tool-desc" data-i18n="tool_1_desc">Autodiagnóstico de 5 dimensiones clave de tu psicología operativa.</div>
-          </div>
-          <div class="tool-lock-overlay">
-            <div class="lock-icon"><i class="fa-solid fa-lock"></i></div>
-            <div class="lock-text" data-i18n="tool_locked">Requiere acceso</div>
-          </div>
-        </div>
-        <!-- Tool 2 -->
-        <div class="tool-card locked" data-tool="inventario-miedos">
-          <div class="tool-icon-box" style="background: rgba(244,63,94,0.1); color: var(--rose);">
-            <i class="fa-solid fa-ghost"></i>
-          </div>
-          <div class="tool-content">
-            <div class="tool-module" data-i18n="tool_mod1">MÓDULO 1</div>
-            <div class="tool-name" data-i18n="tool_2_name">Inventario de Miedos</div>
-            <div class="tool-desc" data-i18n="tool_2_desc">Identifica los miedos específicos que sabotean tu operativa.</div>
-          </div>
-          <div class="tool-lock-overlay">
-            <div class="lock-icon"><i class="fa-solid fa-lock"></i></div>
-            <div class="lock-text" data-i18n="tool_locked">Requiere acceso</div>
-          </div>
-        </div>
-        <!-- Tool 3 -->
-        <div class="tool-card locked" data-tool="detector-saboteadores">
-          <div class="tool-icon-box" style="background: rgba(245,158,11,0.1); color: var(--amber);">
-            <i class="fa-solid fa-magnifying-glass"></i>
-          </div>
-          <div class="tool-content">
-            <div class="tool-module" data-i18n="tool_mod2">MÓDULO 2</div>
-            <div class="tool-name" data-i18n="tool_3_name">Detector de Saboteadores</div>
-            <div class="tool-desc" data-i18n="tool_3_desc">Descubre qué patrones inconscientes están destruyendo tus resultados.</div>
-          </div>
-          <div class="tool-lock-overlay">
-            <div class="lock-icon"><i class="fa-solid fa-lock"></i></div>
-            <div class="lock-text" data-i18n="tool_locked">Requiere acceso</div>
-          </div>
-        </div>
-        <!-- Tool 4 -->
-        <div class="tool-card locked" data-tool="diario-emocional">
-          <div class="tool-icon-box" style="background: rgba(99,102,241,0.1); color: var(--indigo);">
-            <i class="fa-solid fa-book-open"></i>
-          </div>
-          <div class="tool-content">
-            <div class="tool-module" data-i18n="tool_mod2">MÓDULO 2</div>
-            <div class="tool-name" data-i18n="tool_4_name">Diario Emocional</div>
-            <div class="tool-desc" data-i18n="tool_4_desc">Registro diario de emociones, disparadores y patrones de comportamiento.</div>
-          </div>
-          <div class="tool-lock-overlay">
-            <div class="lock-icon"><i class="fa-solid fa-lock"></i></div>
-            <div class="lock-text" data-i18n="tool_locked">Requiere acceso</div>
-          </div>
-        </div>
-        <!-- Tool 5 -->
-        <div class="tool-card locked" data-tool="respiracion-box">
-          <div class="tool-icon-box" style="background: rgba(16,185,129,0.1); color: var(--emerald);">
-            <i class="fa-solid fa-wind"></i>
-          </div>
-          <div class="tool-content">
-            <div class="tool-module" data-i18n="tool_mod3">MÓDULO 3</div>
-            <div class="tool-name" data-i18n="tool_5_name">Respiración Box Breathing</div>
-            <div class="tool-desc" data-i18n="tool_5_desc">Técnica guiada de 4 tiempos para resetear tu sistema nervioso antes de operar.</div>
-          </div>
-          <div class="tool-lock-overlay">
-            <div class="lock-icon"><i class="fa-solid fa-lock"></i></div>
-            <div class="lock-text" data-i18n="tool_locked">Requiere acceso</div>
-          </div>
-        </div>
-        <!-- Tool 6 -->
-        <div class="tool-card locked" data-tool="ancla-mental">
-          <div class="tool-icon-box" style="background: rgba(139,92,246,0.1); color: var(--violet);">
-            <i class="fa-solid fa-anchor"></i>
-          </div>
-          <div class="tool-content">
-            <div class="tool-module" data-i18n="tool_mod3">MÓDULO 3</div>
-            <div class="tool-name" data-i18n="tool_6_name">Generador de Ancla Mental</div>
-            <div class="tool-desc" data-i18n="tool_6_desc">Crea tu ancla personal para acceder a estados de alto rendimiento en segundos.</div>
-          </div>
-          <div class="tool-lock-overlay">
-            <div class="lock-icon"><i class="fa-solid fa-lock"></i></div>
-            <div class="lock-text" data-i18n="tool_locked">Requiere acceso</div>
-          </div>
-        </div>
-        <!-- Tool 7 -->
-        <div class="tool-card locked" data-tool="checklist-premercado">
-          <div class="tool-icon-box" style="background: rgba(var(--accent-rgb), 0.1); color: var(--accent);">
-            <i class="fa-solid fa-clipboard-check"></i>
-          </div>
-          <div class="tool-content">
-            <div class="tool-module" data-i18n="tool_mod4">MÓDULO 4</div>
-            <div class="tool-name" data-i18n="tool_7_name">Checklist Pre-Mercado</div>
-            <div class="tool-desc" data-i18n="tool_7_desc">Revisa tu estado psicológico antes de cada sesión con esta lista profesional.</div>
-          </div>
-          <div class="tool-lock-overlay">
-            <div class="lock-icon"><i class="fa-solid fa-lock"></i></div>
-            <div class="lock-text" data-i18n="tool_locked">Requiere acceso</div>
-          </div>
-        </div>
-        <!-- Tool 8 -->
-        <div class="tool-card locked" data-tool="plan-contingencia">
-          <div class="tool-icon-box" style="background: rgba(59,130,246,0.1); color: var(--blue);">
-            <i class="fa-solid fa-shield"></i>
-          </div>
-          <div class="tool-content">
-            <div class="tool-module" data-i18n="tool_mod4">MÓDULO 4</div>
-            <div class="tool-name" data-i18n="tool_8_name">Plan de Contingencia</div>
-            <div class="tool-desc" data-i18n="tool_8_desc">Protocolos de acción para escenarios de crisis emocional durante sesiones.</div>
-          </div>
-          <div class="tool-lock-overlay">
-            <div class="lock-icon"><i class="fa-solid fa-lock"></i></div>
-            <div class="lock-text" data-i18n="tool_locked">Requiere acceso</div>
-          </div>
-        </div>
-        <!-- Tool 9 -->
-        <div class="tool-card locked" data-tool="simulador-escenarios">
-          <div class="tool-icon-box" style="background: rgba(245,158,11,0.1); color: var(--amber);">
-            <i class="fa-solid fa-dice"></i>
-          </div>
-          <div class="tool-content">
-            <div class="tool-module" data-i18n="tool_mod5">MÓDULO 5</div>
-            <div class="tool-name" data-i18n="tool_9_name">Simulador de Escenarios</div>
-            <div class="tool-desc" data-i18n="tool_9_desc">Practica toma de decisiones bajo presión en escenarios controlados.</div>
-          </div>
-          <div class="tool-lock-overlay">
-            <div class="lock-icon"><i class="fa-solid fa-lock"></i></div>
-            <div class="lock-text" data-i18n="tool_locked">Requiere acceso</div>
-          </div>
-        </div>
-        <!-- Tool 10 -->
-        <div class="tool-card locked" data-tool="tracker-progreso">
-          <div class="tool-icon-box" style="background: rgba(16,185,129,0.1); color: var(--emerald);">
-            <i class="fa-solid fa-chart-pie"></i>
-          </div>
-          <div class="tool-content">
-            <div class="tool-module" data-i18n="tool_mod5">MÓDULO 5</div>
-            <div class="tool-name" data-i18n="tool_10_name">Tracker de Progreso</div>
-            <div class="tool-desc" data-i18n="tool_10_desc">Visualiza tu evolución con métricas de disciplina, control emocional y consistencia.</div>
-          </div>
-          <div class="tool-lock-overlay">
-            <div class="lock-icon"><i class="fa-solid fa-lock"></i></div>
-            <div class="lock-text" data-i18n="tool_locked">Requiere acceso</div>
-          </div>
-        </div>
-        <!-- Tool 11 -->
-        <div class="tool-card locked" data-tool="contrato-compromiso">
-          <div class="tool-icon-box" style="background: rgba(251,191,36,0.1); color: var(--gold);">
-            <i class="fa-solid fa-file-signature"></i>
-          </div>
-          <div class="tool-content">
-            <div class="tool-module" data-i18n="tool_mod6">MÓDULO 6</div>
-            <div class="tool-name" data-i18n="tool_11_name">Contrato de Compromiso</div>
-            <div class="tool-desc" data-i18n="tool_11_desc">Formaliza tu compromiso contigo mismo. Tu manifiesto personal de trader disciplinado.</div>
-          </div>
-          <div class="tool-lock-overlay">
-            <div class="lock-icon"><i class="fa-solid fa-lock"></i></div>
-            <div class="lock-text" data-i18n="tool_locked">Requiere acceso</div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══ APP DOWNLOAD ═══ -->
-  <section class="section" id="app">
-    <div class="container">
-      <div class="app-promo reveal">
-        <div class="app-promo-content">
-          <span class="section-tag section-tag--app"><i class="fa-solid fa-mobile-screen-button"></i> <span data-i18n="app_tag">DESCARGA LA APP</span></span>
-          <h2 class="section-title" data-i18n="app_title">Todas tus herramientas en el bolsillo</h2>
-          <p class="app-desc" data-i18n="app_desc">Analizador de emociones con IA, analizador de gráficos, checklist pre-mercado, diario emocional y mucho más — todo en una sola plataforma. Regístrate gratis y empieza a operar con disciplina.</p>
-          <div class="app-features">
-            <div class="app-feature"><i class="fa-solid fa-brain"></i> <span data-i18n="app_feat_1">Analizador de Emociones IA</span></div>
-            <div class="app-feature"><i class="fa-solid fa-chart-line"></i> <span data-i18n="app_feat_2">Analizador de Gráficos IA</span></div>
-            <div class="app-feature"><i class="fa-solid fa-toolbox"></i> <span data-i18n="app_feat_3">Herramientas Integradas</span></div>
-            <div class="app-feature"><i class="fa-solid fa-bell"></i> <span data-i18n="app_feat_4">Predicciones de Mercado</span></div>
-          </div>
-          <div class="app-buttons">
-            <a href="https://app.paratrades.com/" target="_blank" class="btn btn-primary btn-lg">
-              <i class="fa-solid fa-arrow-right"></i>
-              <span data-i18n="app_open">Abrir la App</span>
-            </a>
-          </div>
-          <div class="app-stores-row">
-            <span class="app-store-btn app-store-btn--soon" id="btn-appstore" role="button" aria-disabled="true">
-              <i class="fa-brands fa-apple"></i>
-              <div>
-                <span class="app-store-small" data-i18n="app_available">Próximamente en</span>
-                <span class="app-store-name">App Store</span>
-              </div>
-            </span>
-            <span class="app-store-btn app-store-btn--soon" id="btn-playstore" role="button" aria-disabled="true">
-              <i class="fa-brands fa-google-play"></i>
-              <div>
-                <span class="app-store-small" data-i18n="app_available">Próximamente en</span>
-                <span class="app-store-name">Google Play</span>
-              </div>
-            </span>
-          </div>
-        </div>
-        <div class="app-promo-visual">
-          <div class="app-phone-wrapper">
-            <div class="app-phone app-phone--real">
-              <img src="assets/screenshots/es/18-diario-dashboard-emociones.jpeg" alt="P'Traders App - Emotions Dashboard" class="app-phone-screenshot" loading="lazy">
-            </div>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ═══ FAQ ═══ -->
-  <section class="section" id="faq">
-    <div class="container">
-      <div class="section-header reveal">
-        <span class="section-tag"><i class="fa-solid fa-circle-question"></i> <span data-i18n="faq_tag">FAQ</span></span>
-        <h2 class="section-title" data-i18n="faq_title">Preguntas Frecuentes</h2>
-      </div>
-      <div class="faq-list reveal">
-        <div class="faq-item">
-          <button class="faq-question" aria-expanded="false" aria-controls="faq-a1">
-            <span data-i18n="faq_q1">¿Necesito experiencia previa en trading?</span>
-            <i class="fa-solid fa-chevron-down faq-chevron"></i>
-          </button>
-          <div class="faq-answer" id="faq-a1"><div class="faq-answer-inner" data-i18n="faq_a1">No. El curso está diseñado tanto para principiantes como para traders con experiencia. Si operas o planeas operar, este curso te dará las bases psicológicas que necesitas desde el primer día.</div></div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-question" aria-expanded="false" aria-controls="faq-a2">
-            <span data-i18n="faq_q2">¿Qué incluye exactamente el curso?</span>
-            <i class="fa-solid fa-chevron-down faq-chevron"></i>
-          </button>
-          <div class="faq-answer" id="faq-a2"><div class="faq-answer-inner" data-i18n="faq_a2">6 módulos en video, 11 herramientas interactivas web exclusivas, acceso a la comunidad de traders, material descargable y actualizaciones futuras incluidas.</div></div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-question" aria-expanded="false" aria-controls="faq-a3">
-            <span data-i18n="faq_q3">¿Las herramientas son descargables o están online?</span>
-            <i class="fa-solid fa-chevron-down faq-chevron"></i>
-          </button>
-          <div class="faq-answer" id="faq-a3"><div class="faq-answer-inner" data-i18n="faq_a3">Son aplicaciones web interactivas que funcionan desde tu navegador en cualquier dispositivo. Accedes con tu código personal y puedes usarlas en tu computadora, tablet o celular. Algunas permiten descargar resultados en formato texto.</div></div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-question" aria-expanded="false" aria-controls="faq-a4">
-            <span data-i18n="faq_q4">¿Cuánto tiempo tengo acceso al curso?</span>
-            <i class="fa-solid fa-chevron-down faq-chevron"></i>
-          </button>
-          <div class="faq-answer" id="faq-a4"><div class="faq-answer-inner" data-i18n="faq_a4">Acceso de por vida. Una vez inscrito, puedes revisar el material y usar las herramientas cuando quieras, sin límite de tiempo. Además, recibirás todas las actualizaciones futuras sin costo adicional.</div></div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-question" aria-expanded="false" aria-controls="faq-a5">
-            <span data-i18n="faq_q5">¿El curso enseña estrategias de trading técnico?</span>
-            <i class="fa-solid fa-chevron-down faq-chevron"></i>
-          </button>
-          <div class="faq-answer" id="faq-a5"><div class="faq-answer-inner" data-i18n="faq_a5">No directamente. Este curso se enfoca 100% en la psicología del trading — el aspecto que representa el 80% de tu éxito. Es el complemento perfecto para cualquier estrategia técnica que ya uses o estés aprendiendo.</div></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══ TESTIMONIALS ═══ -->
-  <section class="section" id="testimonials">
-    <div class="container">
-      <div class="section-header reveal">
-        <span class="section-tag"><i class="fa-solid fa-star"></i> <span data-i18n="test_tag">TESTIMONIOS</span></span>
-        <h2 class="section-title" data-i18n="test_title">Lo que dicen nuestros traders</h2>
-      </div>
-      <div class="testimonial-grid stagger-children reveal">
-        <div class="testimonial-card">
-          <div class="testimonial-stars">★★★★★</div>
-          <p class="testimonial-quote" data-i18n="test_1_quote">"Después del módulo de saboteadores internos, descubrí que mis pérdidas no eran por estrategia — eran por venganza inconsciente. Cambió mi perspectiva completamente."</p>
-          <div class="testimonial-author">
-            <div class="testimonial-avatar">CM</div>
-            <div>
-              <div class="testimonial-name" data-i18n="test_1_name">Carlos M.</div>
-              <div class="testimonial-role" data-i18n="test_1_role">Trader Forex — 2 años de experiencia</div>
-            </div>
-          </div>
-        </div>
-        <div class="testimonial-card">
-          <div class="testimonial-stars">★★★★★</div>
-          <p class="testimonial-quote" data-i18n="test_2_quote">"Las herramientas interactivas valen cada centavo. El checklist pre-mercado ahora es parte de mi rutina de todas las mañanas. Operé 3 semanas sin romper mi plan."</p>
-          <div class="testimonial-author">
-            <div class="testimonial-avatar">AR</div>
-            <div>
-              <div class="testimonial-name" data-i18n="test_2_name">Ana R.</div>
-              <div class="testimonial-role" data-i18n="test_2_role">Trader de Futuros — principiante</div>
-            </div>
-          </div>
-        </div>
-        <div class="testimonial-card">
-          <div class="testimonial-stars">★★★★★</div>
-          <p class="testimonial-quote" data-i18n="test_3_quote">"Llevo 4 años en esto y nunca había visto un curso enfocado solo en la mente. El simulador de escenarios y el diario emocional son oro puro para cualquier trader serio."</p>
-          <div class="testimonial-author">
-            <div class="testimonial-avatar">LP</div>
-            <div>
-              <div class="testimonial-name" data-i18n="test_3_name">Luis P.</div>
-              <div class="testimonial-role" data-i18n="test_3_role">Day Trader — 4 años de experiencia</div>
-            </div>
-          </div>
-        </div>
-        <div class="testimonial-card">
-          <div class="testimonial-stars">★★★★★</div>
-          <p class="testimonial-quote" data-i18n="test_4_quote">"La técnica de box breathing me salvó de cerrar una operación ganadora por miedo. Solo eso ya pagó el curso. Lo recomiendo a cualquier trader, novato o experimentado."</p>
-          <div class="testimonial-author">
-            <div class="testimonial-avatar">MV</div>
-            <div>
-              <div class="testimonial-name" data-i18n="test_4_name">María V.</div>
-              <div class="testimonial-role" data-i18n="test_4_role">Swing Trader — Criptomonedas</div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══ BROKERS ═══ -->
-  <section class="section" id="brokers">
-    <div class="container">
-      <div class="section-header reveal">
-        <span class="section-tag"><i class="fa-solid fa-building-columns"></i> <span data-i18n="broker_tag">BROKERS</span></span>
-        <h2 class="section-title" data-i18n="broker_title">¿No tienes broker aún?</h2>
-        <p class="section-desc" data-i18n="broker_desc">Recomendaciones según tu región. Usa nuestros enlaces para comenzar.</p>
-      </div>
-      <div class="broker-grid stagger-children reveal">
-        <div class="broker-card">
-          <div class="broker-region">🇺🇸</div>
-          <h3 class="broker-title" data-i18n="broker_us_title">USA</h3>
-          <div class="broker-links">
-            <a href="https://www.forex.com" target="_blank" rel="noopener" class="broker-link-btn">Forex.com <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-          </div>
-        </div>
-        <div class="broker-card">
-          <div class="broker-region">🇪🇺</div>
-          <h3 class="broker-title" data-i18n="broker_eu_title">Europa</h3>
-          <div class="broker-links">
-            <a href="https://www.forex.com" target="_blank" rel="noopener" class="broker-link-btn">Forex.com <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-            <a href="https://www.icmarkets.com" target="_blank" rel="noopener" class="broker-link-btn">IC Markets <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-            <a href="https://trk.pepperstonepartners.com/aff_c?offer_id=367&amp;aff_id=40972" target="_blank" rel="noopener" class="broker-link-btn">Pepperstone <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-          </div>
-        </div>
-        <div class="broker-card">
-          <div class="broker-region">🌎</div>
-          <h3 class="broker-title" data-i18n="broker_latam_title">Latinoamérica</h3>
-          <div class="broker-links">
-            <a href="https://www.forex.com" target="_blank" rel="noopener" class="broker-link-btn">Forex.com <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-            <a href="https://track.deriv.com/_r32OVaC5CHpZl7VyVw174GNd7ZgqdRLk/1/" target="_blank" rel="noopener" class="broker-link-btn">Deriv <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-            <a href="https://www.icmarkets.com" target="_blank" rel="noopener" class="broker-link-btn">IC Markets <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-            <a href="https://one.exness.link/a/c_79fzikcmyp" target="_blank" rel="noopener" class="broker-link-btn">Exness <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══ WARNING ═══ -->
-  <section class="section" id="warning">
-    <div class="container reveal">
-      <div class="warning-box">
-        <div class="warning-icon"><i class="fa-solid fa-triangle-exclamation"></i></div>
-        <div>
-          <h3 class="warning-title" data-i18n="warn_title">Advertencia de Riesgo</h3>
-          <p class="warning-desc" data-i18n="warn_desc">El trading de instrumentos financieros conlleva un alto nivel de riesgo y puede no ser adecuado para todos los inversores. Este curso es educativo y se centra en el aspecto psicológico del trading. Los rendimientos pasados no son indicativos de resultados futuros. Opera siempre con capital que puedas permitirte perder.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══ TRUST BADGES ═══ -->
-  <section class="trust-bar reveal">
-    <div class="trust-grid">
-      <div class="trust-item">
-        <i class="fa-solid fa-shield-halved"></i>
-        <span data-i18n="trust_secure">Pago 100% Seguro</span>
-      </div>
-      <div class="trust-item">
-        <i class="fa-solid fa-bolt"></i>
-        <span data-i18n="trust_instant">Acceso Inmediato</span>
-      </div>
-      <div class="trust-item">
-        <i class="fa-solid fa-rotate-left"></i>
-        <span data-i18n="trust_guarantee">7 Días de Garantía</span>
-      </div>
-      <div class="trust-item">
-        <i class="fa-solid fa-infinity"></i>
-        <span data-i18n="trust_lifetime">Acceso de por Vida</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══ CTA FINAL ═══ -->
-  <section class="cta-final" id="cta-final">
-    <div class="container reveal">
-      <h2 class="cta-title" data-i18n="cta_title">¿Listo para <span class="highlight">transformar</span> tu trading?</h2>
-      <p class="cta-desc" data-i18n="cta_desc">Más de 500 traders ya están operando con disciplina, control emocional y confianza.</p>
-      <div class="cta-dual-actions">
-        <a href="https://app.paratrades.com/" target="_blank" class="btn btn-primary btn-lg btn-pulse">
-          <i class="fa-solid fa-bolt"></i>
-          <span data-i18n="cta_btn_app">Abrir la App Gratis</span>
-        </a>
-        <a href="https://go.hotmart.com/K101236595F?dp=1" target="_blank" class="btn btn-gold btn-lg">
-          <i class="fa-solid fa-graduation-cap"></i>
-          <span data-i18n="cta_btn_course">Inscribirme al Curso</span>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  </main>
-
-  <!-- ═══ FOOTER ═══ -->
-  <footer class="footer">
-    <div class="footer-inner">
-      <img src="logo.svg" alt="P'Traders" class="footer-logo" />
-      <div class="footer-links">
-        <a href="https://app.paratrades.com/" target="_blank" data-i18n="footer_app">Abrir la App</a>
-        <a href="https://go.hotmart.com/K101236595F?dp=1" target="_blank" data-i18n="footer_course">El Curso</a>
-        <a href="privacy.html" data-i18n="footer_privacy">Privacidad</a>
-        <a href="terms.html" data-i18n="footer_terms">Términos</a>
-        <a href="mailto:contacto@paratrades.com" data-i18n="footer_contact">Contacto</a>
-      </div>
-      <div class="footer-social">
-        <a href="https://www.facebook.com/paraltraders" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
-        <a href="https://www.instagram.com/para_traders__" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-        <a href="https://www.tiktok.com/@para_traders" target="_blank" rel="noopener" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
-        <a href="https://t.me/erostrading" target="_blank" rel="noopener" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
-      </div>
-      <p class="footer-legal" data-i18n="footer_legal">
-        © 2026 P'Traders. Todos los derechos reservados. Este sitio no es asesoría financiera. Trading implica riesgo de pérdida. Opera de forma responsable.
-      </p>
-    </div>
-  </footer>
-
-  <!-- ═══ MODAL ═══ -->
-  <div class="modal-overlay" id="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-title-text">
-    <div class="modal">
-      <div class="modal-icon"><i class="fa-solid fa-key text-accent"></i></div>
-      <h3 class="modal-title" id="modal-title-text" data-i18n="modal_title">Acceso Exclusivo</h3>
-      <p class="modal-desc" data-i18n="modal_desc">Ingresa el código que recibiste al inscribirte para desbloquear las herramientas interactivas.</p>
-      <input type="text" class="modal-input" id="modal-input" maxlength="20" data-i18n-placeholder="modal_placeholder" placeholder="Ingresa tu código" />
-      <div class="modal-error" id="modal-error"></div>
-      <div class="modal-actions">
-        <button class="btn btn-secondary" id="modal-cancel" data-i18n="modal_cancel">Cancelar</button>
-        <button class="btn btn-primary" id="modal-submit"><i class="fa-solid fa-unlock"></i> <span data-i18n="modal_submit">Desbloquear</span></button>
-      </div>
-    </div>
-  </div>
-
-  <!-- ═══ FLOATING APP TOAST ═══ -->
-  <div class="app-toast" id="app-toast">
-    <button class="app-toast-close" id="app-toast-close" aria-label="Cerrar"><i class="fa-solid fa-xmark"></i></button>
-    <div class="app-toast-icon">
-      <i class="fa-solid fa-bolt"></i>
-    </div>
-    <div class="app-toast-body">
-      <span class="app-toast-badge" data-i18n="toast_badge">DISPONIBLE AHORA</span>
-      <p class="app-toast-title" data-i18n="toast_title">Prueba la App con IA</p>
-      <p class="app-toast-sub" data-i18n="toast_sub">Analizador de emociones y gráficos gratis</p>
-      <div class="app-toast-buttons">
-        <a href="https://app.paratrades.com/" target="_blank" class="app-toast-btn">
-          <i class="fa-solid fa-arrow-right"></i> <span data-i18n="toast_open">Abrir App</span>
-        </a>
-      </div>
-    </div>
-  </div>
-
-  <!-- ═══ BOTTOM NAV (Mobile) ═══ -->
-  <nav class="bottom-nav" id="bottom-nav">
-    <div class="bottom-nav-glow"></div>
-    <a href="#hero" class="bottom-nav-item active" data-section="hero">
-      <i class="fa-solid fa-house"></i>
-      <span data-i18n="bnav_home">Inicio</span>
-    </a>
-    <a href="#products" class="bottom-nav-item" data-section="products">
-      <i class="fa-solid fa-gem"></i>
-      <span data-i18n="bnav_products">Productos</span>
-    </a>
-    <a href="https://app.paratrades.com/" target="_blank" class="bottom-nav-item bottom-nav-item--cta">
-      <div class="bottom-nav-cta-ring">
-        <i class="fa-solid fa-bolt"></i>
-      </div>
-      <span data-i18n="bnav_app">App</span>
-    </a>
-    <a href="#roadmap" class="bottom-nav-item" data-section="roadmap">
-      <i class="fa-solid fa-graduation-cap"></i>
-      <span data-i18n="bnav_course">Curso</span>
-    </a>
-    <a href="#faq" class="bottom-nav-item" data-section="faq">
-      <i class="fa-solid fa-circle-question"></i>
-      <span data-i18n="bnav_faq">FAQ</span>
-    </a>
+<header class="cabeza">
+  <a class="marca" href="./" aria-label="P'Traders, inicio"><img src="img/leon.webp" width="130" height="120" alt=""><span>P'Traders</span></a>
+  <div class="saltos"><a class="solo-ancho" href="#tools" data-i="nav1">Herramientas</a><a class="solo-ancho amplio" href="#modulos" data-i="nav3">Módulos</a><a class="solo-ancho amplio" href="#preguntas" data-i="nav4">Preguntas</a></div>
+  <nav aria-label="Principal">
+    <a class="compra" href="https://go.hotmart.com/K101236595F"><span class="largo" data-i="cta">Ver el curso, $97</span><span class="corto" data-i="ctac">Curso, $97</span></a>
+    <button type="button" data-abrir-codigo data-nombre="nav2" aria-label="Ya tengo mi código"><span class="largo" data-i="nav2">Ya tengo mi código</span><span class="corto" data-i="nav2c">Mi código</span></button>
+    <span class="idiomas"><button type="button" class="lang-btn" data-lang="es" aria-label="Español">ES</button><button type="button" class="lang-btn" data-lang="en" aria-label="English">EN</button></span>
   </nav>
+</header>
 
-  <!-- Cursor Glow -->
-  <div class="cursor-glow" id="cursor-glow"></div>
+<main id="contenido">
+<!-- cada escena se queda quieta mientras la página baja; el desplazamiento mueve el objeto -->
+<section class="escena portada" data-escena="portada">
+  <div class="cuadro">
+    <canvas aria-hidden="true"></canvas>
+    <div class="dicho">
+      <h1><span data-i="h1a">PIERDES.</span> <span class="oro" data-i="h1b">DOBLAS.</span></h1>
+      <p data-i="sub">Curso de psicotrading en video para traders que rompen su plan después de una pérdida. Con 11&nbsp;herramientas web.</p>
+      <a class="placa" href="https://go.hotmart.com/K101236595F" data-i="cta">Ver el curso, $97</a>
+      <p class="nota" data-i="nota">Pagas en Hotmart. 7&nbsp;días&nbsp;de&nbsp;garantía.</p>
+    </div>
+    <img class="fija" src="img/seq/portada-ancha-47.webp" width="1600" height="1200" alt="Una vela roja parte en dos una placa dorada con la palabra plan" data-alt="alt1">
+    <p class="remate" data-i="h1c">Y ROMPES TU PLAN.</p>
+  </div>
+</section>
 
-  <!-- Scripts -->
-  <script src="js/auth.js?v=5.0"></script>
-  <script src="js/i18n.js?v=5.0"></script>
-  <script src="js/main.js?v=5.0"></script>
+<section class="cuentas" aria-labelledby="t2">
+  <h2 id="t2"><span data-i="c1">DOBLAS: −$310.</span> <span data-i="c2">NO DOBLAS: −$50.</span></h2>
+  <div class="tablero">
+    <div class="habla">
+      <p id="relato" aria-live="polite" data-i="c3">Cuenta de $1,000, cinco pérdidas seguidas y un riesgo de $10. Si doblas cada vez, terminas en $690. Si respetas los $10, terminas en $950.</p>
+      <div class="mandos">
+        <button type="button" class="placa crema" id="jugar" data-i="jugar">¿Doblarías? Pruébalo</button>
+        <button type="button" class="placa" id="seguir" hidden>Seguir con $10</button>
+        <button type="button" class="placa roja" id="doblar" hidden>Doblar a $20</button>
+      </div>
+      <p class="nota" data-i="ej">Ejemplo educativo, sin comisiones.</p>
+    </div>
+    <div class="grafico">
+      <dl class="saldos">
+        <div class="tuyo"><dt id="quien" data-i="s1">Doblando</dt><dd id="saldo-tuyo">$690</dd></div>
+        <div class="plan"><dt data-i="s2">Con tu plan</dt><dd id="saldo-plan">$950</dd></div>
+      </dl>
+      <div class="velas" id="velas" role="img" aria-label="Doblando, cada pérdida es más grande que la anterior: 10, 20, 40, 80 y 160 dólares. Con el plan, las cinco son de 10 dólares." ><div class="dia"><i class="t" style="top:0%;height:3.125%"></i><i class="p" style="top:0%;height:3.125%"></i><b>−$10</b></div><div class="dia"><i class="t" style="top:3.125%;height:6.25%"></i><i class="p" style="top:3.125%;height:3.125%"></i><b>−$20</b></div><div class="dia"><i class="t" style="top:9.375%;height:12.5%"></i><i class="p" style="top:6.25%;height:3.125%"></i><b>−$40</b></div><div class="dia"><i class="t" style="top:21.875%;height:25%"></i><i class="p" style="top:9.375%;height:3.125%"></i><b>−$80</b></div><div class="dia"><i class="t" style="top:46.875%;height:50%"></i><i class="p" style="top:12.5%;height:3.125%"></i><b>−$160</b></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="herramientas" id="tools" aria-labelledby="t3">
+  <div class="intro">
+    <h2 id="t3"><span data-i="t1">11 HERRAMIENTAS.</span> <span data-i="t2">TRES MOMENTOS.</span></h2>
+    <p data-i="t3">Vienen con el curso y se abren en el navegador con tu código de acceso.</p>
+  </div>
+
+  <div class="momento">
+    <div class="objeto"><img src="img/antes.webp" width="1400" height="1400" loading="lazy" alt="Tablilla con tres preguntas de la lista previa al mercado" data-alt="alt2"></div>
+    <div class="lista"><h3 data-i="m1">Antes de operar</h3>
+      <ul>
+        <li><button type="button" data-tool="checklist-premercado"><b data-i="n7">Checklist Pre-Mercado</b><span data-i="d7">Doce preguntas antes de abrir tu plataforma.</span><em data-i="abrir">Abrir</em></button></li>
+        <li><button type="button" data-tool="test-mental"><b data-i="n1">Test Mental de Arranque</b><span data-i="d1">Cinco preguntas sobre cómo reaccionas cuando pierdes.</span><em data-i="abrir">Abrir</em></button></li>
+        <li><button type="button" data-tool="simulador-escenarios"><b data-i="n9">Simulador de Escenarios</b><span data-i="d9">Diez situaciones. En modo Presión, 30 segundos para cada una.</span><em data-i="abrir">Abrir</em></button></li>
+        <li><button type="button" data-tool="contrato-compromiso"><b data-i="n11">Contrato de Compromiso</b><span data-i="d11">Eliges tus compromisos y los firmas.</span><em data-i="abrir">Abrir</em></button></li>
+      </ul></div>
+  </div>
+
+  <div class="momento">
+    <div class="objeto"><img src="img/durante.webp" width="1400" height="1400" loading="lazy" alt="Marco cuadrado dorado con una esfera que lo recorre, como la respiración de cuatro tiempos" data-alt="alt3"></div>
+    <div class="lista"><h3 data-i="m2">Mientras operas</h3>
+      <ul>
+        <li><button type="button" data-tool="plan-contingencia"><b data-i="n8">Plan de Contingencia</b><span data-i="d8">Tus pasos, ya escritos, para cuando te gane la rabia.</span><em data-i="abrir">Abrir</em></button></li>
+        <li><button type="button" data-tool="respiracion-box"><b data-i="n5">Respiración de 4 tiempos</b><span data-i="d5">Una guía en pantalla para bajar el ritmo.</span><em data-i="abrir">Abrir</em></button></li>
+        <li><button type="button" data-tool="ancla-mental"><b data-i="n6">Generador de Ancla Mental</b><span data-i="d6">Eliges un gesto que te recuerde volver al plan.</span><em data-i="abrir">Abrir</em></button></li>
+      </ul></div>
+  </div>
+
+  <div class="momento">
+    <div class="objeto"><img src="img/despues.webp" width="1400" height="1400" loading="lazy" alt="Una lupa dorada sobre una vela roja" data-alt="alt4"></div>
+    <div class="lista"><h3 data-i="m3">Después de operar</h3>
+      <ul>
+        <li><button type="button" data-tool="diario-emocional"><b data-i="n4">Diario Emocional</b><span data-i="d4">Anotas cómo llegaste, qué sentiste y si seguiste tu plan.</span><em data-i="abrir">Abrir</em></button></li>
+        <li><button type="button" data-tool="detector-saboteadores"><b data-i="n3">Detector de Saboteadores</b><span data-i="d3">Le pones nombre al error que repites.</span><em data-i="abrir">Abrir</em></button></li>
+        <li><button type="button" data-tool="inventario-miedos"><b data-i="n2">Inventario de Miedos</b><span data-i="d2">Marcas tus miedos y los mides del 1 al 5.</span><em data-i="abrir">Abrir</em></button></li>
+        <li><button type="button" data-tool="tracker-progreso"><b data-i="n10">Tracker de Progreso</b><span data-i="d10">Cada semana puntúas tu disciplina y ves cómo cambia.</span><em data-i="abrir">Abrir</em></button></li>
+      </ul></div>
+  </div>
+</section>
+
+<section class="modulos" id="modulos" aria-labelledby="t5">
+  <h2 id="t5"><span data-i="mt1">6 MÓDULOS.</span> <span class="oro" data-i="mt2">UN SOLO PLAN.</span></h2>
+  <div class="armado">
+    <!-- la placa que se rompió en la portada se arma aquí: una pieza por la bienvenida y una por cada módulo -->
+    <div class="pieza" data-pieza><canvas aria-hidden="true"></canvas><img class="fija" src="img/seq/armar-35.webp" width="1200" height="900" loading="lazy" alt="La placa dorada con la palabra plan, armada con siete piezas" data-alt="alt6"></div>
+    <div class="pasos">
+      <div class="paso"><h3 data-i="mo0">Bienvenida</h3><p data-i="mp0">Abrir sin plan, mover el stop, doblar el lote. Empiezas por ahí.</p></div>
+      <div class="paso"><span class="num" aria-hidden="true">1</span><h3 data-i="mo1">Despierta</h3><p data-i="mp1">Reconoces las 7 etapas del ciclo emocional.</p></div>
+      <div class="paso"><span class="num" aria-hidden="true">2</span><h3 data-i="mo2">Saboteadores</h3><p data-i="mp2">Repasas tus últimos 5 trades y buscas el error que se repite.</p></div>
+      <div class="paso"><span class="num" aria-hidden="true">3</span><h3 data-i="mo3">Mentalidad pro</h3><p data-i="mp3">Armas una rutina de 5 pasos y practicas una pausa para respirar.</p></div>
+      <div class="paso"><span class="num" aria-hidden="true">4</span><h3 data-i="mo4">El plan</h3><p data-i="mp4">Escribes cuándo entras y cuándo paras.</p></div>
+      <div class="paso"><span class="num" aria-hidden="true">5</span><h3 data-i="mo5">Demo</h3><p data-i="mp5">Practicas 5 días en demo y anotas si seguiste tu plan.</p></div>
+      <div class="paso"><span class="num" aria-hidden="true">6</span><h3 data-i="mo6">Cierre</h3><p data-i="mp6">Respondes 3 preguntas antes de pasar a real.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="quien" aria-labelledby="t6">
+  <h2 id="t6"><span data-i="q01">SABES ENTRAR.</span> <span data-i="q02">TE FALTA PARAR.</span></h2>
+  <div class="dos">
+    <div><h3 data-i="q1">Es para ti</h3><ul><li data-i="qs0">Ya lees un gráfico y operas, aunque sea en demo.</li><li data-i="qs1">Has movido el stop o doblado el lote para recuperar.</li></ul></div>
+    <div class="nop"><h3 data-i="q2">No es para ti</h3><ul><li data-i="qn0">Nunca has abierto un gráfico. Aprende primero lo básico.</li><li data-i="qn1">Buscas señales o ganancias aseguradas.</li></ul></div>
+  </div>
+</section>
+
+<!-- QUIÉN ENSEÑA: apagada. Para encenderla: quitar las etiquetas template y poner solo datos confirmados. -->
+<template id="quien-ensena">
+<section class="ensena" aria-labelledby="t8"><h2 id="t8"><span>HECHO POR</span> <span class="oro">P'TRADERS.</span></h2><p>El equipo de P'Traders escribió y produjo este curso.</p></section>
+</template>
+
+<section class="compra-media" aria-label="Comprar el curso" data-nombre="cta">
+  <div class="llamado">
+    <p class="frase" data-i="compra1">Ten tu plan listo antes de la próxima pérdida.</p>
+    <a class="placa" href="https://go.hotmart.com/K101236595F" data-i="cta">Ver el curso, $97</a>
+    <p class="nota" data-i="compra2">Incluye las 11&nbsp;herramientas. 7&nbsp;días&nbsp;de&nbsp;garantía.</p>
+  </div>
+</section>
+
+<section class="preguntas" id="preguntas" aria-labelledby="t7">
+  <h2 id="t7"><span data-i="p01">PREGUNTA ANTES.</span> <span data-i="p02">DECIDE DESPUÉS.</span></h2>
+  <div>
+    <details><summary><h3 data-i="pp0">¿Qué recibo?</h3></summary><p data-i="pr0">Una introducción, 6 módulos en video y 11 herramientas web.</p></details>
+    <details><summary><h3 data-i="pp1">¿Cómo entro a las herramientas?</h3></summary><p data-i="pr1">Con un código que te llega al correo que usaste para comprar. Si cambias de celular o de navegador, escríbelo otra vez. El acceso a las clases te llega en otro correo, de Hotmart.</p></details>
+    <details data-solo="en" hidden><summary><h3 data-i="pp2"></h3></summary><p data-i="pr2"></p></details>
+    <details><summary><h3 data-i="pp3">¿Dan señales?</h3></summary><p data-i="pr3">No. Tú decides cada operación.</p></details>
+    <details><summary><h3 data-i="pp4">¿Sirve si nunca he operado?</h3></summary><p data-i="pr4">Todavía no. Aprende primero a leer un gráfico y a practicar en demo.</p></details>
+    <details><summary><h3 data-i="pp5">¿Cuánto cuesta?</h3></summary><p data-i="pr5">$97 dólares, en un solo pago. Hotmart suma los impuestos si aplican en tu país.</p></details>
+    <details><summary><h3 data-i="pp6">¿Y si no me gusta?</h3></summary><p data-i="pr6">Tienes 7 días de garantía. El reembolso se pide en Hotmart.</p></details>
+    <details><summary><h3 data-i="pp7">¿Dónde pido ayuda?</h3></summary><p data-i="pr7">Escríbenos a support@paratrades.com. Para pagos y reembolsos, entra a Hotmart.</p></details>
+    <a class="placa" href="https://go.hotmart.com/K101236595F" data-i="cta">Ver el curso, $97</a>
+  </div>
+</section>
+
+<section class="escena cierre" data-escena="cierre" aria-labelledby="t4">
+  <div class="cuadro">
+    <canvas aria-hidden="true"></canvas>
+    <img class="fija" src="img/seq/cierre-ancha-29.webp" width="1600" height="1200" loading="lazy" alt="La vela roja choca contra la placa dorada y la placa aguanta" data-alt="alt5">
+    <div class="dicho">
+      <h2 id="t4"><span data-i="z1">PIERDES.</span> <span class="oro" data-i="z2">SIGUES TU PLAN.</span></h2>
+      <p data-i="z3">Eso es lo que entrenas en el curso. No damos señales ni prometemos ganancias.</p>
+      <a class="placa" href="https://go.hotmart.com/K101236595F" data-i="cta">Ver el curso, $97</a>
+      <p class="nota" data-i="nota2">Precio en dólares, más impuestos si aplican.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p class="riesgo" data-i="riesgo">Operar en los mercados implica un alto riesgo y puedes perder dinero. Este curso es educativo y trata la parte psicológica del trading. Los rendimientos pasados no indican resultados futuros.</p>
+  <nav aria-label="Enlaces del pie">
+    <ul>
+      <li><a href="https://www.instagram.com/para_traders__">Instagram</a></li>
+      <li><a href="https://www.tiktok.com/@para_traders">TikTok</a></li>
+      <li><a href="https://www.facebook.com/paraltraders">Facebook</a></li>
+      <li><a href="https://t.me/erostrading">Telegram</a></li>
+    </ul>
+    <ul>
+      <li><a href="privacy.html" data-i="f1">Privacidad</a></li>
+      <li><a href="terms.html" data-i="f2">Términos</a></li>
+      <li><a href="mailto:contacto@paratrades.com" data-i="f3">Contacto</a></li>
+    </ul>
+  </nav>
+  <p class="nota" data-i="f5">© 2026 P'Traders. Todos los derechos reservados.</p>
+</footer>
+
+<div id="modal-overlay" class="velo" role="dialog" aria-modal="true" aria-labelledby="modal-t">
+  <form class="caja" novalidate>
+    <h2 id="modal-t" data-i="md1">Escribe tu código</h2>
+    <label for="modal-input" data-i="md2">Te llegó por correo al comprar el curso. Abre las 11 herramientas.</label>
+    <input id="modal-input" maxlength="20" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-describedby="modal-error">
+    <p id="modal-error" role="alert"></p>
+    <button class="placa" id="modal-submit" type="submit" data-i="md3">Abrir herramientas</button>
+    <button class="simple" id="modal-cancel" type="button" data-i="md4">Volver</button>
+    <a class="nota" href="https://go.hotmart.com/K101236595F" data-i="md5">¿Aún no tienes el curso? Míralo aquí</a>
+  </form>
+</div>
+
+<script src="js/auth.js"></script>
+<script src="portada.js" onerror="document.documentElement.className=''"></script>
 </body>
 </html>
