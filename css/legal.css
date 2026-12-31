@@ -1,0 +1,27 @@
+/* P'Traders: términos y privacidad, con la marca de la portada. */
+@font-face{font-family:Montserrat;src:url(../fonts/Montserrat-Medium.woff2) format("woff2");font-weight:400 600;font-display:swap}
+@font-face{font-family:Montserrat;src:url(../fonts/Montserrat-Bold.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:Montserrat;src:url(../fonts/Montserrat-ExtraBold.woff2) format("woff2");font-weight:800;font-display:swap}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:#000;color-scheme:dark;scrollbar-color:#6B5731 #000;-webkit-text-size-adjust:100%}
+body{background:#000;color:#D9D0BF;font:500 1.0625rem/1.6 Montserrat,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+::selection{background:#DFB664;color:#14100A}
+:focus-visible{outline:3px solid #F0D190;outline-offset:3px}
+a{color:#DFB664;text-underline-offset:.2em}
+.cabeza{height:4rem;display:flex;align-items:center;padding:0 clamp(1.25rem,4vw,4rem)}
+.marca{display:flex;align-items:center;gap:.5rem;min-height:44px;font-weight:800;letter-spacing:-.015em;color:#F5F0E6;text-decoration:none}
+.marca img{height:2.25rem;width:auto}
+.container{display:block;max-width:46rem;margin:auto;padding:2.5rem 1.25rem 5rem}
+.back-link{display:inline-flex;align-items:center;min-height:44px;font-weight:700;font-size:.9375rem;text-decoration:none;margin-bottom:1rem}
+h1{font-size:clamp(2.25rem,9vw,4rem);font-weight:800;line-height:1;letter-spacing:-.04em;color:#F5F0E6;text-wrap:balance}
+.updated{margin-top:1rem;font-size:.9375rem;color:#CFC5B3}
+h2{font-size:1.5rem;font-weight:800;line-height:1.2;letter-spacing:-.025em;color:#F5F0E6;margin:3rem 0 .75rem;text-wrap:balance}
+p,li{text-wrap:pretty;overflow-wrap:anywhere}
+p+p,ul+p{margin-top:.75rem}
+ul{list-style:none;margin-top:.75rem}
+li{padding:.75rem 0}
+li+li{border-top:1px solid #2E281E}
+strong{font-weight:700;color:#F5F0E6}
+code{font:inherit;font-weight:700;color:#F5F0E6}
+.footer-legal{margin-top:4rem;font-size:.9375rem;color:#CFC5B3}
+@media (min-width:700px){.container{padding-top:5rem}}
