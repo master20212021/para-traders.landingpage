@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Simulador de Escenarios — P'Traders</title>
+  <title>Simulador de Escenarios — Para Traders</title>
   <meta name="description" content="Practica la toma de decisiones bajo presión en escenarios controlados de trading. Herramienta del Módulo 5.">
   <link rel="stylesheet" href="../../css/style.css">
   <style>
@@ -382,7 +382,7 @@
 <nav class="topbar">
   <a href="../../index.html#return-tools" class="brand">
     <img src="../../img/leon.webp" alt="" class="brand-logo" />
-    <span class="brand-text">P'Traders</span>
+    <span class="brand-text">Para Traders</span>
   </a>
   <div class="topbar-actions">
     <div class="lang-toggle">
@@ -1097,7 +1097,7 @@
     else zone = t.seRatingD;
 
     let text = `═══════════════════════════════════════\n`;
-    text += `  P'TRADERS — ${t.seTitle}\n`;
+    text += `  PARA TRADERS — ${t.seTitle}\n`;
     text += `  ${new Date().toLocaleDateString()}\n`;
     text += `  ${currentLang === "es" ? "Modo" : "Mode"}: ${mode === "pressure" ? t.seModePressure : t.seModePractice}\n`;
     text += `═══════════════════════════════════════\n\n`;
@@ -1127,13 +1127,13 @@
       text += `${t.seAvgTime} ${avgTime}s\n\n`;
     }
 
-    text += `— P'Traders | www.paratrades.com\n`;
+    text += `— Para Traders | www.paratrades.com\n`;
 
     const blob = new Blob([text], { type: "text/plain;charset=utf-8" });
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url;
-    a.download = `simulador-escenarios-ptraders-${new Date().toISOString().slice(0, 10)}.txt`;
+    a.download = `simulador-escenarios-para-traders-${new Date().toISOString().slice(0, 10)}.txt`;
     a.click();
     URL.revokeObjectURL(url);
   }

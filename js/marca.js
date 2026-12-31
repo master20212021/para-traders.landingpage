@@ -1,8 +1,8 @@
-/* P'Traders: lo que la marca agrega a las 11 herramientas. No toca su lógica, sus cuentas ni sus claves. */
+/* Para Traders: lo que la marca agrega a las 11 herramientas. No toca su lógica, sus cuentas ni sus claves. */
 (() => {
   const $ = (s, e = document) => e.querySelector(s), $$ = (s, e = document) => [...e.querySelectorAll(s)];
   // el título de la pestaña y los botones de idioma siguen el idioma de la herramienta
-  const pon = () => { const h = $('.tool-header h1'); if (h) document.title = h.textContent.trim() + " | P'Traders"; $$('.lang-btn').forEach(b => b.setAttribute('aria-pressed', b.classList.contains('active'))); };
+  const pon = () => { const h = $('.tool-header h1'); if (h) document.title = h.textContent.trim() + " | Para Traders"; $$('.lang-btn').forEach(b => b.setAttribute('aria-pressed', b.classList.contains('active'))); };
 
   // Teclado y lector de pantalla: lo que se elige con el dedo también se elige con Tab y Espacio. Aquí solo van nombre y estado;
   // al elegir se hace el mismo toque de siempre, así la herramienta responde igual.

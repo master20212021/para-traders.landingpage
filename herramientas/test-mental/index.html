@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Test Mental de Arranque — P'Traders</title>
+  <title>Test Mental de Arranque — Para Traders</title>
   <meta name="description" content="Evalúa tu estado emocional como trader con 5 afirmaciones honestas.">
   <link rel="stylesheet" href="../../css/style.css">
   <style>
@@ -250,7 +250,7 @@
 <nav class="topbar">
   <a href="../../index.html#return-tools" class="brand">
     <img src="../../img/leon.webp" alt="" class="brand-logo" />
-    <span class="brand-text">P'Traders</span>
+    <span class="brand-text">Para Traders</span>
   </a>
   <div class="topbar-actions">
     <div class="lang-toggle">
@@ -665,7 +665,7 @@
     else zone = t.tmZoneRed;
 
     let text = `═══════════════════════════════════════\n`;
-    text += `  P'TRADERS — ${t.tmTitle}\n`;
+    text += `  PARA TRADERS — ${t.tmTitle}\n`;
     text += `  ${new Date().toLocaleDateString()}\n`;
     text += `═══════════════════════════════════════\n\n`;
 
@@ -682,13 +682,13 @@
     else if (total <= 20) text += t.tmMsgYellow;
     else text += t.tmMsgRed;
 
-    text += `\n\n— P'Traders | www.paratrades.com\n`;
+    text += `\n\n— Para Traders | www.paratrades.com\n`;
 
     const blob = new Blob([text], { type: "text/plain;charset=utf-8" });
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url;
-    a.download = `test-mental-ptraders-${new Date().toISOString().slice(0,10)}.txt`;
+    a.download = `test-mental-para-traders-${new Date().toISOString().slice(0,10)}.txt`;
     a.click();
     URL.revokeObjectURL(url);
   }
