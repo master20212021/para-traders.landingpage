@@ -5,10 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Plan de Contingencia — P'Traders</title>
   <meta name="description" content="Protocolos de acción para escenarios de crisis emocional durante sesiones de trading. Herramienta del Módulo 4.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
   <link rel="stylesheet" href="../../css/style.css">
   <style>
     /* ── Tool-specific styles ──────────── */
@@ -20,7 +16,7 @@
     .tool-header { text-align: center; margin-bottom: 3rem; }
     .tool-header .tool-icon { font-size: 3rem; margin-bottom: 1rem; }
     .tool-header h1 { font-size: clamp(1.6rem, 4vw, 2.2rem); font-weight: 800; margin-bottom: 0.5rem; }
-    .tool-header .module-badge { display: inline-block; background: var(--accent-dim); color: var(--accent); font-family: var(--font-mono); font-size: 0.75rem; font-weight: 700; padding: 0.3rem 0.8rem; border-radius: 20px; letter-spacing: 0.08em; }
+    .tool-header .module-badge { display: inline-block; background: var(--accent-dim); color: var(--accent); font-family: var(--font-mono); font-size: 0.75rem; font-weight: 700; padding: 0.3rem 0.8rem; border-radius: 0; letter-spacing: 0.08em; }
     .tool-header p { color: var(--muted); margin-top: 1rem; line-height: 1.7; }
 
     .instructions { background: var(--glass); border: 1px solid var(--glass-border); border-radius: var(--radius); padding: 1.5rem; margin-bottom: 2.5rem; }
@@ -46,9 +42,9 @@
       width: 5px;
       flex-shrink: 0;
     }
-    .severity-bar.critical { background: #f43f5e; }
-    .severity-bar.high { background: #f97316; }
-    .severity-bar.medium { background: #eab308; }
+    .severity-bar.critical { background: #E8473F; }
+    .severity-bar.high { background: #E08A5B; }
+    .severity-bar.medium { background: #DFB664; }
 
     .scenario-content {
       flex: 1;
@@ -82,13 +78,13 @@
       font-weight: 700;
       letter-spacing: 0.08em;
       padding: 0.2rem 0.6rem;
-      border-radius: 12px;
+      border-radius: 0;
       text-transform: uppercase;
       flex-shrink: 0;
     }
-    .severity-badge.critical { background: rgba(244, 63, 94, 0.15); color: #f43f5e; border: 1px solid rgba(244, 63, 94, 0.3); }
-    .severity-badge.high { background: rgba(249, 115, 22, 0.15); color: #f97316; border: 1px solid rgba(249, 115, 22, 0.3); }
-    .severity-badge.medium { background: rgba(234, 179, 8, 0.15); color: #eab308; border: 1px solid rgba(234, 179, 8, 0.3); }
+    .severity-badge.critical { background: rgba(232,71,63, 0.15); color: #E8473F; border: 1px solid rgba(232,71,63, 0.3); }
+    .severity-badge.high { background: rgba(224,138,91, 0.15); color: #E08A5B; border: 1px solid rgba(224,138,91, 0.3); }
+    .severity-badge.medium { background: rgba(223,182,100, 0.15); color: #DFB664; border: 1px solid rgba(223,182,100, 0.3); }
 
     /* ── Form Fields ────────────────────── */
     .field-group {
@@ -173,7 +169,7 @@
       border-color: var(--accent);
     }
     .field-select option {
-      background: #0d1117;
+      background: #14100A;
       color: var(--text);
     }
 
@@ -186,8 +182,8 @@
       display: inline-flex;
       align-items: center;
       gap: 0.5rem;
-      background: linear-gradient(135deg, var(--accent), #2668ff);
-      color: #fff;
+      background: var(--accent);
+      color: #14100A;
       border: none;
       border-radius: var(--radius-sm);
       padding: 1rem 2.5rem;
@@ -285,8 +281,8 @@
 
     /* ── Emergency Quick Ref ────────────── */
     .emergency-card {
-      background: linear-gradient(135deg, rgba(244, 63, 94, 0.08), rgba(249, 115, 22, 0.06));
-      border: 1px solid rgba(244, 63, 94, 0.2);
+      background: linear-gradient(135deg, rgba(232,71,63, 0.08), rgba(224,138,91, 0.06));
+      border: 1px solid rgba(232,71,63, 0.2);
       border-radius: var(--radius);
       padding: 1.5rem;
       margin-top: 2rem;
@@ -363,8 +359,8 @@
     .btn-action:hover { border-color: var(--accent); color: var(--accent); }
     .btn-action.edit:hover { border-color: var(--amber); color: var(--amber); }
     .btn-action.cta {
-      background: linear-gradient(135deg, var(--accent), #2668ff);
-      color: #fff;
+      background: var(--accent);
+      color: #14100A;
       border: none;
       font-weight: 700;
       box-shadow: 0 4px 16px var(--accent-glow);
@@ -420,6 +416,10 @@
       .btn-action { justify-content: center; }
     }
   </style>
+  <link rel="icon" href="../../icono.png" type="image/png">
+  <meta name="theme-color" content="#000000">
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="../../css/marca.css">
 </head>
 <body>
 
@@ -429,9 +429,9 @@
 
 <!-- Topbar -->
 <nav class="topbar">
-  <a href="/#return-tools" class="brand">
-    <img src="../../logo.svg" alt="P'Traders" class="brand-logo" />
-    <span class="brand-text">P'TRADERS</span>
+  <a href="../../index.html#return-tools" class="brand">
+    <img src="../../img/leon.webp" alt="P'Traders" class="brand-logo" />
+    <span class="brand-text">P'Traders</span>
   </a>
   <div class="topbar-actions">
     <div class="lang-toggle">
@@ -442,7 +442,7 @@
 </nav>
 
 <main class="tool-page">
-  <a href="/#return-tools" class="tool-back"><i class="fas fa-arrow-left"></i> <span data-i18n="pcBack">Volver al inicio</span></a>
+  <a href="../../index.html#return-tools" class="tool-back"><i class="fas fa-arrow-left"></i> <span data-i18n="pcBack">Volver al inicio</span></a>
 
   <div class="tool-header">
     <div class="tool-icon">🛡️</div>
@@ -452,7 +452,7 @@
   </div>
 
   <div class="instructions">
-    <h3 data-i18n="pcInstrTitle">🛡️ Cómo usar esta herramienta</h3>
+    <h3 data-i18n="pcInstrTitle">Cómo usar esta herramienta</h3>
     <p data-i18n="pcInstrDesc">Para cada escenario de crisis, personaliza tu protocolo de acción. Las sugerencias son un punto de partida — edítalas con tus propias palabras. Define qué dispara cada crisis en ti y cuál es tu señal de alarma física. Cuando llegue el momento, tendrás un plan claro que seguir.</p>
   </div>
 
@@ -668,14 +668,15 @@
 
     <!-- CTA -->
     <div style="text-align:center; margin-top: 2.5rem;">
-      <a href="https://go.hotmart.com/K101236595F?dp=1" target="_blank" class="btn-action cta">
-        <i class="fas fa-rocket"></i> <span data-i18n="pcCta">Accede al Curso Completo</span>
+      <a href="../../index.html#tools" class="btn-action cta">
+        <i class="fas fa-rocket"></i> <span data-i18n="pcCta">Volver a mis herramientas</span>
       </a>
     </div>
   </div>
 
 </main>
 
+<script src="../../js/marca.js"></script>
 <script src="../../js/i18n.js"></script>
 <script src="../../js/auth.js"></script>
 <script src="../shared/auth-guard.js"></script>
@@ -695,7 +696,7 @@
       pcModule: "MÓDULO 4",
       pcTitle: "Plan de Contingencia",
       pcSubtitle: "Cuando las emociones toman el control, necesitas protocolos predefinidos. Define tus acciones ANTES de que la crisis ocurra.",
-      pcInstrTitle: "🛡️ Cómo usar esta herramienta",
+      pcInstrTitle: "Cómo usar esta herramienta",
       pcInstrDesc: "Para cada escenario de crisis, personaliza tu protocolo de acción. Las sugerencias son un punto de partida — edítalas con tus propias palabras. Define qué dispara cada crisis en ti y cuál es tu señal de alarma física. Cuando llegue el momento, tendrás un plan claro que seguir.",
       pcS1Name: "2 Pérdidas Consecutivas",
       pcS2Name: "Impulso de Venganza",
@@ -733,7 +734,7 @@
       pcPrint: "Imprimir",
       pcEdit: "Editar",
       pcSaved: "✓ Guardado",
-      pcCta: "Accede al Curso Completo",
+      pcCta: "Volver a mis herramientas",
       pcTxtHeader: "PLAN DE CONTINGENCIA PERSONAL — P'TRADERS",
       pcTxtDate: "Fecha",
       pcTxtProtocol: "PROTOCOLO",
@@ -752,7 +753,7 @@
       pcModule: "MODULE 4",
       pcTitle: "Contingency Plan",
       pcSubtitle: "When emotions take over, you need pre-defined protocols. Define your actions BEFORE the crisis hits.",
-      pcInstrTitle: "🛡️ How to use this tool",
+      pcInstrTitle: "How to use this tool",
       pcInstrDesc: "For each crisis scenario, customize your action protocol. The suggestions are a starting point — edit them in your own words. Define what triggers each crisis for you and what your physical alarm signal is. When the moment comes, you'll have a clear plan to follow.",
       pcS1Name: "2 Consecutive Losses",
       pcS2Name: "Revenge Impulse",
@@ -790,7 +791,7 @@
       pcPrint: "Print",
       pcEdit: "Edit",
       pcSaved: "✓ Saved",
-      pcCta: "Access the Full Course",
+      pcCta: "Back to my tools",
       pcTxtHeader: "PERSONAL CONTINGENCY PLAN — P'TRADERS",
       pcTxtDate: "Date",
       pcTxtProtocol: "PROTOCOL",
@@ -1052,7 +1053,7 @@
       lines.push(s.icon + " " + t(s.nameKey) + ": " + (item.action || t("pcNoAction")));
     });
     lines.push("");
-    lines.push("— P'Traders | https://go.hotmart.com/K101236595F?dp=1");
+    lines.push("— P'Traders | www.paratrades.com");
 
     const blob = new Blob([lines.join("\n")], { type: "text/plain;charset=utf-8" });
     const url = URL.createObjectURL(blob);
