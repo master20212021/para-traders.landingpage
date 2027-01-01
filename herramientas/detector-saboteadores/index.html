@@ -967,8 +967,7 @@
         <div class="saboteur-reveal">
           <span class="saboteur-icon">${dominant.icon}</span>
           <p class="saboteur-name" style="color:${dominant.color}">${profile.name}</p>
-          <p class="saboteur-subtitle" style="color:${dominant.color}">${profile.subtitle}</p>
-          <p class="saboteur-desc">${profile.desc}</p>
+         <p class="saboteur-desc">${profile.desc}</p>
         </div>
         <div class="saboteur-advice">
           <h4>${t.dsAdviceTitle}</h4>
@@ -1107,7 +1106,7 @@
       const profile = dominant[currentLang];
 
       text += `${t.dsResultTitle}\n`;
-      text += `${dominant.icon} ${profile.name} (${profile.subtitle})\n\n`;
+      text += `${dominant.icon} ${profile.name}\n\n`;
       text += `${profile.desc}\n\n`;
       text += `${t.dsAdviceTitle}\n`;
       profile.advice.forEach(a => { text += `  → ${a}\n`; });
