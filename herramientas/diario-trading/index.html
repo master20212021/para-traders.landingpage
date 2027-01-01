@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<title>Diario de Trading | Para Traders</title>
+<meta name="description" content="Tu plan antes de cada operación y tu semana ya contada. Se guarda solo en tu dispositivo.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#000000">
+<!-- El navegador bloquea cualquier envío de datos desde esta página -->
+<meta http-equiv="Content-Security-Policy" content="connect-src 'none'; form-action 'none'">
+<link rel="icon" href="img/icono.png" type="image/png">
+<link rel="stylesheet" href="diario.css">
+</head>
+<body>
+<a class="saltar" href="#pantalla">Ir al contenido</a>
+<header id="cabeza"></header>
+<p id="aviso" role="alert" hidden></p>
+<main id="pantalla" tabindex="-1"><noscript><h1>Diario de Trading</h1><p>Esta herramienta necesita JavaScript para funcionar.</p></noscript></main>
+<nav id="menu" aria-label="Secciones"></nav>
+<p id="voz" role="status"></p>
+<dialog id="confirma" aria-labelledby="confirma-t"><form method="dialog"><h2 id="confirma-t"></h2><p id="confirma-p"></p><div class="par"><button class="placa crema" value="no" id="confirma-no">Cancelar</button><button class="placa" value="si" id="confirma-si"></button></div></form></dialog>
+<script src="../../js/auth.js"></script>
+<script src="../shared/auth-guard.js"></script>
+<script src="diario.js"></script>
+</body>
+</html>
