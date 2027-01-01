@@ -74,7 +74,7 @@ p{text-wrap:pretty}
   .comprar .cabeza .compra:active{background:var(--oro-claro);color:var(--tinta)}
   .comprar .cabeza .compra:focus-visible{outline:3px solid var(--tinta);outline-offset:-6px}
 }
-@media (max-width:349px){.comprar .idiomas{display:none}}
+@media (max-width:379px){.comprar .idiomas{display:none}}
 .dentro .cabeza .compra{display:none} /* quien ya entró con su código ya compró */
 /* letra del teléfono al doble: escenas quietas (texto e imagen uno debajo del otro) y cabecera que sí cabe */
 @media (max-width:699px){.grande{--lado:1.25rem}.grande h2>span{white-space:normal}.grande :is(.cuadro,.dicho,.llamado){grid-template-columns:minmax(0,1fr)}.grande .placa{padding:.5rem 1rem;max-width:100%}.grande .lista button,.grande footer nav{grid-template-columns:minmax(0,1fr)}.grande .lista em{grid-area:auto;margin-top:.25rem}.grande .dia b{font-size:3.6vw}.grande :is(.lista b,.lista span,summary h3){overflow-wrap:anywhere}.grande .marca span,.grande.comprar .idiomas,.grande .comprar .idiomas{display:none}.grande .cabeza nav{font-size:min(var(--chico),4.6vw)}.grande .marca img{height:2.75rem;max-height:44px}}
@@ -202,6 +202,12 @@ details p{overflow-wrap:anywhere;padding:0 calc(var(--lado) + 1.5rem) 1.5rem var
 .lista button:focus-visible{outline-offset:-4px}
 @media (hover:hover) and (pointer:fine){.lista button:hover{background:#17130C}}
 
+/* el diario va aparte de las 11: título de sección, texto primero y la pantalla real al lado */
+.diario{--corte:1.25rem;padding:6rem 0 0;display:grid;gap:2.5rem}
+.diario h3{font-size:var(--titulo);text-align:center;padding:0 var(--lado);text-wrap:balance}
+.diario p{margin:1rem auto 1.5rem;padding:0 var(--lado);max-width:30em;text-align:center}
+.diario img{display:block;width:min(66vw,17rem);height:auto;margin:auto;clip-path:polygon(var(--corte) 0,calc(100% - var(--corte)) 0,100% var(--corte),100% calc(100% - var(--corte)),calc(100% - var(--corte)) 100%,var(--corte) 100%,0 calc(100% - var(--corte)),0 var(--corte))}
+
 /* compra al terminar las herramientas: frase, botón y nota. Chica a propósito: el momento fuerte es el cierre */
 .llamado{padding:4.5rem var(--lado) 1rem;display:grid;justify-items:center;text-align:center}
 .frase{font-weight:800;font-size:1.5rem;line-height:1.2;letter-spacing:-.025em;max-width:17em;text-wrap:balance}
@@ -267,6 +273,12 @@ footer nav a{display:inline-flex;align-items:center;min-height:44px;text-decorat
   .lista h3{font-size:clamp(2.25rem,4vw,3.75rem);margin-bottom:2rem;padding:0 1.25rem}
   .lista button{padding:1.5rem 1.25rem}
   .lista b{font-size:clamp(1.25rem,1.8vw,1.625rem)}
+  .diario{grid-template-columns:1fr 1fr;align-items:center;max-width:84rem;margin:auto;padding:8rem var(--lado) 2rem;gap:clamp(2rem,6vw,6rem)}
+  .diario :is(h3,p){text-align:left;padding:0 1.25rem}
+  .diario h3{font-size:clamp(2.5rem,5vw,4.75rem)}
+  .diario p{margin:1.25rem 0 1.5rem;font-size:clamp(1.125rem,1.7vw,1.5rem);line-height:1.42}
+  .diario .lista{padding:0}
+  .diario img{width:min(100%,21rem)}
   .armado{display:grid;grid-template-columns:6fr 7fr;padding:0 var(--lado);margin-top:3rem}
   .pieza{order:1}
   .pieza .fija{width:100%}

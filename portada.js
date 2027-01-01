@@ -7,38 +7,38 @@
   const EN = {
     saltar: 'Skip to content', nav1: 'Tools', nav2: 'I have my code', nav2c: 'My code', compra1: 'Have your plan ready before the next loss.', compra2: 'All 11 tools included. If it is not for you, request a refund on Hotmart within 7 days. Classes in Spanish.', h1t: 'Trading psychology course', h1a: 'YOU LOSE.', h1b: 'YOU DOUBLE.', h1c: 'AND YOU BREAK YOUR PLAN.',
     sub: 'Six video modules for traders who break their plan after a loss. With 11\u00a0web\u00a0tools.',
-    cta: 'See the course, $97', nota: 'One payment on Hotmart. You have 7\u00a0days to request a refund there. Classes in Spanish.', nota2: 'Price in US dollars, plus taxes where they apply. Classes in Spanish.',
+    cta: 'Buy the course, $97', nota: 'One payment on Hotmart. You have 7\u00a0days to request a refund there. Classes in Spanish.', nota2: 'Price in US dollars, plus taxes where they apply. Classes in Spanish.',
     c1: 'DOUBLE: −$310.', c2: 'DON’T: −$50.',
     c3: 'A $1,000 account, five losses in a row and $10 at risk. If you double every time, you end at $690. If you keep to $10, you end at $950.',
     s1: 'Doubling', s2: 'With your plan', jugar: 'Double or not? Try it', ej: 'Educational example, fees not included.',
     ariaV: 'Doubling, each loss is bigger than the last: 10, 20, 40, 80 and 160 dollars. With the plan, all five are 10 dollars.',
     t1: '11 TOOLS.', t2: 'THREE MOMENTS.', t3: 'They come with the course and open in your browser with your access code.',
-    abrir: 'Included', tcompra: 'All 11 come with the course.', juego1: 'In module 4 you write down when you get in and when you stop.', m1: 'Before you trade', m2: 'While you trade', m3: 'After you trade',
+    abrir: 'Included', abrir2: 'Included', dt1: 'AND YOUR TRADING JOURNAL.', dt2: 'Eleven checks before each trade. At the end of the week, the totals add themselves up.', dt3: 'Trading Journal', dt4: 'You use it before and after each trade. In Spanish.', alt7: 'Trading Journal screen, in Spanish, with the totals of a sample week', tcompra: 'All 11 and the journal come with the course.', juego1: 'In module 4 you decide when you get in and write down when you stop.', m1: 'Before you trade', m2: 'While you trade', m3: 'After you trade',
     n1: 'Mental Readiness Test', d1: 'Five questions about how you react when you lose.', n2: 'Fear Inventory', d2: 'You mark your fears and rate them from 1 to 5.',
-    n3: 'Saboteur Detector', d3: 'You name the mistake you keep repeating.', n4: 'Emotional Journal', d4: 'You note how you started, what you felt and whether you followed your plan.',
+    n3: 'Saboteur Detector', d3: 'You name the mistake you keep repeating.', n4: 'Emotional Journal', d4: 'Once, at the end of the day: how you started, what you felt and whether you followed your plan.',
     n5: '4-Count Breathing', d5: 'An on-screen guide to slow down.', n6: 'Mental Anchor Generator', d6: 'You pick a gesture that reminds you to go back to the plan.',
     n7: 'Pre-Market Checklist', d7: 'Twelve questions before you open your platform.', n8: 'Contingency Plan', d8: 'Your steps, already written, for when anger takes over.',
     n9: 'Scenario Simulator', d9: 'Ten situations. In Pressure mode, 30 seconds for each one.', n10: 'Progress Tracker', d10: 'You score your discipline each week and see how it changes.',
     n11: 'Commitment Contract', d11: 'You choose your commitments and sign them.',
     z1: 'YOU LOSE.', z2: 'THE PLAN HOLDS.', z3: 'That is what you train in the course. We give no signals and promise no profits.',
     riesgo: 'Trading carries a high level of risk and you can lose money. This course is educational and covers the psychological side of trading. Past performance does not indicate future results.',
-    f1: 'Privacy', f2: 'Terms', f3: 'Contact', f5: "© 2026 Para Traders. All rights reserved.",
-    md1: 'Enter your code', md2: 'We emailed it to you when you bought the course. It opens all 11 tools.', md3: 'Open the tools', md4: 'Go back', md5: 'Don’t have the course yet? See it here',
+    f1: 'Privacy', f2: 'Terms', f3: 'Contact', f5: "© 2027 Para Traders. All rights reserved.",
+    md1: 'Enter your code', md2: 'We emailed it to you when you bought the course. It opens all 11 tools and the journal.', md3: 'Open the tools', md4: 'Go back', md5: 'Don’t have the course yet? Buy it here',
     titulo: 'Trading psychology course in Spanish | Para Traders', descripcion: 'Video course in Spanish for traders who break their plan after a loss. Includes 11 web tools. $97 on Hotmart, with a 7-day guarantee.',
-    nav3: 'Modules', nav4: 'Questions', ctac: 'Course, $97', alt6: 'The gold plate with the word plan, put together from seven pieces',
+    nav3: 'Modules', nav4: 'Questions', ctac: 'Buy, $97', alt6: 'The gold plate with the word plan, put together from seven pieces',
     mt1: '6 MODULES.', mt2: 'ONE PLAN.',
     mo0: 'Welcome', mp0: 'Trading without a plan, moving your stop, doubling your size. You start there.',
     mo1: 'Wake up', mp1: 'You learn to spot the 7 stages of the emotional cycle.',
     mo2: 'Saboteurs', mp2: 'You go over your last 5 trades and look for the mistake that repeats.',
     mo3: 'Pro mindset', mp3: 'You build a 5-step routine and practice pausing to breathe.',
-    mo4: 'The plan', mp4: 'You write down when you get in and when you stop.',
+    mo4: 'The plan', mp4: 'You decide when you get in and write down when you stop.',
     mo5: 'Demo', mp5: 'You practice for 5 days in demo and note whether you followed your plan.',
     mo6: 'Final check', mp6: 'You answer 3 questions before you go live.',
     q01: 'YOU CAN ENTER.', q02: 'CAN YOU STOP?', q1: 'It is for you', q2: 'It is not for you', qs0: 'You can read a chart and you trade, even if it’s only demo.', qs1: 'You’ve moved your stop or doubled your size to win it back.', qn0: 'You’ve never opened a chart. Learn the basics first.', qn1: 'You want signals or guaranteed profits.',
     p01: 'ASK FIRST.', p02: 'THEN DECIDE.',
-    pp0: 'What do I get?', pr0: 'An introduction and 6 video modules in Spanish, with exercises. You also get 11 web tools for before, during and after you trade. They open in your browser, with nothing to install.',
+    pp0: 'What do I get?', pr0: 'An introduction and 6 video modules in Spanish, with exercises. You also get 11 web tools for before, during and after you trade, and a Trading Journal in Spanish. They open in your browser, with nothing to install. And a private student group on Telegram, in Spanish, with no signals.',
     pp1: 'What happens after I pay?', pr1: 'You get two emails at the address you used to buy. Hotmart’s opens the classes. Ours has your code for the tools. If one is missing, check your spam folder and write to us. If you switch phones or browsers, enter the code again.',
-    pp2: 'Is it in English?', pr2: 'The classes are in Spanish. The web tools work in Spanish and English.',
+    pp2: 'Is it in English?', pr2: 'The classes are in Spanish. The 11 web tools work in Spanish and English. The Trading Journal and the student group are in Spanish.',
     pp3: 'Do you give signals?', pr3: 'No. You make every trading decision.',
     pp4: 'Is it for me if I’ve never traded?', pr4: 'Not yet. Learn to read a chart and practice in demo first.',
     pp5: 'How much is it?', pr5: '$97 USD, one payment. Hotmart adds taxes if they apply in your country.',
@@ -53,10 +53,10 @@
   const JUEGO = {
     es: { tu: 'Tú', seguir: 'Seguir con $10', doblar: a => `Doblar a $${a}`, turno: (a, n) => `Perdiste $${a}. ${['', 'La segunda', 'La tercera', 'La cuarta', 'La última'][n]} también va a perder. ¿Con cuánto entras?`,
       bien: 'Cinco pérdidas y no doblaste. Terminas en $950. Duele, pero seguiste tu plan.', mal: (v, s, d) => `Doblaste ${v} ${v === 1 ? 'vez' : 'veces'} y terminas en $${s}. Con tu plan tendrías $950. Los otros $${d} se fueron por doblar.`, otra: 'Intentarlo otra vez',
-      validando: 'Revisando tu código...', si: 'Listo. Tus 11 herramientas están abiertas.', no: 'Ese código no funciona. Revísalo y escríbelo otra vez.', vacio: 'Escribe tu código para continuar.' },
+      validando: 'Revisando tu código...', si: 'Listo. Tus 11 herramientas y tu Diario de Trading están abiertos.', no: 'Ese código no funciona. Revísalo y escríbelo otra vez.', vacio: 'Escribe tu código para continuar.' },
     en: { tu: 'You', seguir: 'Stay at $10', doblar: a => `Double to $${a}`, turno: (a, n) => `You lost $${a}. ${['', 'The second trade', 'The third trade', 'The fourth trade', 'The last trade'][n]} will lose too. How much do you risk?`,
       bien: 'Five losses and you never doubled. You end at $950. It hurts, but you followed your plan.', mal: (v, s, d) => `You doubled ${v} ${v === 1 ? 'time' : 'times'} and end at $${s}. With your plan you would have $950. The other $${d} went to doubling.`, otra: 'Try again',
-      validando: 'Checking your code...', si: 'Done. Your 11 tools are open.', no: 'That code does not work. Check it and type it again.', vacio: 'Type your code to continue.' },
+      validando: 'Checking your code...', si: 'Done. Your 11 tools and your Trading Journal are open.', no: 'That code does not work. Check it and type it again.', vacio: 'Type your code to continue.' },
   };
   let idioma = 'es'; try { idioma = localStorage.getItem('pt_lang') === 'en' ? 'en' : 'es'; } catch {}
   const J = () => JUEGO[idioma];
@@ -69,7 +69,7 @@
     $('#velas').setAttribute('aria-label', d.ariaV); $('meta[name=description]').content = d.descripcion; $$('[data-solo]').forEach(e => { e.hidden = e.dataset.solo !== l; });
     $$('.lang-btn').forEach(b => { b.classList.toggle('active', b.dataset.lang === l); b.setAttribute('aria-pressed', b.dataset.lang === l); });
     // quien ya tiene su código ve "Abrir"; quien no, que vienen incluidas
-    const dentro = Auth.isUnlocked(); if (dentro) $$('[data-i=abrir]').forEach(e => { e.textContent = l === 'en' ? 'Open' : 'Abrir'; }); document.documentElement.classList.toggle('dentro', dentro); if (dentro) document.documentElement.classList.remove('comprar'); $('#con-el-curso').hidden = dentro;
+    const dentro = Auth.isUnlocked(); if (dentro) $$('[data-i^=abrir]').forEach(e => { e.textContent = l === 'en' ? 'Open' : 'Abrir'; }); document.documentElement.classList.toggle('dentro', dentro); if (dentro) document.documentElement.classList.remove('comprar'); $('#con-el-curso').hidden = dentro;
     pintar(); acomodar();
   }
   $$('.lang-btn').forEach(b => b.addEventListener('click', () => poner(b.dataset.lang)));
