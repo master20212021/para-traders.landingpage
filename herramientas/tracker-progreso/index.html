@@ -799,7 +799,7 @@
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url;
-    a.download = `progress-tracker-${Date.now()}.txt`;
+    a.download = `tracker-progreso-para-traders-${new Date().toISOString().slice(0, 10)}.txt`;
     a.click();
     URL.revokeObjectURL(url);
   });
